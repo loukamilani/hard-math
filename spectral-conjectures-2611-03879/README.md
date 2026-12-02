@@ -1,0 +1,97 @@
+# Checks and short proofs for a list of spectral graph conjectures
+
+Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test to all 1,006,700,565 connected graphs on 11 vertices, and gives short proofs of three items on the list. [Paper](https://arxiv.org/abs/2611.03879)
+
+Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edges. $\lambda_1\geq\lambda_2\geq\dots$ are the adjacency eigenvalues, $\mu_1\geq\mu_2\geq\dots$ the Laplacian eigenvalues, $\mathrm{rk}$ the rank of the adjacency matrix, $\Delta$ the maximum degree, and $R=\sum_{uv\in E}(d_ud_v)^{-1/2}$ the Randić index.
+
+## Where each item stands
+
+| Item | Statement | Result here |
+| --- | --- | --- |
+| 1 | $R\geq\lambda_2+1$ | No counterexample with at most 11 vertices |
+| 1a, 1b | $2m\geq\lambda_1^2+(\lambda_2+1)^2$ and $m\geq\lambda_1(\lambda_2+1)$ | No counterexample with at most 11 vertices |
+| 2 | $\lambda_2\leq\mu_1-2$ | False. Exactly one counterexample with at most 11 vertices |
+| 3 | $2R\leq\mathrm{rk}\cdot\lambda_1$ | No counterexample with at most 11 vertices |
+| 4 | $\lambda_1\leq R+\mu_2$ | No counterexample with at most 11 vertices |
+| 5 | $\mu_2+\mathrm{rk}\leq 2m$ | **True.** Proof below |
+| 6(i) | $R^2\geq(m+1)/2$ | **True.** Proof below |
+| 6(ii) | $\mu_2^2\geq4\lambda_2+1$ | No counterexample with at most 11 vertices |
+| 6(iii) | $\mu_1^2\geq4\lambda_2+8$ | No counterexample with at most 11 vertices |
+| 6(iv), first half | $R\geq\tfrac23\sqrt m+\tfrac13$ | **True.** Proof below |
+| 6(iv), second half | $R\geq\tfrac32\sqrt{\mathrm{rk}}+1-\tfrac32\sqrt2$ | No counterexample with at most 10 vertices |
+| 7 | $R\geq\mathrm{rad}+\sqrt2-\tfrac32$ | Not examined |
+
+## Proofs
+
+**Size bound.** $R\geq\tfrac14\bigl(1+\sqrt{8m+1}\bigr)$, with equality for complete graphs.
+
+The paper's Theorem 2 (Favaron, Mahéo, Saclé) gives $m\leq\lambda_1R$ and its Theorem 3 (Hong) gives $\lambda_1^2\leq2m-n+1$. Put $s=\sqrt{8m+1}$. Since $m\leq n(n-1)/2$ we have $n\geq(1+s)/2$, so
+
+$$\lambda_1^2\leq 2m-n+1\leq\frac{s^2-1}{4}-\frac{s-1}{2}=\frac{(s-1)^2}{4}.$$
+
+Hence $\lambda_1\leq(s-1)/2$ and $R\geq m/\lambda_1\geq 2m/(s-1)=(s+1)/4$. This lower bound in terms of the number of edges is classical in the literature on the Randić index; the point here is only that it follows in three lines from two results the paper already proves.
+
+**Item 6(i).** By the size bound, $R^2\geq(s+1)^2/16=(8m+2+2s)/16\geq(8m+8)/16$, because $s\geq3$.
+
+**Item 6(iv), first half.** $(s+1)/4\geq(2\sqrt m+1)/3$ is equivalent to $3s\geq8\sqrt m+1$. Squaring, this is $72m+9\geq64m+16\sqrt m+1$, that is $8(\sqrt m-1)^2\geq0$.
+
+**Item 5.** If $m\geq n$, then $\mu_2\leq\mu_1\leq n$ and $\mathrm{rk}\leq n$, so $\mu_2+\mathrm{rk}\leq2n\leq2m$.
+
+Otherwise $G$ is a tree $T$. The rank of a tree is twice its matching number, so $\mathrm{rk}\leq2\lfloor n/2\rfloor$. We claim $\mu_2\leq\lfloor n/2\rfloor+1$ for $n\geq3$. Let $v$ be a centroid of $T$, so every component of $T-v$ has at most $\lfloor n/2\rfloor$ vertices. Delete the row and column of $v$ from the Laplacian of $T$. By Cauchy interlacing, $\mu_2$ is at most the largest eigenvalue of what remains. That matrix is block diagonal with one block per component $C$ of $T-v$, and the block of $C$ is the Laplacian of $C$ with $1$ added on the diagonal at the neighbour $u$ of $v$. This block is in turn the Laplacian of the tree $C^+$, obtained from $C$ by hanging a new leaf on $u$, with the row and column of the new leaf deleted. Its largest eigenvalue is therefore at most $\mu_1(C^+)$, which is at most the number of vertices of $C^+$, that is at most $\lfloor n/2\rfloor+1$.
+
+So $\mu_2+\mathrm{rk}\leq3\lfloor n/2\rfloor+1$, and this is at most $2n-2=2m$ for every odd $n\geq3$ and every even $n\geq6$. The remaining trees are $K_2$ ($0+2=2$), the path on four vertices ($2+4=6$) and the star on four vertices ($1+2\leq6$).
+
+**Two reductions.** These are not proofs of the items, but they say where a counterexample would have to be.
+
+- Item 6(ii) holds whenever $\lambda_2\leq0$ or $\lambda_2\geq2$. The paper's Theorem 1 gives $\mu_2\geq\lambda_2+1$. If $\lambda_2\geq2$ then $\mu_2^2\geq(\lambda_2+1)^2\geq4\lambda_2+1$. If $\lambda_2\leq0$ and $n\geq3$ then $\mu_2\geq1\geq4\lambda_2+1$.
+- Item 6(iii) holds whenever $\Delta\geq4$, because $\mu_1\geq\Delta+1$ and $\lambda_2\leq\Delta$, and $(\Delta+1)^2\geq4\Delta+8$ once $\Delta\geq4$. Paths and cycles satisfy it too, so a counterexample would have maximum degree exactly 3.
+
+## Exhaustive data
+
+`exhaustive_check.py` runs over every connected graph of a given order and reports, for each item, the smallest value of right side minus left side. A negative entry is a violation. The table lists those minima.
+
+| Vertices | Graphs | 1 | 1a | 1b | 2 | 3 | 4 | 6(ii) | 6(iii) |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 6 | 112 | +0.2343 | +0.7075 | +0.4042 | +0.4851 | 0 | +1.0000 | 0 | +0.9403 |
+| 7 | 853 | +0.4142 | +1.2351 | +0.6253 | +0.3877 | 0 | +1.0000 | 0 | +0.7979 |
+| 8 | 11,117 | +0.1908 | +0.7178 | +0.4782 | +0.2280 | 0 | +1.0000 | 0 | +0.6769 |
+| 9 | 261,080 | +0.4142 | +1.3487 | +0.6776 | +0.1327 | 0 | +1.0000 | 0 | +0.5775 |
+| 10 | 11,716,571 | +0.1604 | +0.7420 | +0.5465 | +0.0374 | 0 | +1.0000 | 0 | +0.4965 |
+| 11 | 1,006,700,565 | +0.4142 | +1.4363 | +0.7197 | −0.0232 | 0 | +1.0000 | 0 | +0.4302 |
+
+The zeros are equality cases: complete bipartite graphs for item 3 and stars for item 6(ii). The minimum for item 4 is exactly 1, also at stars. For item 1 the minimum on even orders is attained by two equal cliques joined by an edge and tends to 0 as the cliques grow.
+
+**The counterexample to item 2.** Among all connected graphs with at most 11 vertices, exactly one violates $\lambda_2\leq\mu_1-2$: graph6 string ``J?`CQGoiAg?``, which is two copies of $K_4$ minus an edge joined by a path with three inner vertices. It has $\lambda_2\approx2.6412$ and $\mu_1\approx4.6180$. This graph had already been reported publicly as a counterexample (the repository `Sulayman22S/gap-is-one`, which we have not inspected). What the exhaustive run adds is that it is the smallest counterexample and the only one of its order. Lengthening the path keeps the violation: for 3 to 40 inner vertices the gap $\mu_1-2-\lambda_2$ stays negative and decreases towards about $-0.077$.
+
+**Item 6(iv), second half.** `rank_vs_randic.py` records the smallest Randić index for each rank over all connected graphs with at most 10 vertices.
+
+| Rank | Smallest $R$ | Bound $\tfrac32\sqrt{\mathrm{rk}}+1-\tfrac32\sqrt2$ | Margin |
+| ---: | ---: | ---: | ---: |
+| 2 | 1.0000 | 1.0000 | 0 |
+| 3 | 1.5000 | 1.4768 | +0.0232 |
+| 4 | 1.8938 | 1.8787 | +0.0152 |
+| 5 | 2.3660 | 2.2328 | +0.1332 |
+| 6 | 2.7121 | 2.5529 | +0.1592 |
+| 7 | 3.1861 | 2.8473 | +0.3388 |
+| 8 | 3.4815 | 3.1213 | +0.3602 |
+| 9 | 3.9659 | 3.3787 | +0.5872 |
+| 10 | 4.2190 | 3.6221 | +0.5969 |
+
+The tightest cases are the triangle (rank 3) and the triangle with a pendant vertex (rank 4). The smallest Randić index grows roughly linearly with the rank while the bound grows like its square root, so the margin widens.
+
+## Reproduce
+
+The scripts need Python 3 with numpy, and `nauty-geng` from the nauty package. `tree_check.py` also needs networkx and `nauty-gentreeg`.
+
+```sh
+python3 exhaustive_check.py 10 64     # all 11,716,571 connected graphs on 10 vertices, split into 64 parts
+python3 exhaustive_check.py 11 2048   # all graphs on 11 vertices; about an hour on four cores
+python3 rank_vs_randic.py 10 2        # smallest Randic index per rank, up to 10 vertices, 2 processes
+python3 tree_check.py 17              # mu_2 <= ceil(n/2) and item 5 on every tree up to 17 vertices
+```
+
+`results_n6_to_10.txt` and `results_n11.txt` are the raw outputs behind the first table. Eigenvalues are computed in double precision; a violation is counted when a margin is below $-10^{-9}$, and an eigenvalue is treated as zero for the rank when its absolute value is below $10^{-7}$. The one violation found has margin $-0.0232$, far from that threshold.
+
+## Status
+
+Nothing here has been peer reviewed. The proofs are short enough to check by hand. No claim is made that they are new: items like these may already have been settled in places we did not find. The note and scripts were prepared with assistance from Claude.

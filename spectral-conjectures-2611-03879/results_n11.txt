@@ -1,0 +1,10 @@
+n=11 flags=-c graphs=1006700565 time=3794s
+  C1     min margin +0.414214 at JQhTQiiTV~_   violations: 0 []
+  S1     min margin +1.436254 at JQhTQiiTVT?   violations: 0 []
+  S2     min margin +0.719698 at JQhTQiiTVT?   violations: 0 []
+  C2     min margin -0.023152 at J?`CQGoiAg?   violations: 1 [(-0.023152487443397263, 'J?`CQGoiAg?')]
+  C3     min margin -0.000000 at J???F~}~f{?   violations: 0 []
+  C4     min margin +1.000000 at J???????F~_   violations: 0 []
+  C5     min margin +5.700323 at J??CA?_s@[?   violations: 0 []
+  C6ii   min margin +0.000000 at J???????F~_   violations: 0 []
+  C6iii  min margin +0.430248 at J?AAD?oEAO?   violations: 0 []
