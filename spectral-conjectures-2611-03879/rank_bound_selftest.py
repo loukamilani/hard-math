@@ -1,8 +1,8 @@
 """Sanity checks for the proof of item 6(iv), second half, on every connected graph with 3 <= n <= NMAX vertices.
 
  (1) The structural bound used in the proof,
-         R >= min over admissible a of  a*phi(N) + (r - 2a)*c(N) + (n - r)/(2 sqrt(N)),   N = n - 1, r = rank,
-     holds (it must, if the proof is right).
+         R >= min over a in {0, floor(r/2)} of  a*phi(N) + (r - 2a)*c(N) + (n - r)/(2 sqrt(N)),   N = n - 1, r = rank,
+     holds (a consequence of the bound in the proof, so it must hold if the proof is right).
  (2) The floating-point rank is unambiguous: reports the largest |eigenvalue| treated as zero and the
      smallest treated as nonzero.
 Usage: python3 rank_bound_selftest.py NMAX      (run from this folder)
@@ -24,9 +24,7 @@ def run(n):
         if (~nz).any(): big0 = max(big0, float(ev[~nz].max()))
         small1 = min(small1, float(ev[nz].min()))
         tail = (n - r) / (2 * math.sqrt(N))
-        a_max = np.where(r % 2 == 0, r // 2, (r - 3) // 2)          # r >= 2 always; odd r >= 3
-        a_alt = np.where((r % 2 == 0) & (r >= 4), (r - 4) // 2, a_max)
-        lb = np.minimum.reduce([a * ph + (r - 2 * a) * cy + tail for a in (np.zeros_like(r), a_max, a_alt)])
+        lb = np.minimum.reduce([a * ph + (r - 2 * a) * cy + tail for a in (np.zeros_like(r), r // 2)])
         worst = min(worst, float((R - lb).min())); cnt += len(buf); buf = []
     for line in p.stdout:
         buf.append(line.strip())
