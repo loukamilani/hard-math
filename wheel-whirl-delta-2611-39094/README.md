@@ -2,7 +2,7 @@
 
 Status: not peer reviewed, prepared with assistance from Claude (Anthropic). The theorem was proved by one pass and checked by a second pass with its own enumeration program (`wheel_check.py`). This is a small result. The printed questions contain an index slip, and we prove the corrected statements, including the general value of $`\Delta`$.
 
-**Source.** *Matroid minors: $`M(K_4)`$, $`U_{d,2d}`$, $`F_7`$ and $`F_7^*`$*, [arXiv:2611.39094v1](https://arxiv.org/abs/2611.39094) (only version 1 exists). Jorge Ramírez Alfonsín is the submitting author.
+**Source.** "Matroid minors: $`M(K_4)`$, $`U_{d,2d}`$, $`F_7`$ and $`F_7^*`$", [arXiv:2611.39094v1](https://arxiv.org/abs/2611.39094) (only version 1 exists). Jorge Ramírez Alfonsín is the submitting author.
 
 ## Definitions
 
