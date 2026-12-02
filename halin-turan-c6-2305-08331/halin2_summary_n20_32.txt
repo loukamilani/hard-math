@@ -1,0 +1,9 @@
+N=24 searchnodes=6100798 c6free=33 bestLeaves=13 threshold3(n-1)/5=13.80 leafcounts: 13:33
+N=25 searchnodes=12305439 c6free=17 bestLeaves=14 threshold3(n-1)/5=14.40 leafcounts: 14:17
+N=26 searchnodes=24808326 c6free=72 bestLeaves=14 threshold3(n-1)/5=15.00 leafcounts: 14:72
+N=27 searchnodes=50001630 c6free=185 bestLeaves=15 threshold3(n-1)/5=15.60 leafcounts: 15:185
+N=28 searchnodes=100770584 c6free=272 bestLeaves=16 threshold3(n-1)/5=16.20 leafcounts: 15:234 16:38
+N=29 searchnodes=203094466 c6free=220 bestLeaves=16 threshold3(n-1)/5=16.80 leafcounts: 16:220
+N=30 searchnodes=409361331 c6free=833 bestLeaves=17 threshold3(n-1)/5=17.40 leafcounts: 16:546 17:287
+N=31 searchnodes=825220264 c6free=1322 bestLeaves=18 threshold3(n-1)/5=18.00 leafcounts: 17:1161 18:161
+N=32 searchnodes=1663738373 c6free=2927 bestLeaves=19 threshold3(n-1)/5=18.60 leafcounts: 17:1080 18:1804 19:43

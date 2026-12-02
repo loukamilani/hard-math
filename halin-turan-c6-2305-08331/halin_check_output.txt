@@ -1,0 +1,12 @@
+wheel W6 has a 6-cycle: True
+n=32 witness: n=32 leaves=19 e=50 (= n-1+leaves: True); 6-cycle: False; conjectured bound 8(n-1)/5 = 49.6; violated: True
+H_2: n=33 leaves=20 e=52 (= n-1+leaves: True); 6-cycle: False; conjectured bound 8(n-1)/5 = 51.2; violated: True
+H_3: n=49 leaves=30 e=78 (= n-1+leaves: True); 6-cycle: False; conjectured bound 8(n-1)/5 = 76.8; violated: True
+H_4: n=65 leaves=40 e=104 (= n-1+leaves: True); 6-cycle: False; conjectured bound 8(n-1)/5 = 102.4; violated: True
+H_5: n=81 leaves=50 e=130 (= n-1+leaves: True); 6-cycle: False; conjectured bound 8(n-1)/5 = 128.0; violated: True
+H_6: n=97 leaves=60 e=156 (= n-1+leaves: True); 6-cycle: False; conjectured bound 8(n-1)/5 = 153.6; violated: True
+H_7: n=113 leaves=70 e=182 (= n-1+leaves: True); 6-cycle: False; conjectured bound 8(n-1)/5 = 179.2; violated: True
+H_8: n=129 leaves=80 e=208 (= n-1+leaves: True); 6-cycle: False; conjectured bound 8(n-1)/5 = 204.8; violated: True
+networkx: n=32 witness: planar=True, cycle lengths <= 8 present: [3, 4, 5, 7, 8]; has 6-cycle: False
+networkx: H_2: planar=True, cycle lengths <= 8 present: [3, 4, 5, 7, 8]; has 6-cycle: False
+networkx: H_3: planar=True, cycle lengths <= 8 present: [3, 4, 5, 7, 8]; has 6-cycle: False

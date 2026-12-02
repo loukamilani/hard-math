@@ -1,0 +1,22 @@
+N=6 searchnodes=25 c6free=0 bestLeaves=-1 threshold3(n-1)/5=3.00 leafcounts:
+N=7 searchnodes=49 c6free=0 bestLeaves=-1 threshold3(n-1)/5=3.60 leafcounts:
+N=8 searchnodes=100 c6free=0 bestLeaves=-1 threshold3(n-1)/5=4.20 leafcounts:
+N=9 searchnodes=196 c6free=0 bestLeaves=-1 threshold3(n-1)/5=4.80 leafcounts:
+N=10 searchnodes=385 c6free=0 bestLeaves=-1 threshold3(n-1)/5=5.40 leafcounts:
+N=11 searchnodes=744 c6free=0 bestLeaves=-1 threshold3(n-1)/5=6.00 leafcounts:
+N=12 searchnodes=1445 c6free=0 bestLeaves=-1 threshold3(n-1)/5=6.60 leafcounts:
+N=13 searchnodes=2810 c6free=0 bestLeaves=-1 threshold3(n-1)/5=7.20 leafcounts:
+N=14 searchnodes=5524 c6free=0 bestLeaves=-1 threshold3(n-1)/5=7.80 leafcounts:
+N=15 searchnodes=10944 c6free=0 bestLeaves=-1 threshold3(n-1)/5=8.40 leafcounts:
+N=16 searchnodes=21895 c6free=0 bestLeaves=-1 threshold3(n-1)/5=9.00 leafcounts:
+N=17 searchnodes=44066 c6free=0 bestLeaves=-1 threshold3(n-1)/5=9.60 leafcounts:
+N=18 searchnodes=89066 c6free=0 bestLeaves=-1 threshold3(n-1)/5=10.20 leafcounts:
+N=19 searchnodes=180338 c6free=0 bestLeaves=-1 threshold3(n-1)/5=10.80 leafcounts:
+N=20 searchnodes=365330 c6free=0 bestLeaves=-1 threshold3(n-1)/5=11.40 leafcounts:
+N=21 searchnodes=739637 c6free=14 bestLeaves=12 threshold3(n-1)/5=12.00 leafcounts: 12:14
+N=22 searchnodes=1495983 c6free=45 bestLeaves=12 threshold3(n-1)/5=12.60 leafcounts: 12:45
+N=23 searchnodes=3022449 c6free=0 bestLeaves=-1 threshold3(n-1)/5=13.20 leafcounts:
+N=24 searchnodes=6100798 c6free=33 bestLeaves=13 threshold3(n-1)/5=13.80 leafcounts: 13:33
+N=25 searchnodes=12305439 c6free=17 bestLeaves=14 threshold3(n-1)/5=14.40 leafcounts: 14:17
+N=26 searchnodes=24808326 c6free=72 bestLeaves=14 threshold3(n-1)/5=15.00 leafcounts: 14:72
+N=27 searchnodes=50001630 c6free=185 bestLeaves=15 threshold3(n-1)/5=15.60 leafcounts: 15:185
