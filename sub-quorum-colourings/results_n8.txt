@@ -1,0 +1,38 @@
+verify_subquorum: all graphs of order 1..8 from nauty-geng
+
+Table: n, #graphs, #extremal (psi(G)+psi(coG)=n+2), extremal with certificate D/P/Q only-D/only-P/only-Q,
+       min sum m(n), max product, min(alpha+omega), min(f+fco)
+n=1 graphs=1 extremal=0  D=0 P=0 Q=0 onlyD=0 onlyP=0 onlyQ=0  m(n)=2 maxprod=1 minAlphaOmega=2 minForestSum=2  [M2 cross-check on 1 graphs]
+n=2 graphs=2 extremal=2  D=2 P=0 Q=0 onlyD=2 onlyP=0 onlyQ=0  m(n)=4 maxprod=4 minAlphaOmega=3 minForestSum=4  [M2 cross-check on 2 graphs]
+n=3 graphs=4 extremal=4  D=4 P=2 Q=0 onlyD=2 onlyP=0 onlyQ=0  m(n)=5 maxprod=6 minAlphaOmega=4 minForestSum=5  [M2 cross-check on 4 graphs]
+n=4 graphs=11 extremal=11  D=11 P=9 Q=1 onlyD=2 onlyP=0 onlyQ=0  m(n)=6 maxprod=9 minAlphaOmega=4 minForestSum=6  [M2 cross-check on 11 graphs]
+n=5 graphs=34 extremal=32  D=32 P=28 Q=4 onlyD=4 onlyP=0 onlyQ=0  m(n)=6 maxprod=12 minAlphaOmega=4 minForestSum=7  [M2 cross-check on 34 graphs]
+n=6 graphs=156 extremal=122  D=120 P=108 Q=16 onlyD=14 onlyP=0 onlyQ=0  m(n)=7 maxprod=16 minAlphaOmega=5 minForestSum=8  [M2 cross-check on 156 graphs]
+n=7 graphs=1044 extremal=538  D=512 P=458 Q=60 onlyD=80 onlyP=16 onlyQ=0  m(n)=7 maxprod=20 minAlphaOmega=5 minForestSum=9  [M2 cross-check on 1044 graphs]
+n=8 graphs=12346 extremal=3036  D=2772 P=2418 Q=262 onlyD=616 onlyP=198 onlyQ=2  m(n)=7 maxprod=25 minAlphaOmega=5 minForestSum=9  [M2 cross-check on 12346 graphs]
+
+Theorem 5 first-moment check, 2 <= n <= 10^6: largest log2(expected bad count) = -6.2463 at n=1065 (must be < 0)
+Small n: n, s = ceil(2 log2(en))+1, upper bound 2(s-1), trivial bound n+2
+  n= 2 s= 6 2(s-1)=10 n+2= 4
+  n= 3 s= 8 2(s-1)=14 n+2= 5
+  n= 4 s= 8 2(s-1)=14 n+2= 6
+  n= 5 s= 9 2(s-1)=16 n+2= 7
+  n= 6 s=10 2(s-1)=18 n+2= 8
+  n= 7 s=10 2(s-1)=18 n+2= 9
+  n= 8 s=10 2(s-1)=18 n+2=10
+  n= 9 s=11 2(s-1)=20 n+2=11
+  n=10 s=11 2(s-1)=20 n+2=12
+  n=11 s=11 2(s-1)=20 n+2=13
+  n=12 s=12 2(s-1)=22 n+2=14
+  n=13 s=12 2(s-1)=22 n+2=15
+  n=14 s=12 2(s-1)=22 n+2=16
+  n=15 s=12 2(s-1)=22 n+2=17
+  n=16 s=12 2(s-1)=22 n+2=18
+
+Examples:
+  double star S_{2,2}    n=6 psi(G)=5 psi(co-G)=3 sum-n=2 beta2+beta2co=7  certificate types: P Q
+  G?o}X{                 n=8 psi(G)=5 psi(co-G)=5 sum-n=2 beta2+beta2co=8  certificate types: Q
+  F?rF_                  n=7 psi(G)=5 psi(co-G)=4 sum-n=2 beta2+beta2co=8  certificate types: P
+  psi(K_n) = 2 and psi(empty graph) = n checked for 2 <= n <= 8
+
+TOTAL FAILURES: 0
