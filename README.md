@@ -3,4 +3,4 @@
 Worked examples, counterexamples, and small computational checks for hard math problems.
 
 - [Independent domination vs. maximal matching](independent-domination-counterexamples/) — a 50-vertex graph produces counterexamples in degrees 3, 6, 9, and every higher multiple of 3.
-- [Spectral graph conjectures of arXiv:2611.03879](spectral-conjectures-2611-03879/) — exhaustive check on all 1,006,700,565 connected graphs with 11 vertices, and short proofs of four items on the list.
+- [Spectral graph conjectures of arXiv:2611.03879](spectral-conjectures-2611-03879/) — exhaustive check on all 1,006,700,565 connected graphs with 11 vertices, and proofs of five items on the list.

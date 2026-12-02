@@ -1,6 +1,6 @@
 # Checks and short proofs for a list of spectral graph conjectures
 
-Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test to all 1,006,700,565 connected graphs on 11 vertices, and gives short proofs of four items on the list. [Paper](https://arxiv.org/abs/2611.03879)
+Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test to all 1,006,700,565 connected graphs on 11 vertices, and gives proofs of five items on the list. [Paper](https://arxiv.org/abs/2611.03879)
 
 Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edges. $\lambda_1\geq\lambda_2\geq\dots$ are the adjacency eigenvalues, $\mu_1\geq\mu_2\geq\dots$ the Laplacian eigenvalues, $\mathrm{rk}$ the rank of the adjacency matrix, $\Delta$ the maximum degree, and $R=\sum_{uv\in E}(d_ud_v)^{-1/2}$ the Randić index.
 
@@ -15,7 +15,7 @@ Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edge
 | 4 | $\lambda_1\leq R+\mu_2$ | No counterexample with at most 11 vertices |
 | 5 | $\mu_2+\mathrm{rk}\leq 2m$ | **True.** Proof below |
 | 6(i) | $R^2\geq(m+1)/2$ | **True.** Proof below |
-| 6(ii) | $\mu_2^2\geq4\lambda_2+1$ | No counterexample with at most 11 vertices |
+| 6(ii) | $\mu_2^2\geq4\lambda_2+1$ | **True.** Proof below |
 | 6(iii) | $\mu_1^2\geq4\lambda_2+8$ | No counterexample with at most 11 vertices |
 | 6(iv), first half | $R\geq\tfrac23\sqrt m+\tfrac13$ | **True.** Proof below |
 | 6(iv), second half | $R\geq\tfrac32\sqrt{\mathrm{rk}}+1-\tfrac32\sqrt2$ | No counterexample with at most 10 vertices |
@@ -47,10 +47,21 @@ Otherwise $G$ is a tree $T$. The rank of a tree is twice its matching number, so
 
 So $\mu_2+\mathrm{rk}\leq3\lfloor n/2\rfloor+1$, and this is at most $2n-2=2m$ for every odd $n\geq3$ and every even $n\geq6$. The remaining trees are $K_2$ ($0+2=2$), the path on four vertices ($2+4=6$) and the star on four vertices ($1+2\leq6$). A formal proof of this item has also been reported in a public issue tracker (`the-omega-institute/trureturing`, issue 26564), which we have not inspected.
 
-**Two reductions.** These are not proofs of the items, but they say where a counterexample would have to be.
+**Item 6(ii).** Two standard facts are used: adding edges or vertices to a graph cannot decrease any Laplacian eigenvalue, and deleting a vertex interlaces eigenvalues (for the adjacency matrix $\lambda_2(G)\leq\lambda_1(G-v)$; for the Laplacian, $\mu_2(G)$ is at least the second largest eigenvalue of the Laplacian with the row and column of $v$ deleted). `item6ii_cases.py` runs the finite checks quoted below.
 
-- Item 6(ii) holds whenever $\lambda_2\leq0$ or $\lambda_2\geq2$. The paper's Theorem 1 gives $\mu_2\geq\lambda_2+1$. If $\lambda_2\geq2$ then $\mu_2^2\geq(\lambda_2+1)^2\geq4\lambda_2+1$. If $\lambda_2\leq0$ and $n\geq3$ then $\mu_2\geq1\geq4\lambda_2+1$.
-- Item 6(iii) holds whenever $\Delta\geq4$, because $\mu_1\geq\Delta+1$ and $\lambda_2\leq\Delta$, and $(\Delta+1)^2\geq4\Delta+8$ once $\Delta\geq4$. Paths and cycles satisfy it too, so a counterexample would have maximum degree exactly 3.
+For $n=2$ the claim reads $0\geq-3$. Let $n\geq3$, so $\mu_2\geq1$ because $G$ contains a path on three vertices.
+
+1. If $\lambda_2\leq0$, then $\mu_2^2\geq1\geq4\lambda_2+1$.
+2. If $\lambda_2\geq2$, the paper's Theorem 1, $\mu_2\geq\lambda_2+1$, gives $\mu_2^2\geq\lambda_2^2+2\lambda_2+1\geq4\lambda_2+1$.
+3. Otherwise $0<\lambda_2<2$, so $4\lambda_2+1<9$ and it is enough to show $\mu_2\geq3$ wherever possible.
+
+   - *Two vertices of degree at least 3.* Pick three edges at each. Their union is one of seven small graphs, according to whether the two vertices are adjacent and how many neighbours they share, and each has $\mu_2\geq3$. So $\mu_2(G)\geq3$.
+   - *No vertex of degree at least 3.* Then $G$ is a path or a cycle. For a path, $\mu_2=2+2\cos(2\pi/n)$, which is at least 3 for $n\geq6$, and $n=3,4,5$ are checked directly. For a cycle, $\mu_2\geq2+2c$ and $\lambda_2=2c$ with $c=\cos(2\pi/n)$, and $(2+2c)^2-8c-1=4c^2+3>0$.
+   - *Exactly one vertex $h$ of degree at least 3.* Then $G-h$ is a disjoint union of paths, each joined to $h$ at one end (a leg) or at both ends (a petal). Let $L$ be the largest number of vertices in one of these paths. If $L=1$ the graph is a star and $\lambda_2=0$. If $L\geq6$, delete the row and column of $h$ from the Laplacian: the block of the longest path has second largest eigenvalue $2+2\cos\frac{4\pi}{2L+1}$ for a leg and $2+2\cos\frac{2\pi}{L+1}$ for a petal, both above 3, so $\mu_2\geq3$. If $2\leq L\leq5$, then $\lambda_2\leq\lambda_1(G-h)=2\cos\frac{\pi}{L+1}$, and $G$ contains either the spider with legs of lengths $L,1,1$ or the cycle on $L+1$ vertices with one pendant vertex. For $L=2,3,4,5$ these eight graphs have $\mu_2$ equal to $2.311,\ 3,\ 3.360,\ 3.564$ (spiders) and $3,\ 2.689,\ 3.618,\ 3.414$ (cycles with a pendant vertex), each at least the required $\sqrt{8\cos\frac{\pi}{L+1}+1}=2.236,\ 2.580,\ 2.734,\ 2.816$.
+
+Equality holds for stars.
+
+**A reduction for item 6(iii).** This is not a proof, but it says where a counterexample would have to be. The item holds whenever $\Delta\geq4$, because $\mu_1\geq\Delta+1$ and $\lambda_2\leq\Delta$, and $(\Delta+1)^2\geq4\Delta+8$ once $\Delta\geq4$. Paths and cycles satisfy it too, so a counterexample would have maximum degree exactly 3.
 
 ## Exhaustive data
 
@@ -95,6 +106,7 @@ python3 exhaustive_check.py 11 2048   # all graphs on 11 vertices; about an hour
 python3 rank_vs_randic.py 10 2        # smallest Randic index per rank, up to 10 vertices, 2 processes
 python3 tree_check.py 17              # mu_2 <= ceil(n/2) and item 5 on every tree up to 17 vertices
 python3 item3_steps.py 9              # the three steps of the proof of item 3, up to 9 vertices
+python3 item6ii_cases.py              # the finite checks in the proof of item 6(ii); needs networkx
 ```
 
 `results_n6_to_10.txt` and `results_n11.txt` are the raw outputs behind the first table. Eigenvalues are computed in double precision; a violation is counted when a margin is below $-10^{-9}$, and an eigenvalue is treated as zero for the rank when its absolute value is below $10^{-7}$. The one violation found has margin $-0.0232$, far from that threshold.
