@@ -1,6 +1,6 @@
 # Checks and short proofs for a list of spectral graph conjectures
 
-Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test to all 1,006,700,565 connected graphs on 11 vertices, gives proofs of six items on the list, and derives three more from a theorem announced in 2026. [Paper](https://arxiv.org/abs/2611.03879)
+Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test of items 1 to 5, 6(ii) and 6(iii) to all 1,006,700,565 connected graphs on 11 vertices, gives short self-contained proofs of six items on the list, and derives three more from a theorem announced in 2026. Several items were also taken up by others within days of the paper; the section on prior work says which. [Paper](https://arxiv.org/abs/2611.03879)
 
 Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edges. $\lambda_1\geq\lambda_2\geq\dots$ are the adjacency eigenvalues, $\mu_1\geq\mu_2\geq\dots$ the Laplacian eigenvalues, $\mathrm{rk}$ the rank of the adjacency matrix, $\Delta$ the maximum degree, and $R=\sum_{uv\in E}(d_ud_v)^{-1/2}$ the Randić index.
 
@@ -10,16 +10,16 @@ Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edge
 | --- | --- | --- |
 | 1 | $R\geq\lambda_2+1$ | True, given the square-energy theorem. Derivation below |
 | 1a, 1b | $2m\geq\lambda_1^2+(\lambda_2+1)^2$ and $m\geq\lambda_1(\lambda_2+1)$ | True, given the square-energy theorem. Derivation below |
-| 2 | $\lambda_2\leq\mu_1-2$ | False. Exactly one counterexample with at most 11 vertices |
-| 3 | $2R\leq\mathrm{rk}\cdot\lambda_1$ | **True.** Proof below |
-| 4 | $\lambda_1\leq R+\mu_2$ | **True.** Proof below |
-| 5 | $\mu_2+\mathrm{rk}\leq 2m$ | **True.** Proof below |
+| 2 | $\lambda_2\leq\mu_1-2$ | False (known). Exactly one counterexample with at most 11 vertices |
+| 3 | $2R\leq\mathrm{rk}\cdot\lambda_1$ | **True.** Proof below. Also follows from a published theorem |
+| 4 | $\lambda_1\leq R+\mu_2$ | **True.** Proof below. Proved earlier by others |
+| 5 | $\mu_2+\mathrm{rk}\leq 2m$ | **True.** Proof below. An outline was posted earlier by others |
 | 6(i) | $R^2\geq(m+1)/2$ | **True.** Proof below |
 | 6(ii) | $\mu_2^2\geq4\lambda_2+1$ | **True.** Proof below |
 | 6(iii) | $\mu_1^2\geq4\lambda_2+8$ | No counterexample with at most 16 vertices |
 | 6(iv), first half | $R\geq\tfrac23\sqrt m+\tfrac13$ | **True.** Proof below |
-| 6(iv), second half | $R\geq\tfrac32\sqrt{\mathrm{rk}}+1-\tfrac32\sqrt2$ | No counterexample with at most 10 vertices |
-| 7 | $R\geq\mathrm{rad}+\sqrt2-\tfrac32$ | Not examined |
+| 6(iv), second half | $R\geq\tfrac32\sqrt{\mathrm{rk}}+1-\tfrac32\sqrt2$ | No counterexample with at most 10 vertices, none found by search up to 26 |
+| 7 | $R\geq\mathrm{rad}+\sqrt2-\tfrac32$ | Not examined. This is the Caporossi–Hansen conjecture |
 
 ## Proofs
 
@@ -29,18 +29,27 @@ The paper's Theorem 2 (Favaron, Mahéo, Saclé) gives $m\leq\lambda_1R$ and its 
 
 $$\lambda_1^2\leq 2m-n+1\leq\frac{s^2-1}{4}-\frac{s-1}{2}=\frac{(s-1)^2}{4}.$$
 
-Hence $\lambda_1\leq(s-1)/2$ and $R\geq m/\lambda_1\geq 2m/(s-1)=(s+1)/4$. This lower bound in terms of the number of edges is classical in the literature on the Randić index; the point here is only that it follows in three lines from two results the paper already proves.
+Hence $\lambda_1\leq(s-1)/2$ and $R\geq m/\lambda_1\geq 2m/(s-1)=(s+1)/4$. So the bound follows in three lines from two results the paper already proves.
 
 **Item 6(i).** By the size bound, $R^2\geq(s+1)^2/16=(8m+2+2s)/16\geq(8m+8)/16$, because $s\geq3$.
 
 **Item 6(iv), first half.** $(s+1)/4\geq(2\sqrt m+1)/3$ is equivalent to $3s\geq8\sqrt m+1$. Squaring, this is $72m+9\geq64m+16\sqrt m+1$, that is $8(\sqrt m-1)^2\geq0$.
 
-**Items 1, 1a and 1b.** These follow from a result that is itself recent. Write $s^-$ for the sum of the squares of the negative adjacency eigenvalues. Liu, Tang and Zhang announced a proof that $s^-\geq n-1$ for every connected graph, a conjecture of Elphick, Farber, Goldberg and Wocjan. Their paper is a preprint, so the three items are proved here only relative to it. [Preprint](https://arxiv.org/abs/2607.18031)
+**Items 1, 1a and 1b.** These follow from a result that is itself recent. Write $s^-$ for the sum of the squares of the negative adjacency eigenvalues. Liu, Tang and Zhang announced a proof that both $s^-$ and its positive counterpart are at least $n-1$ for every connected graph, a conjecture of Elphick, Farber, Goldberg and Wocjan. Only $s^-\geq n-1$ is needed here. Their paper is a preprint, so the three items are proved here only relative to it. [Preprint](https://arxiv.org/abs/2607.18031)
 
-Grant $s^-\geq n-1$. The squares of all eigenvalues sum to $2m$, so the squares of the positive eigenvalues sum to at most $2m-n+1$. We also use the classical bound $\lambda_2\leq n/2-1$ and the fact that $\lambda_2\geq-1$.
+Grant $s^-\geq n-1$. The squares of all eigenvalues sum to $2m$, so the squares of the positive eigenvalues sum to at most $2m-n+1$. We also use two facts about $\lambda_2$.
+
+- $\lambda_2\geq-1$, by interlacing with an edge, which is an induced subgraph with eigenvalues $1$ and $-1$.
+- $\lambda_2\leq n/2-1$. This bound is known (it is usually credited to Hong); here is a proof. Every graph $H$ on $n$ vertices has smallest adjacency eigenvalue at least $-n/2$: if $x$ is a unit eigenvector for it, $P$ is the set of vertices where $x$ is positive and $Q$ is the rest, then edges inside $P$ or inside $Q$ contribute nonnegative terms to $x^{\mathsf T}A_Hx$, so
+
+$$x^{\mathsf T}A_Hx\geq-2\sum_{u\in P}\lvert x_u\rvert\sum_{v\in Q}\lvert x_v\rvert\geq-2\sqrt{\lvert P\rvert\,\lvert Q\rvert}\,\lVert x_P\rVert\,\lVert x_Q\rVert\geq-\sqrt{\lvert P\rvert\,\lvert Q\rvert}\geq-\frac n2.$$
+
+  Now write the adjacency matrix of $G$ as $(J-I)-\bar A$, where $J$ is the all-ones matrix and $\bar A$ is the adjacency matrix of the complement. The second largest eigenvalue of $J-I$ is $-1$, so Weyl's inequality gives $\lambda_2(G)\leq-1-\lambda_{\min}(\bar A)\leq n/2-1$.
+
+With these, there are two cases.
 
 - If $\lambda_2\geq0$, then $\lambda_1^2+\lambda_2^2\leq2m-n+1$, so $\lambda_1^2+(\lambda_2+1)^2\leq2m-n+1+2\lambda_2+1\leq2m$.
-- If $\lambda_2<0$, then $\lambda_1^2\leq2m-n+1$ and $(\lambda_2+1)^2\leq1\leq n-1$, so again $\lambda_1^2+(\lambda_2+1)^2\leq2m$.
+- If $\lambda_2<0$, then $\lambda_1^2\leq2m-n+1$ and $(\lambda_2+1)^2\leq1\leq n-1$, so again $\lambda_1^2+(\lambda_2+1)^2\leq2m$. (This case occurs only for complete graphs.)
 
 This is item 1a. Since $\lambda_2+1\geq0$, the inequality $2\lambda_1(\lambda_2+1)\leq\lambda_1^2+(\lambda_2+1)^2$ gives item 1b, and then $R\geq m/\lambda_1\geq\lambda_2+1$ by the paper's Theorem 2, which is item 1. The paper itself notes that 1a implies 1b implies 1; the new step is that 1a follows from the square-energy bound. `item1_steps.py` checks the ingredients on every small graph.
 
@@ -48,21 +57,21 @@ This is item 1a. Since $\lambda_2+1\geq0$, the inequality $2\lambda_1(\lambda_2+
 
 $$\mathrm{rk}\geq\sum_i\nu_i^2=\mathrm{tr}(N^2)=2\sum_{uv\in E}\frac{1}{d_ud_v}.$$
 
-By the Cauchy–Schwarz inequality, $R^2\leq m\sum_{uv\in E}1/(d_ud_v)$, so $\mathrm{rk}\geq2R^2/m$. Finally $m\leq\lambda_1R$, the paper's Theorem 2, gives $2R^2/m\geq2R/\lambda_1$, which is the claim. Equality throughout forces every nonzero $\nu_i$ to be $1$ or $-1$. For a connected graph that means rank 2, so the graph is complete bipartite, and complete bipartite graphs do give equality. `item3_steps.py` checks the three inequalities of this chain separately on every small graph.
+By the Cauchy–Schwarz inequality, $R^2\leq m\sum_{uv\in E}1/(d_ud_v)$, so $\mathrm{rk}\geq2R^2/m$. Finally $m\leq\lambda_1R$, the paper's Theorem 2, gives $2R^2/m\geq2R/\lambda_1$, which is the claim. Equality throughout forces every nonzero $\nu_i$ to be $1$ or $-1$. For a connected graph the eigenvalue $1$ of $N$ is simple, and the $\nu_i$ sum to $\mathrm{tr}\,N=0$, so $-1$ occurs exactly once and the rank is 2. Moreover $-1$ is an eigenvalue of $N$ only when the graph is bipartite, and a connected bipartite graph that is not complete bipartite contains an induced path on four vertices, which has rank 4. So the graph is complete bipartite, and complete bipartite graphs do give equality. `item3_steps.py` checks the three inequalities of this chain separately on every small graph.
 
 **Item 4.** For $n=2$ both sides equal 1. Let $n\geq3$, let $u$ be a vertex of maximum degree $\Delta$, and let $d_2$ be the second largest degree. The adjacency matrix is the sum of the adjacency matrix of the star at $u$, whose largest eigenvalue is $\sqrt\Delta$, and that of $G-u$. By Weyl's inequality,
 
 $$\lambda_1(G)\leq\sqrt\Delta+\lambda_1(G-u).$$
 
-Every vertex of $G-u$ has degree at most $d_2$, so $\lambda_1(G-u)\leq d_2$, and $d_2\leq\mu_2$ by the theorem of Li and Pan on the second largest Laplacian eigenvalue. Finally $\sqrt\Delta\leq\sqrt{n-1}\leq R$ by the Bollobás–Erdős bound. Together, $\lambda_1\leq R+\mu_2$. `item4_steps.py` checks the five inequalities separately on every small graph. This item has also been reported settled in a public issue tracker (`the-omega-institute/trureturing`), which we have not inspected.
+Every vertex of $G-u$ has degree at most $d_2$, so $\lambda_1(G-u)\leq d_2$, and $d_2\leq\mu_2$ by the theorem of Li and Pan on the second largest Laplacian eigenvalue. Finally $\sqrt\Delta\leq\sqrt{n-1}\leq R$ by the Bollobás–Erdős bound. Together, $\lambda_1\leq R+\mu_2$. `item4_steps.py` checks the five inequalities separately on every small graph. An earlier proof by others uses the same ingredients; see the section on prior work.
 
-**Item 5.** If $m\geq n$, then $\mu_2\leq\mu_1\leq n$ and $\mathrm{rk}\leq n$, so $\mu_2+\mathrm{rk}\leq2n\leq2m$.
+**Item 5.** The largest Laplacian eigenvalue of a graph is at most its number of vertices, because the Laplacians of a graph and of its complement are positive semidefinite and sum to $nI-J$. So if $m\geq n$, then $\mu_2\leq\mu_1\leq n$ and $\mathrm{rk}\leq n$, giving $\mu_2+\mathrm{rk}\leq2n\leq2m$.
 
-Otherwise $G$ is a tree $T$. The rank of a tree is twice its matching number, so $\mathrm{rk}\leq2\lfloor n/2\rfloor$. We claim $\mu_2\leq\lfloor n/2\rfloor+1$ for $n\geq3$. Let $v$ be a centroid of $T$, so every component of $T-v$ has at most $\lfloor n/2\rfloor$ vertices. Delete the row and column of $v$ from the Laplacian of $T$. By Cauchy interlacing, $\mu_2$ is at most the largest eigenvalue of what remains. That matrix is block diagonal with one block per component $C$ of $T-v$, and the block of $C$ is the Laplacian of $C$ with $1$ added on the diagonal at the neighbour $u$ of $v$. This block is in turn the Laplacian of the tree $C^+$, obtained from $C$ by hanging a new leaf on $u$, with the row and column of the new leaf deleted. Its largest eigenvalue is therefore at most $\mu_1(C^+)$, which is at most the number of vertices of $C^+$, that is at most $\lfloor n/2\rfloor+1$.
+Otherwise $G$ is a tree $T$. The rank of a tree is twice its matching number (Cvetković and Gutman), so $\mathrm{rk}\leq2\lfloor n/2\rfloor$. We claim $\mu_2\leq\lfloor n/2\rfloor+1$ for $n\geq3$. Let $v$ be a centroid of $T$, so every component of $T-v$ has at most $\lfloor n/2\rfloor$ vertices. Delete the row and column of $v$ from the Laplacian of $T$. By Cauchy interlacing, $\mu_2$ is at most the largest eigenvalue of what remains. That matrix is block diagonal with one block per component $C$ of $T-v$, and the block of $C$ is the Laplacian of $C$ with $1$ added on the diagonal at the neighbour $u$ of $v$. This block is in turn the Laplacian of the tree $C^+$, obtained from $C$ by hanging a new leaf on $u$, with the row and column of the new leaf deleted. Its largest eigenvalue is therefore at most $\mu_1(C^+)$, which is at most the number of vertices of $C^+$, that is at most $\lfloor n/2\rfloor+1$.
 
-So $\mu_2+\mathrm{rk}\leq3\lfloor n/2\rfloor+1$, and this is at most $2n-2=2m$ for every odd $n\geq3$ and every even $n\geq6$. The remaining trees are $K_2$ ($0+2=2$), the path on four vertices ($2+4=6$) and the star on four vertices ($1+2\leq6$). A formal proof of this item has also been reported in a public issue tracker (`the-omega-institute/trureturing`, issue 26564), which we have not inspected.
+So $\mu_2+\mathrm{rk}\leq3\lfloor n/2\rfloor+1$, and this is at most $2n-2=2m$ for every odd $n\geq3$ and every even $n\geq6$. The remaining trees are $K_2$ ($0+2=2$), the path on four vertices ($2+4=6$) and the star on four vertices ($1+2\leq6$). A proof outline by others predates this one; see the section on prior work.
 
-**Item 6(ii).** Two standard facts are used: adding edges or vertices to a graph cannot decrease any Laplacian eigenvalue, and deleting a vertex interlaces eigenvalues (for the adjacency matrix $\lambda_2(G)\leq\lambda_1(G-v)$; for the Laplacian, $\mu_2(G)$ is at least the second largest eigenvalue of the Laplacian with the row and column of $v$ deleted). `item6ii_cases.py` runs the finite checks quoted below.
+**Item 6(ii).** Two standard facts are used: adding edges or vertices to a graph cannot decrease the $i$-th largest Laplacian eigenvalue for any $i$, and deleting a vertex interlaces eigenvalues (for the adjacency matrix $\lambda_2(G)\leq\lambda_1(G-v)$; for the Laplacian, $\mu_2(G)$ is at least the second largest eigenvalue of the Laplacian with the row and column of $v$ deleted). `item6ii_cases.py` runs the finite checks quoted below.
 
 For $n=2$ the claim reads $0\geq-3$. Let $n\geq3$, so $\mu_2\geq1$ because $G$ contains a path on three vertices.
 
@@ -76,7 +85,11 @@ For $n=2$ the claim reads $0\geq-3$. Let $n\geq3$, so $\mu_2\geq1$ because $G$ c
 
 Equality holds for stars.
 
-**A reduction for item 6(iii).** This is not a proof, but it says where a counterexample would have to be. The item holds whenever $\Delta\geq4$, because $\mu_1\geq\Delta+1$ and $\lambda_2\leq\Delta$, and $(\Delta+1)^2\geq4\Delta+8$ once $\Delta\geq4$. Paths and cycles satisfy it too, so a counterexample would have maximum degree exactly 3. It would also need $\lambda_2>2$, since $\mu_1\geq4$ when $\Delta=3$. `subcubic.py` runs over every connected graph with maximum degree at most 3 and up to 16 vertices (4,101,318 graphs of order 16) and finds none: among those with $\lambda_2>2$ the smallest value of $\mu_1^2-4\lambda_2-8$ decreases with the order towards 1 (it is $+1.03$ at 16 vertices). Together with the reduction, the item holds for every connected graph with at most 16 vertices.
+**A reduction for item 6(iii).** This is not a proof, but it says where a counterexample would have to be. The item holds whenever $\Delta\geq4$, because $\mu_1\geq\Delta+1$ (Grone and Merris) and $\lambda_2\leq\Delta$, and $(\Delta+1)^2\geq4\Delta+8$ once $\Delta\geq4$.
+
+Paths and cycles satisfy it too. For an even cycle $\mu_1=4$ and $\lambda_2<2$. For an odd cycle, with $c=\cos(\pi/n)$, we have $\mu_1=2+2c$ and $4\lambda_2+8=16c^2$, and $2+2c\geq4c$. For the path, $\mu_1=2+2\cos(\pi/n)$ and $\lambda_2=2\cos\frac{2\pi}{n+1}$, and the claim reduces to $\sqrt2\,\sin\frac{\pi}{2n+2}\geq\sin\frac{\pi}{2n}$. That is an equality for $n=2$, and for $n\geq3$ it holds because $\sin(tx)\leq t\sin x$ for $t\geq1$ and $(n+1)/n\leq\sqrt2$.
+
+So a counterexample would have maximum degree exactly 3. It would also need $\lambda_2>2$, since $\mu_1\geq4$ when $\Delta=3$. `subcubic.py` runs over every connected graph with maximum degree at most 3 and up to 16 vertices (4,101,318 graphs of order 16) and finds none: among those with $\lambda_2>2$ the smallest value of $\mu_1^2-4\lambda_2-8$ has decreased at every order checked and is $+1.03$ at 16 vertices. Together with the reduction, the item holds for every connected graph with at most 16 vertices.
 
 ## Exhaustive data
 
@@ -93,7 +106,7 @@ Equality holds for stars.
 
 The zeros are equality cases: complete bipartite graphs for item 3 and stars for item 6(ii). The minimum for item 4 is exactly 1, also at stars. For item 1 the minimum on even orders is attained by two equal cliques joined by an edge and tends to 0 as the cliques grow.
 
-**The counterexample to item 2.** Among all connected graphs with at most 11 vertices, exactly one violates $\lambda_2\leq\mu_1-2$: graph6 string ``J?`CQGoiAg?``, which is two copies of $K_4$ minus an edge joined by a path with three inner vertices. It has $\lambda_2\approx2.6412$ and $\mu_1\approx4.6180$. This graph had already been reported publicly as a counterexample (the repository `Sulayman22S/gap-is-one`, which we have not inspected). What the exhaustive run adds is that it is the smallest counterexample and the only one of its order. Lengthening the path keeps the violation: for 3 to 40 inner vertices the gap $\mu_1-2-\lambda_2$ stays negative and decreases towards about $-0.077$.
+**The counterexample to item 2.** Among all connected graphs with at most 11 vertices, exactly one violates $\lambda_2\leq\mu_1-2$: graph6 string ``J?`CQGoiAg?``, which is two copies of $K_4$ minus an edge joined by a path with three inner vertices, the path being attached at a vertex of degree 2 in each copy. It has $\lambda_2\approx2.6412$ and $\mu_1\approx4.6180$. The counterexample is not ours: it was published by Sulaymon Sadullo in November 2026, together with the fact that the inequality fails for every order from 11 on (see prior work). What the exhaustive run adds is that it is the smallest counterexample and the only one of its order. Lengthening the path keeps the violation: for 3 to 40 inner vertices the gap $\mu_1-2-\lambda_2$ stays negative and decreases towards about $-0.077$.
 
 **Item 6(iv), second half.** `rank_vs_randic.py` records the smallest Randić index for each rank over all connected graphs with at most 10 vertices.
 
@@ -109,15 +122,19 @@ The zeros are equality cases: complete bipartite graphs for item 3 and stars for
 | 9 | 3.9659 | 3.3787 | +0.5872 |
 | 10 | 4.2190 | 3.6221 | +0.5969 |
 
-The tightest cases are the triangle (rank 3) and the triangle with a pendant vertex (rank 4). The smallest Randić index grows roughly linearly with the rank while the bound grows like its square root, so the margin widens.
+The tightest cases are the triangle (rank 3) and the triangle with a pendant vertex (rank 4). Within this range the smallest Randić index grows roughly linearly with the rank while the bound grows like its square root, so the margin widens; nothing is proved beyond 10 vertices.
+
+Since $R\geq\sqrt{n-1}$, a graph of rank $r$ can only fail if $n\leq(\tfrac32\sqrt r+1-\tfrac32\sqrt2)^2+1$. For $r\leq8$ that means at most 10 vertices, so the item holds for every connected graph of rank at most 8.
+
+`anneal_rank_randic.py` is a heuristic search for larger counterexamples. Simulated annealing over connected graphs on 11, 12, 14, 16, 20 and 26 vertices found no violation; the smallest margins it reached were $+0.80$, $+0.87$, $+1.15$, $+1.45$, $+2.08$ and $+3.33$. Annealing does not find true minima, so these figures are upper bounds on the smallest margin at each order, not evidence of what the minimum is.
 
 ## Reproduce
 
-The scripts need Python 3 with numpy, and `nauty-geng` from the nauty package. `tree_check.py` also needs networkx and `nauty-gentreeg`.
+The scripts need Python 3 with numpy, and `nauty-geng` from the nauty package. `tree_check.py` also needs networkx and `nauty-gentreeg`. Run them from this folder, since the helper scripts import `exhaustive_check.py`.
 
 ```sh
-python3 exhaustive_check.py 10 64     # all 11,716,571 connected graphs on 10 vertices, split into 64 parts
-python3 exhaustive_check.py 11 2048   # all graphs on 11 vertices; about an hour on four cores
+python3 exhaustive_check.py 10 64 2   # all 11,716,571 connected graphs on 10 vertices, in 64 parts, 2 processes
+python3 exhaustive_check.py 11 2048 4 # all graphs on 11 vertices, 4 processes; about an hour
 python3 rank_vs_randic.py 10 2        # smallest Randic index per rank, up to 10 vertices, 2 processes
 python3 tree_check.py 17              # mu_2 <= ceil(n/2) and item 5 on every tree up to 17 vertices
 python3 item1_steps.py 9              # the ingredients behind items 1, 1a, 1b, up to 9 vertices
@@ -125,10 +142,33 @@ python3 item3_steps.py 9              # the three steps of the proof of item 3, 
 python3 item4_steps.py 9              # the five inequalities in the proof of item 4, up to 9 vertices
 python3 item6ii_cases.py              # the finite checks in the proof of item 6(ii); needs networkx
 python3 subcubic.py 16 4              # item 6(iii) on all graphs of maximum degree 3 up to 16 vertices, 4 processes
+python3 anneal_rank_randic.py 11 12 14 16 20 26   # heuristic search for item 6(iv), second half
 ```
 
 `results_n6_to_10.txt` and `results_n11.txt` are the raw outputs behind the first table. Eigenvalues are computed in double precision; a violation is counted when a margin is below $-10^{-9}$, and an eigenvalue is treated as zero for the rank when its absolute value is below $10^{-7}$. The one violation found has margin $-0.0232$, far from that threshold.
 
+## Prior work
+
+The paper appeared in early November 2026 and several items were taken up in public within days. This is what we know of, from pages read on 2 December 2026. We read the pages cited, not the Lean files they point to.
+
+- **Item 2.** The counterexample is due to Sulaymon Sadullo (repository `Sulayman22S/gap-is-one`, November 2026). That repository states that the inequality fails on 11 vertices and on every larger order, and that the constant 1 in $\lambda_2\leq\mu_1-1$ cannot be improved, with a Lean proof. The exhaustive run here adds only that nothing smaller exists and that the graph is unique at order 11.
+- **Item 3.** It follows from a theorem of Arizmendi and Arizmendi: the energy of a graph, the sum of the absolute values of its adjacency eigenvalues, is at least $2R$. The energy is at most $\mathrm{rk}\cdot\lambda_1$. The proof above is a different and self-contained argument.
+- **Item 4.** Proved earlier in the issue tracker of `the-omega-institute/trureturing` (issue 26532, opened 4 November 2026 and closed 13 November citing a Lean formalisation). Its outline uses the same three ingredients in a slightly different form.
+- **Item 5.** A proof outline by reduction to trees was posted in the same tracker (issue 26564, 4 November 2026). The issue was still open when we read it.
+- **Items 6(i) and 6(iv), first half.** Issue 29416 of the same tracker records these two as covered and lists 6(ii), 6(iii) and the second half of 6(iv) as unresolved.
+- **Items 1, 1a, 1b and 6(ii).** We found no earlier proof. Issue 26398 of the same tracker took up item 1 and was closed without a result. This describes our search, not the literature.
+
+## References
+
+- G. Arizmendi, O. Arizmendi, Energy of a graph and Randić index, Linear Algebra Appl. 609 (2021) 332–338.
+- B. Bollobás, P. Erdős, Graphs of extremal weights, Ars Combin. 50 (1998) 225–233. ($R\geq\sqrt{n-1}$.)
+- D. Cvetković, I. Gutman, The algebraic multiplicity of the number zero in the spectrum of a bipartite graph, Mat. Vesnik 9 (1972) 141–150. (Rank of a tree.)
+- O. Favaron, M. Mahéo, J.-F. Saclé, Some eigenvalue properties in graphs (conjectures of Graffiti II), Discrete Math. 111 (1993) 197–220. ($m\leq\lambda_1R$.)
+- R. Grone, R. Merris, The Laplacian spectrum of a graph II, SIAM J. Discrete Math. 7 (1994) 221–229. ($\mu_1\geq\Delta+1$.)
+- Y. Hong, A bound on the spectral radius of graphs, Linear Algebra Appl. 108 (1988) 135–139. ($\lambda_1^2\leq2m-n+1$.)
+- J.-S. Li, Y.-L. Pan, A note on the second largest eigenvalue of the Laplacian matrix of a graph, Linear Multilinear Algebra 48 (2000) 117–121. ($\mu_2\geq d_2$ for connected graphs with at least three vertices.)
+- Y. Liu, Q. Tang, S. Zhang, The positive and negative square-energy conjecture, preprint arXiv:2607.18031 (2026). ($\min(s^+,s^-)\geq n-1$.)
+
 ## Status
 
-Nothing here has been peer reviewed. The proofs are short enough to check by hand. No claim is made that they are new: items like these may already have been settled in places we did not find. The note and scripts were prepared with assistance from Claude.
+Nothing here has been peer reviewed. The proofs are short enough to check by hand, and an independent read-through found no failing step. Only the proof of item 6(ii) and the derivation of items 1, 1a and 1b appear to be new, and even that rests on a search that may have missed something. The note and scripts were prepared with assistance from Claude.

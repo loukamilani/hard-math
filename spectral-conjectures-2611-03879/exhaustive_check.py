@@ -49,9 +49,10 @@ def work(args):
     flush(); p.wait()
     return cnt, best, viol
 if __name__ == "__main__":
-    n = int(sys.argv[1]); mod = int(sys.argv[2]); flags = sys.argv[3] if len(sys.argv) > 3 else "-c"
+    n = int(sys.argv[1]); mod = int(sys.argv[2]); procs = int(sys.argv[3]) if len(sys.argv) > 3 else 2
+    flags = sys.argv[4] if len(sys.argv) > 4 else "-c"
     t = time.time()
-    with Pool(2) as pool:
+    with Pool(procs) as pool:
         out = pool.map(work, [(n, r, mod, flags) for r in range(mod)], chunksize=1)
     tot = sum(o[0] for o in out)
     print(f"n={n} flags={flags} graphs={tot} time={time.time()-t:.0f}s")

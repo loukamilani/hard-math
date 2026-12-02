@@ -1,0 +1,7 @@
+K_s joined to a perfect matching on N vertices, s=1..8, N=2..80: smallest margin +0.0232 at (s,N)=(1, 2)
+n=11: smallest margin found by annealing +0.7992 at JG{GWqGA?O?
+n=12: smallest margin found by annealing +0.8747 at K~Fo?JuOC?C?
+n=14: smallest margin found by annealing +1.1546 at MA@qyl?C?A??Tpto_
+n=16: smallest margin found by annealing +1.4497 at OyJ_GBcxW@[exL?@O???C
+n=20: smallest margin found by annealing +2.0754 at S@K_@ox]W_???G?OF]@rhM[K??GO?Dr`o
+n=26: smallest margin found by annealing +3.3327 at Y?WAQTiqoO?OUsQsHyOA?Qww??AVfWO???@?Qsy_???g???QsqO??A??
