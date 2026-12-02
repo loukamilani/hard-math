@@ -1,0 +1,130 @@
+Independent verification, backbite reconfiguration (arXiv:2610.05068, Conj. 7.8)
+python 3.13.18, networkx 3.7, geng=nauty-geng
+
+==============================================================================
+1. Ore graphs: explicit R(G) for n <= 8   [t=0s]
+==============================================================================
+n=3: 1 Ore graphs (1 Dirac), 3 Hamiltonian paths in total, R(G) disconnected for 0
+n=4: 3 Ore graphs (3 Dirac), 22 Hamiltonian paths in total, R(G) disconnected for 0
+n=5: 5 Ore graphs (3 Dirac), 152 Hamiltonian paths in total, R(G) disconnected for 0
+n=6: 21 Ore graphs (19 Dirac), 1989 Hamiltonian paths in total, R(G) disconnected for 0
+n=7: 68 Ore graphs (29 Dirac), 30716 Hamiltonian paths in total, R(G) disconnected for 0
+n=8: 503 Ore graphs (424 Dirac), 943908 Hamiltonian paths in total, R(G) disconnected for 0
+n=9: number of Ore graphs = 4942 (count only)
+n=10: number of graphs with minimum degree >= 5 = 108376 (count only)
+
+==============================================================================
+2. Statement tests on all Ore graphs, n <= 8 (uses R(G) from section 1)   [t=43s]
+==============================================================================
+Note: section 1 found R(G) connected for all these graphs, so these tests cannot fail;
+they are run as stated in the brief, as a consistency check of the code.
+n=3: Reversal Lemma 9 instances, 0 failures; L1 3 (w, path of G-w) pairs, 0 failures; L3 9 (w, path) pairs, 0 failures
+n=4: Reversal Lemma 108 instances, 0 failures; L1 24 (w, path of G-w) pairs, 0 failures; L3 88 (w, path) pairs, 0 failures
+n=5: Reversal Lemma 1224 instances, 0 failures; L1 176 (w, path of G-w) pairs, 0 failures; L3 760 (w, path) pairs, 0 failures
+n=6: Reversal Lemma 20957 instances, 0 failures; L1 2514 (w, path of G-w) pairs, 0 failures; L3 11934 (w, path) pairs, 0 failures
+n=7: Reversal Lemma 425744 instances, 0 failures; L1 40006 (w, path of G-w) pairs, 0 failures; L3 215012 (w, path) pairs, 0 failures
+n=8: Reversal Lemma 15559012 instances, 0 failures; L1 1299884 (w, path of G-w) pairs, 0 failures; L3 7551264 (w, path) pairs, 0 failures
+
+==============================================================================
+3. Proofs executed as algorithms (every step checked as a legal backbite)   [t=87s]
+==============================================================================
+n=3 (all paths): L1 9, L3 3, Reversal 9
+n=4 (all paths): Fact 1 2, L1 94, L3 44, Reversal 108
+n=5 (all paths): Fact 1 22, L1 1084, L3 486, Reversal 1224
+n=6 (all paths): Fact 1 429, L1 17120, L3 9168, Reversal 20957
+n=7 (all paths): Fact 1 7455, L1 338908, L3 198815, Reversal 425744
+n=8 (sampled paths): Fact 1 271692, L1 1420994, L3 257136, Reversal 435183
+K_{4,4} (n=8): 1761 random reversal instances, all steps legal
+K_{5,5} (n=10): 1832 random reversal instances, all steps legal
+K_{6,6} (n=12): 1908 random reversal instances, all steps legal
+Circ(12;1,2,3) (n=12): 1498 random reversal instances, all steps legal
+Circ(10;1,3,5) (n=10): 1862 random reversal instances, all steps legal
+K_{3,3,3} (n=9): 2534 random reversal instances, all steps legal
+Branches exercised: A:(b) 256454, A:(c1) 42159, A:(c2') 8522, A:(c2) 28231, A:(c3)->mirror 14330, A:(c4) q-mirror 2133, A:(c4) tuck 26455, A:base 495835, A:base-full 63419, L1:end-gap 3148881, L1:ends 112333, L1:two gaps, ends not in N(w) 26505, L3:crossing at (w,y) 40028, L3:crossing at (x,w) 40024, L3:e~f 244372, L3:other crossing 142122
+
+==============================================================================
+4. Transition-level checks of kappa (reduction theorem) and mu (Domination Lemma), n <= 7   [t=266s]
+==============================================================================
+Each transition is checked against the local witness the proof gives (one backbite, or
+equality, between the stated representatives); no global component information is used.
+n=3: reduction theorem: 6 (G,w,x,Y) instances, transitions by type: {}
+      Domination Lemma: 0 (G,u,v) instances, transitions by type: {}
+n=4: reduction theorem: 42 (G,w,x,Y) instances, transitions by type: {'0->0': 96, '0->1': 24, '1->0': 24, '1->1': 24}
+      Domination Lemma: 6 (G,u,v) instances, transitions by type: {'no uv': 64, 'uv deleted/added': 56, 'uv deleted/added (via L2)': 8, 'uv kept': 32}
+n=5: reduction theorem: 118 (G,w,x,Y) instances, transitions by type: {'0->0': 2156, '0->1': 192, '1->0': 192, '1->1': 352}
+      Domination Lemma: 8 (G,u,v) instances, transitions by type: {'no uv': 872, 'uv deleted/added': 232, 'uv deleted/added (via L2)': 104, 'uv kept': 368}
+n=6: reduction theorem: 992 (G,w,x,Y) instances, transitions by type: {'0->0': 62606, '0->1': 6726, '1->0': 6726, '1->1': 19938, '1->2': 486, '1->2 (via L2 for x)': 512, '2->1': 486, '2->1 (via L2 for x)': 512, '2->2': 564}
+      Domination Lemma: 70 (G,u,v) instances, transitions by type: {'no uv': 30412, 'uv deleted/added': 5164, 'uv deleted/added (via L2)': 2892, 'uv kept': 13088}
+n=7: reduction theorem: 4610 (G,w,x,Y) instances, transitions by type: {'0->0': 1709978, '0->1': 136958, '1->0': 136958, '1->1': 529700, '1->2': 6928, '1->2 (via L2 for x)': 6695, '2->1': 6928, '2->1 (via L2 for x)': 6695, '2->2': 13786}
+      Domination Lemma: 183 (G,u,v) instances, transitions by type: {'no uv': 627434, 'uv deleted/added': 62280, 'uv deleted/added (via L2)': 40700, 'uv kept': 211716}
+
+==============================================================================
+5. Reduction theorem and Domination Lemma as implications, n <= 8   [t=399s]
+==============================================================================
+n=4 reduction theorem: 42 instances, premise R(H+) connected in 42, premise true and conclusion false in 0
+n=4 Domination Lemma: 6 instances, premise true in 6, premise true and conclusion false in 0
+n=5 reduction theorem: 118 instances, premise R(H+) connected in 118, premise true and conclusion false in 0
+n=5 Domination Lemma: 8 instances, premise true in 8, premise true and conclusion false in 0
+n=6 reduction theorem: 992 instances, premise R(H+) connected in 992, premise true and conclusion false in 0
+n=6 Domination Lemma: 70 instances, premise true in 70, premise true and conclusion false in 0
+n=7 reduction theorem: 4610 instances, premise R(H+) connected in 4610, premise true and conclusion false in 0
+n=7 Domination Lemma: 183 instances, premise true in 183, premise true and conclusion false in 0
+n=8 reduction theorem: 61973 instances, premise R(H+) connected in 61973, premise true and conclusion false in 0
+n=8 Domination Lemma: 1728 instances, premise true in 1728, premise true and conclusion false in 0
+VACUITY: R(G) is connected for every Ore graph with n <= 8 (section 1), so the conclusion
+holds in every instance and these implication tests cannot fail.  Sections 3-4 are the
+meaningful checks of the proofs.
+
+==============================================================================
+6. Complement-chordal corollary   [t=417s]
+==============================================================================
+K_{3,3}: 36 Hamiltonian paths, R(G) has 1 component(s); domination chain to K_6: 6 steps, all hypotheses checked
+K_{4,4}: 576 Hamiltonian paths, R(G) has 1 component(s); domination chain to K_8: 12 steps, all hypotheses checked
+K_{2,2,2}: 120 Hamiltonian paths, R(G) has 1 component(s); domination chain to K_6: 3 steps, all hypotheses checked
+K_{3,3,3}: 18792 Hamiltonian paths, R(G) has 1 component(s); domination chain to K_9: 9 steps, all hypotheses checked
+n=4: 3 graphs with min degree >= n/2 and chordal complement; domination chain to K_n valid for all
+n=5: 3 graphs with min degree >= n/2 and chordal complement; domination chain to K_n valid for all
+n=6: 15 graphs with min degree >= n/2 and chordal complement; domination chain to K_n valid for all
+n=7: 21 graphs with min degree >= n/2 and chordal complement; domination chain to K_n valid for all
+n=8: 159 graphs with min degree >= n/2 and chordal complement; domination chain to K_n valid for all
+n=9: 328 graphs with min degree >= n/2 and chordal complement; domination chain to K_n valid for all
+n=10: 4199 graphs with min degree >= n/2 and chordal complement; domination chain to K_n valid for all
+
+==============================================================================
+7. Side facts and examples   [t=530s]
+==============================================================================
+IpSAHG@Ag: n=10, min degree 2, Hamiltonian=True, 22 paths, component sizes [4, 18]
+KhEGGCPGG?oP: n=12, min degree 2, Hamiltonian=True, 48 paths, component sizes [24, 24]
+   Hamiltonian cycles: 2; their components: [(44,), (47,)]
+F?zew (Ore: False, degrees [3, 3, 2, 1, 4, 4, 5]), uv = 0-based (2,6): R(G) 2 component(s), R(G+uv) 1 component(s)
+F?zew: 1-based (2,6) is already an edge
+3-rotation A1A2A3 -> A1A3A2 within 3 backbites in the graph C u C': 84 arc splits (n<=9), 0 failures
+QU^rPkroelHJqTA|avLpdzLQdMo: n=18, degrees [9], Ore True; reductions to an Ore graph available: none
+Q|drteZBrWadqNpTcxidhA^VkAw: n=18, degrees [9], Ore True; reductions to an Ore graph available: none
+
+==============================================================================
+8. Certification through the lemmas only   [t=531s]
+==============================================================================
+[Lift+Dom] n=3: 1 Ore graphs, certified 1 ({'squared path': 1}), not certified 0
+[Lift+Dom] n=4: 3 Ore graphs, certified 3 ({'squared path': 2, 'Dom (to squared path)': 1}), not certified 0
+[Lift+Dom] n=5: 5 Ore graphs, certified 5 ({'squared path': 4, 'Dom (to squared path)': 1}), not certified 0
+[Lift+Dom] n=6: 21 Ore graphs, certified 20 ({'squared path': 13, 'Dom (to squared path)': 5, 'Lift (to squared path)': 1, 'Dom': 1}), not certified 1: EUxo
+[Lift+Dom] n=7: 68 Ore graphs, certified 67 ({'squared path': 59, 'Dom (to squared path)': 7, 'Dom': 1}), not certified 1: FUxvO
+[Lift+Dom] n=8: 503 Ore graphs, certified 494 ({'squared path': 447, 'Dom (to squared path)': 39, 'Dom': 7, 'Lift (to squared path)': 1}), not certified 9: GEjbv{ GEnbvs GQy~fW GQy~d[ GEjbvw GQjVrw GEnfbW GEnbvG GQzTrg
+[Lift+Dom] n=9: 4942 Ore graphs, certified 4923 ({'squared path': 4788, 'Dom (to squared path)': 125, 'Lift': 3, 'Dom': 7}), not certified 19: HEnbuvz HQjn^q} HQjl~qn HQy~fY| HCznbx| HQyvfY| HCzfbx| HCxvfX| HEjbvj\ HEirvZl HQhVT~{ HQjUnp}
+[Lift+Lift++Dom] n=3: 1 Ore graphs, certified 1 ({'squared path': 1}), not certified 0
+[Lift+Lift++Dom] n=4: 3 Ore graphs, certified 3 ({'squared path': 2, 'Dom (to squared path)': 1}), not certified 0
+[Lift+Lift++Dom] n=5: 5 Ore graphs, certified 5 ({'squared path': 4, 'Dom (to squared path)': 1}), not certified 0
+[Lift+Lift++Dom] n=6: 21 Ore graphs, certified 21 ({'squared path': 13, 'Dom (to squared path)': 5, 'Lift (to squared path)': 1, 'Dom': 1, 'Lift+': 1}), not certified 0
+[Lift+Lift++Dom] n=7: 68 Ore graphs, certified 68 ({'squared path': 59, 'Dom (to squared path)': 7, 'Lift+ (to squared path)': 2}), not certified 0
+[Lift+Lift++Dom] n=8: 503 Ore graphs, certified 503 ({'squared path': 447, 'Dom (to squared path)': 39, 'Lift+ (to squared path)': 14, 'Dom': 2, 'Lift+': 1}), not certified 0
+[Lift+Lift++Dom] n=9: 4942 Ore graphs, certified 4942 ({'squared path': 4788, 'Dom (to squared path)': 125, 'Lift+ (to squared path)': 24, 'Dom': 5}), not certified 0
+[all] n=3: 1 Ore graphs, certified 1 ({'squared path': 1}), not certified 0
+[all] n=4: 3 Ore graphs, certified 3 ({'squared path': 2, 'Dom (to squared path)': 1}), not certified 0
+[all] n=5: 5 Ore graphs, certified 5 ({'squared path': 4, 'Dom (to squared path)': 1}), not certified 0
+[all] n=6: 21 Ore graphs, certified 21 ({'squared path': 13, 'Dom (to squared path)': 5, 'Lift (to squared path)': 1, 'Y>=2 (to squared path)': 2}), not certified 0
+[all] n=7: 68 Ore graphs, certified 68 ({'squared path': 59, 'Dom (to squared path)': 7, 'Lift+ (to squared path)': 2}), not certified 0
+[all] n=8: 503 Ore graphs, certified 503 ({'squared path': 447, 'Dom (to squared path)': 39, 'Lift+ (to squared path)': 13, 'Y>=2 (to squared path)': 3, 'Dom': 1}), not certified 0
+[all] n=9: 4942 Ore graphs, certified 4942 ({'squared path': 4788, 'Dom (to squared path)': 125, 'Lift+ (to squared path)': 24, 'Y>=2 (to squared path)': 3, 'Dom': 2}), not certified 0
+
+Total time 644s
