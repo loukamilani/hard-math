@@ -1,0 +1,49 @@
+PART 1: A259557, a(n) = binomial(4n-1, 2n)
+  ok: Bala's sum equals binomial(4n-1,2n) for n = 1..100
+  ok: binomial(4n-1,2n) reproduces all 21 DATA terms
+  ok: sum_k C(N,k)^2 (2k-N) H(k) = C(2N-1,N) for N = 1..200
+  ok: G(M) = 2N C(N+M-1,N) - N C(N+M,N) as polynomials in M, the derivative formula, and G'(N) = C(2N-1,N), for N = 1..30
+
+PART 2: A336023, a(0..2) = 1, a(n) = (1/2) sum C(n-2,k) a(k) a(n-k-2)
+  ok: recurrence reproduces all 28 DATA terms
+  ok: recurrence reproduces the b-file (501 terms)
+  ok: EGF satisfies A'' = (1 + A^2)/2 (coefficients m = 0..79), A(0) = A'(0) = 1
+  ok: first integral A'^2 = A^3/3 + A - 1/3 (coefficients 0..79)
+  ok: g2^3 - 27 g3^2 = -5/6912 < 0
+  ok: f(0) < 0 < f(1/12), so the real root e1 of f lies in (0, 1/12)
+  ok: f(1/12) = 1/144, so P'(rho) = -1/12
+  ok: 3-division polynomial 3t^4 - (3/2)g2 t^2 - 3g3 t - g2^2/16 vanishes at t = 1/12
+  ok: (6P^2 - g2/2)^2 - 12 P (4P^3 - g2 P - g3) = -4 psi3(P) (spot value)
+  ok: e1 = u/12 = 0.026848779552173799409 is the real root of f
+  T/2 = int_e1^oo dt/sqrt(f)       = 4.507891724799420828722472192735163647913
+  Y   = int_-oo^e1 dt/sqrt(-f)     = 5.10166027657882039393344062500476926692
+  rho = int_1/12^oo dt/sqrt(f)     = 3.005261149866280552481648128490109098608
+  ok: int_{1/12}^oo dt/sqrt(f) = T/3, i.e. P(T/3) = 1/12
+  ok: Y > T/2 > T/(2 sqrt 3)  (Y/(T/2) = 1.13171757177)
+  ok: A&S 18.9 formulas: T/2 = K(m)/sqrt(H), Y = K(1-m)/sqrt(H), m = 0.36721146888245
+  ok: Le Duy Phuc's closed form for d equals 3/T
+  d = 3/T  = 0.332749784505248443166375895139970495105438284013094201778691769858940689859
+  12 d^2   = 1.328669029059471322982060395959722843969987404571106997206624549699013756044
+  ok: 3/T agrees with all 70 printed digits of d
+  ok: 12 d^2 agrees with all 71 printed digits of c
+  ok: P built from the lattice Z T + Z(T/2 + iY) satisfies P'^2 = 4P^3 + P/12 - 1/432
+  ok: P(z) = z^-2 + O(z^2) near 0
+  ok: P(T/3) = 1/12 and P'(T/3) = -1/12
+  ok: sum a(n) x^n/n! = 12 P(T/3 - x) at five test points (max rel. err 1.87e-57)
+  ok: Kotesovec's constant c = 6.0105... in the e.g.f. formula equals 2T/3 (all printed digits)
+  ok: Mangaldan's expression 1 + 72(P - P')/(1 - 12P)^2 equals 12 P(T/3 - x) (test point)
+  ok: x = T/3 is the unique pole of smallest modulus
+  rho = T/3 = 3.0052611498662805525,  next poles -T/6 -+ iY of modulus R2 = 5.3183490128371780159,  rho/R2 = 0.5650740752
+  ok: second ring: exactly two conjugate poles of modulus sqrt(T^2/36 + Y^2)
+  third ring: pole (-6.01052229973 + 0.0j) of modulus 6.01052229973256 (= 2T/3)
+  n    a(n)/main - 1     after 2nd ring    after 3rd ring    (rho/R2)^n
+  10         -0.0017816        0.00024617           2.03e-6     0.0033194
+  20         -6.7967e-6         2.3846e-7        4.4201e-11     1.1018e-5
+  50        -1.7662e-13        2.2204e-16        1.9558e-25    4.0297e-13
+  100        6.0966e-26        1.9722e-31       -8.3158e-50    1.6238e-25
+  200       -4.3129e-51        1.5558e-61        8.4812e-98    2.6368e-50
+  300       -3.0137e-76        1.2273e-91      -8.5822e-146    4.2817e-75
+  400       2.0499e-100       9.6815e-122       8.6261e-194   6.9527e-100
+  500      -5.4136e-125       7.6373e-152      -8.6194e-242    1.129e-124
+
+All checks passed in 2.9 s (Python 3.13.18, mpmath 1.3.0).
