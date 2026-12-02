@@ -1,6 +1,6 @@
 # Checks and short proofs for a list of spectral graph conjectures
 
-Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test to all 1,006,700,565 connected graphs on 11 vertices, and gives proofs of six items on the list. [Paper](https://arxiv.org/abs/2611.03879)
+Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test to all 1,006,700,565 connected graphs on 11 vertices, gives proofs of six items on the list, and derives three more from a theorem announced in 2026. [Paper](https://arxiv.org/abs/2611.03879)
 
 Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edges. $\lambda_1\geq\lambda_2\geq\dots$ are the adjacency eigenvalues, $\mu_1\geq\mu_2\geq\dots$ the Laplacian eigenvalues, $\mathrm{rk}$ the rank of the adjacency matrix, $\Delta$ the maximum degree, and $R=\sum_{uv\in E}(d_ud_v)^{-1/2}$ the Randić index.
 
@@ -8,8 +8,8 @@ Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edge
 
 | Item | Statement | Result here |
 | --- | --- | --- |
-| 1 | $R\geq\lambda_2+1$ | No counterexample with at most 11 vertices |
-| 1a, 1b | $2m\geq\lambda_1^2+(\lambda_2+1)^2$ and $m\geq\lambda_1(\lambda_2+1)$ | No counterexample with at most 11 vertices |
+| 1 | $R\geq\lambda_2+1$ | True, given the square-energy theorem. Derivation below |
+| 1a, 1b | $2m\geq\lambda_1^2+(\lambda_2+1)^2$ and $m\geq\lambda_1(\lambda_2+1)$ | True, given the square-energy theorem. Derivation below |
 | 2 | $\lambda_2\leq\mu_1-2$ | False. Exactly one counterexample with at most 11 vertices |
 | 3 | $2R\leq\mathrm{rk}\cdot\lambda_1$ | **True.** Proof below |
 | 4 | $\lambda_1\leq R+\mu_2$ | **True.** Proof below |
@@ -34,6 +34,15 @@ Hence $\lambda_1\leq(s-1)/2$ and $R\geq m/\lambda_1\geq 2m/(s-1)=(s+1)/4$. This 
 **Item 6(i).** By the size bound, $R^2\geq(s+1)^2/16=(8m+2+2s)/16\geq(8m+8)/16$, because $s\geq3$.
 
 **Item 6(iv), first half.** $(s+1)/4\geq(2\sqrt m+1)/3$ is equivalent to $3s\geq8\sqrt m+1$. Squaring, this is $72m+9\geq64m+16\sqrt m+1$, that is $8(\sqrt m-1)^2\geq0$.
+
+**Items 1, 1a and 1b.** These follow from a result that is itself recent. Write $s^-$ for the sum of the squares of the negative adjacency eigenvalues. Liu, Tang and Zhang announced a proof that $s^-\geq n-1$ for every connected graph, a conjecture of Elphick, Farber, Goldberg and Wocjan. Their paper is a preprint, so the three items are proved here only relative to it. [Preprint](https://arxiv.org/abs/2607.18031)
+
+Grant $s^-\geq n-1$. The squares of all eigenvalues sum to $2m$, so the squares of the positive eigenvalues sum to at most $2m-n+1$. We also use the classical bound $\lambda_2\leq n/2-1$ and the fact that $\lambda_2\geq-1$.
+
+- If $\lambda_2\geq0$, then $\lambda_1^2+\lambda_2^2\leq2m-n+1$, so $\lambda_1^2+(\lambda_2+1)^2\leq2m-n+1+2\lambda_2+1\leq2m$.
+- If $\lambda_2<0$, then $\lambda_1^2\leq2m-n+1$ and $(\lambda_2+1)^2\leq1\leq n-1$, so again $\lambda_1^2+(\lambda_2+1)^2\leq2m$.
+
+This is item 1a. Since $\lambda_2+1\geq0$, the inequality $2\lambda_1(\lambda_2+1)\leq\lambda_1^2+(\lambda_2+1)^2$ gives item 1b, and then $R\geq m/\lambda_1\geq\lambda_2+1$ by the paper's Theorem 2, which is item 1. The paper itself notes that 1a implies 1b implies 1; the new step is that 1a follows from the square-energy bound. `item1_steps.py` checks the ingredients on every small graph.
 
 **Item 3.** Let $N=D^{-1/2}AD^{-1/2}$ be the normalised adjacency matrix, where $D$ is the diagonal matrix of degrees. It has the same rank as the adjacency matrix, and its eigenvalues $\nu_i$ lie between $-1$ and $1$. Therefore
 
@@ -111,6 +120,7 @@ python3 exhaustive_check.py 10 64     # all 11,716,571 connected graphs on 10 ve
 python3 exhaustive_check.py 11 2048   # all graphs on 11 vertices; about an hour on four cores
 python3 rank_vs_randic.py 10 2        # smallest Randic index per rank, up to 10 vertices, 2 processes
 python3 tree_check.py 17              # mu_2 <= ceil(n/2) and item 5 on every tree up to 17 vertices
+python3 item1_steps.py 9              # the ingredients behind items 1, 1a, 1b, up to 9 vertices
 python3 item3_steps.py 9              # the three steps of the proof of item 3, up to 9 vertices
 python3 item4_steps.py 9              # the five inequalities in the proof of item 4, up to 9 vertices
 python3 item6ii_cases.py              # the finite checks in the proof of item 6(ii); needs networkx
