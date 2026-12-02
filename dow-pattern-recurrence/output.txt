@@ -1,0 +1,101 @@
+== Part A: exhaustive classification of all leximin DOWs (PI from the definition)
+ n   (2n-1)!!     PI=1   PI=2      PI=3        PI>=4
+ 1           1      1      0         0            0
+ 2           3      2      1         0            0
+ 3          15      2     12         1            0
+ 4         105      2     54        48            1
+ 5         945      2    140       678          125
+ 6       10395      2    284      4453         5656
+ 7      135135      2    500     18128       116505
+ 8     2027025      2    802     55519      1970702
+ 9    34459425      2   1204    141104     34317115
+
+== Part B: exact sets of PI<=k leximin words built by inverting reductions
+ n  #PI<=1  #PI<=2   #PI<=3     PI=2    PI=3
+ 1       1       1         1        0        0
+ 2       2       3         3        1        0
+ 3       2      14        15       12        1
+ 4       2      56       104       54       48
+ 5       2     142       820      140      678
+ 6       2     286      4739      284     4453
+ 7       2     502     18630      500    18128
+ 8       2     804     56323      802    55519
+ 9       2    1206    142310     1204   141104
+10       2    1722    316071     1720   314349
+11       2    2366    637126     2364   634760
+12       2    3152   1190813     3150  1187661
+13       2    4094   2094792     4092  2090698
+14       2    5206   3506275     5204  3501069
+15       2    6502   5629982     6500  5623480
+16       2    7996   8726823     7994  8718827
+
+== Part C: pattern sum over collapsed diagrams with t<=4 chords
+ patterns examined 8940, valid 6012, valid with PI<=2: 278
+ size-2 vs size-3 expansions disagree (validity or PI<=2): 0
+ N[o][b] = number of valid PI<=2 patterns with o singletons and b big bundles:
+   o=0 b=1 : 2
+   o=0 b=2 : 10
+   o=0 b=3 : 28
+   o=0 b=4 : 14
+   o=1 b=0 : 1
+   o=1 b=1 : 8
+   o=1 b=2 : 56
+   o=1 b=3 : 44
+   o=2 b=0 : 1
+   o=2 b=1 : 32
+   o=2 b=2 : 50
+   o=3 b=0 : 4
+   o=3 b=1 : 24
+   o=4 b=0 : 4
+ n  pattern-sum f(n)  f(n)-2   formula a(n)
+ 3         14         12         12
+ 4         56         54         54
+ 5        142        140        140
+ 6        286        284        284
+ 7        502        500        500
+ 8        804        802        802
+ 9       1206       1204       1204
+10       1722       1720       1720
+11       2366       2364       2364
+12       3152       3150       3150
+ pattern sum minus 2 equals (7n^3-18n^2-7n+30)/3 for all 3<=n<=63: yes
+
+== Part D: random tests of the stability lemma (exact PI by subset DP)
+ trials 20000: (a) failures 0, (b) failures 0, deletion-monotonicity failures 0
+ PI distribution of tested w: PI=1:1163 PI=2:5298 PI=3:5238 PI=4:4897 PI=5:3020 PI=6:379 PI=7:5
+
+== Part E: formulas
+ k=2: a(n) = (7n^3-18n^2-7n+30)/3
+  n= 3 formula       12  exhaustive       12  generated       12  ok
+  n= 4 formula       54  exhaustive       54  generated       54  ok
+  n= 5 formula      140  exhaustive      140  generated      140  ok
+  n= 6 formula      284  exhaustive      284  generated      284  ok
+  n= 7 formula      500  exhaustive      500  generated      500  ok
+  n= 8 formula      802  exhaustive      802  generated      802  ok
+  n= 9 formula     1204  exhaustive     1204  generated     1204  ok
+  n=10 formula     1720  exhaustive       -1  generated     1720  ok
+  n=11 formula     2364  exhaustive       -1  generated     2364  ok
+  n=12 formula     3150  exhaustive       -1  generated     3150  ok
+  n=13 formula     4092  exhaustive       -1  generated     4092  ok
+  n=14 formula     5204  exhaustive       -1  generated     5204  ok
+  n=15 formula     6500  exhaustive       -1  generated     6500  ok
+  n=16 formula     7994  exhaustive       -1  generated     7994  ok
+ k=3: a(n,3) = (n-3)(121n^5-756n^4+667n^3+1196n^2+8092n-18680)/120
+  n= 3 formula          0  exhaustive          1  generated          1  MISMATCH
+  n= 4 formula         49  exhaustive         48  generated         48  MISMATCH
+  n= 5 formula        678  exhaustive        678  generated        678  ok
+  n= 6 formula       4453  exhaustive       4453  generated       4453  ok
+  n= 7 formula      18128  exhaustive      18128  generated      18128  ok
+  n= 8 formula      55519  exhaustive      55519  generated      55519  ok
+  n= 9 formula     141104  exhaustive     141104  generated     141104  ok
+  n=10 formula     314349  exhaustive         -1  generated     314349  ok
+  n=11 formula     634760  exhaustive         -1  generated     634760  ok
+  n=12 formula    1187661  exhaustive         -1  generated    1187661  ok
+  n=13 formula    2090698  exhaustive         -1  generated    2090698  ok
+  n=14 formula    3501069  exhaustive         -1  generated    3501069  ok
+  n=15 formula    5623480  exhaustive         -1  generated    5623480  ok
+  n=16 formula    8718827  exhaustive         -1  generated    8718827  ok
+
+real	8m23.640s
+user	3m21.769s
+sys	0m1.406s

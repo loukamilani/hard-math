@@ -1,0 +1,197 @@
+==============================================================================
+A. The 14-vertex Fano graph of the anonymous preprint (n = 14, k = 6), as a tool check
+   charpoly L(G)    = (1, [(x, 1), (x + (-6), 1), (x^2 + (-13)*x + 28, 6)])
+   charpoly L(Gbar) = (1, [(x, 1), (x + (-8), 1), (x^2 + (-15)*x + 42, 6)])
+   mu_6(G) = [10.2749172176354 +/- 2.52e-14]  mu_6(Gbar) = [11.2749172176354 +/- 2.52e-14]  product = [115.848841046895 +/- 2.48e-13]
+   product > 112 = n(n-k): certified
+==============================================================================
+B. The family G(v,B,t) with circulant B, k = v-1: every n from 2v until the first n
+   where the inequality holds (certified products; agreement with Theorem 1 checked)
+-- k=7, v=8, S=[0, 1, 3] mod 8, r=3, s^2=1.00000000000
+   charpoly of B^T B restricted to the complement of 1: (1, [(x + (-1), 3), (x + (-3), 4)])
+   n=16  mu_k(G)=[11.12310563 +/- 4.39e-9]  mu_k(Gbar)=[13.12310563 +/- 4.39e-9]  product-n(n-k)=[1.9696900 +/- 9.89e-9]  FAILS
+          charpoly L(G) = (1, [(x, 1), (x + (-6), 1), (x^2 + (-14)*x + 32, 3), (x^2 + (-14)*x + 30, 4)])
+          charpoly L(Gbar) = (1, [(x, 1), (x + (-10), 1), (x^2 + (-18)*x + 64, 3), (x^2 + (-18)*x + 62, 4)])
+   n=17  mu_k(G)=[12.10977223 +/- 1.36e-9]  mu_k(Gbar)=[14.10977223 +/- 1.36e-9]  product-n(n-k)=[0.86612789 +/- 3.02e-9]  FAILS
+          charpoly L(G) = (1, [(x, 1), (x^2 + (-15)*x + 51, 1), (x^2 + (-15)*x + 35, 3), (x^2 + (-15)*x + 33, 4)])
+          charpoly L(Gbar) = (1, [(x, 1), (x^2 + (-19)*x + 85, 1), (x^2 + (-19)*x + 69, 3), (x^2 + (-19)*x + 67, 4)])
+   n=18  mu_k(G)=[13.09901951 +/- 3.60e-9]  mu_k(Gbar)=[15.09901951 +/- 3.60e-9]  product-n(n-k)=[-0.21764876 +/- 4.68e-9]  holds
+   failing n: 16..17
+-- k=8, v=9, S=[0, 1, 2, 4] mod 9, r=4, s^2=[1.00000000000 +/- 3e-17]
+   charpoly of B^T B restricted to the complement of 1: (1, [(x + (-1), 2), (x^3 + (-9)*x^2 + 24*x + (-19), 2)])
+   n=18  mu_k(G)=[13.10977223 +/- 1.36e-9]  mu_k(Gbar)=[14.10977223 +/- 1.36e-9]  product-n(n-k)=[4.9759001 +/- 1.57e-8]  FAILS
+   n=19  mu_k(G)=[14.09901951 +/- 3.60e-9]  mu_k(Gbar)=[15.09901951 +/- 3.60e-9]  product-n(n-k)=[3.8813708 +/- 4.18e-8]  FAILS
+   n=20  mu_k(G)=[15.09016994 +/- 3.75e-9]  mu_k(Gbar)=[16.09016994 +/- 3.75e-9]  product-n(n-k)=[2.8033989 +/- 2.51e-8]  FAILS
+   n=21  mu_k(G)=[16.08276253 +/- 2.99e-10]  mu_k(Gbar)=[17.08276253 +/- 2.99e-10]  product-n(n-k)=[1.7380131 +/- 3.63e-8]  FAILS
+   n=22  mu_k(G)=[17.07647322 +/- 1.02e-9]  mu_k(Gbar)=[18.07647322 +/- 1.02e-9]  product-n(n-k)=[0.68241082 +/- 2.38e-9]  FAILS
+   n=23  mu_k(G)=[18.07106781 +/- 1.87e-9]  mu_k(Gbar)=[19.07106781 +/- 1.87e-9]  product-n(n-k)=[-0.36544033 +/- 2.91e-9]  holds
+   failing n: 18..22
+-- k=9, v=10, S=[0, 1, 2, 3, 6] mod 10, r=5, s^2=1.00000000000
+   charpoly of B^T B restricted to the complement of 1: (1, [(x + (-1), 1), (x^2 + (-7)*x + 11, 2), (x^2 + (-5)*x + 5, 2)])
+   n=20  mu_k(G)=[15.09901951 +/- 3.60e-9]  mu_k(Gbar)=[15.09901951 +/- 3.60e-9]  product-n(n-k)=[7.9803903 +/- 2.82e-8]  FAILS
+   n=21  mu_k(G)=[16.09016994 +/- 3.75e-9]  mu_k(Gbar)=[16.09016994 +/- 3.75e-9]  product-n(n-k)=[6.8935688 +/- 1.88e-8]  FAILS
+   n=22  mu_k(G)=[17.08276253 +/- 2.99e-10]  mu_k(Gbar)=[17.08276253 +/- 2.99e-10]  product-n(n-k)=[5.8207757 +/- 3.35e-8]  FAILS
+   n=23  mu_k(G)=[18.07647322 +/- 1.02e-9]  mu_k(Gbar)=[18.07647322 +/- 1.02e-9]  product-n(n-k)=[4.7588840 +/- 3.67e-8]  FAILS
+   n=24  mu_k(G)=[19.07106781 +/- 1.87e-9]  mu_k(Gbar)=[19.07106781 +/- 1.87e-9]  product-n(n-k)=[3.7056275 +/- 1.53e-8]  FAILS
+   n=25  mu_k(G)=[20.06637298 +/- 4.79e-9]  mu_k(Gbar)=[20.06637298 +/- 4.79e-9]  product-n(n-k)=[2.6593244 +/- 1.98e-8]  FAILS
+   n=26  mu_k(G)=[21.06225775 +/- 1.71e-9]  mu_k(Gbar)=[21.06225775 +/- 1.71e-9]  product-n(n-k)=[1.6187015 +/- 4.43e-8]  FAILS
+   n=27  mu_k(G)=[22.05862138 +/- 4.32e-9]  mu_k(Gbar)=[22.05862138 +/- 4.32e-9]  product-n(n-k)=[0.58277738 +/- 3.59e-9]  FAILS
+   n=28  mu_k(G)=[23.05538514 +/- 1.87e-9]  mu_k(Gbar)=[23.05538514 +/- 1.87e-9]  product-n(n-k)=[-0.44921613 +/- 2.16e-9]  holds
+   failing n: 20..27
+-- k=11, v=12, S=[0, 1, 2, 3, 5, 9] mod 12, r=6, s^2=[1.00000000000 +/- 3e-17]
+   charpoly of B^T B restricted to the complement of 1: (1, [(x + (-1), 2), (x + (-3), 2), (x^2 + (-8)*x + 13, 2), (x + (-4), 3)])
+   n=24  mu_k(G)=[18.08276253 +/- 2.99e-10]  mu_k(Gbar)=[18.08276253 +/- 2.99e-10]  product-n(n-k)=[14.986301 +/- 2.73e-7]  FAILS
+   n=25  mu_k(G)=[19.07647322 +/- 1.02e-9]  mu_k(Gbar)=[19.07647322 +/- 1.02e-9]  product-n(n-k)=[13.911830 +/- 4.75e-7]  FAILS
+   n=26  mu_k(G)=[20.07106781 +/- 1.87e-9]  mu_k(Gbar)=[20.07106781 +/- 1.87e-9]  product-n(n-k)=[12.847763 +/- 1.09e-7]  FAILS
+   n=27  mu_k(G)=[21.06637298 +/- 4.79e-9]  mu_k(Gbar)=[21.06637298 +/- 4.79e-9]  product-n(n-k)=[11.792070 +/- 3.31e-7]  FAILS
+   n=28  mu_k(G)=[22.06225775 +/- 1.71e-9]  mu_k(Gbar)=[22.06225775 +/- 1.71e-9]  product-n(n-k)=[10.743217 +/- 4.77e-8]  FAILS
+   n=29  mu_k(G)=[23.05862138 +/- 4.32e-9]  mu_k(Gbar)=[23.05862138 +/- 4.32e-9]  product-n(n-k)=[9.7000201 +/- 4.51e-8]  FAILS
+   n=30  mu_k(G)=[24.05538514 +/- 1.87e-9]  mu_k(Gbar)=[24.05538514 +/- 1.87e-9]  product-n(n-k)=[8.6615541 +/- 4.42e-8]  FAILS
+   n=31  mu_k(G)=[25.05248659 +/- 2.73e-9]  mu_k(Gbar)=[25.05248659 +/- 2.73e-9]  product-n(n-k)=[7.6270842 +/- 5.42e-9]  FAILS
+   n=32  mu_k(G)=[26.04987562 +/- 1.13e-9]  mu_k(Gbar)=[26.04987562 +/- 1.13e-9]  product-n(n-k)=[6.5960199 +/- 2.42e-8]  FAILS
+   n=33  mu_k(G)=[27.04751155 +/- 4.87e-9]  mu_k(Gbar)=[27.04751155 +/- 4.87e-9]  product-n(n-k)=[5.5678813 +/- 1.06e-8]  FAILS
+   n=34  mu_k(G)=[28.04536102 +/- 2.82e-9]  mu_k(Gbar)=[28.04536102 +/- 2.82e-9]  product-n(n-k)=[4.5422746 +/- 1.57e-8]  FAILS
+   n=35  mu_k(G)=[29.04339638 +/- 6.16e-10]  mu_k(Gbar)=[29.04339638 +/- 6.16e-10]  product-n(n-k)=[3.5188733 +/- 2.16e-8]  FAILS
+   n=36  mu_k(G)=[30.04159458 +/- 1.21e-9]  mu_k(Gbar)=[30.04159458 +/- 1.21e-9]  product-n(n-k)=[2.4974048 +/- 3.66e-8]  FAILS
+   n=37  mu_k(G)=[31.03993620 +/- 3.99e-9]  mu_k(Gbar)=[31.03993620 +/- 3.99e-9]  product-n(n-k)=[1.4776395 +/- 4.75e-8]  FAILS
+   n=38  mu_k(G)=[32.03840481 +/- 4.06e-10]  mu_k(Gbar)=[32.03840481 +/- 4.06e-10]  product-n(n-k)=[0.45938280 +/- 4.60e-9]  FAILS
+   n=39  mu_k(G)=[33.03698637 +/- 6.81e-10]  mu_k(Gbar)=[33.03698637 +/- 6.81e-10]  product-n(n-k)=[-0.55753154 +/- 3.45e-9]  holds
+   failing n: 24..38
+-- k=12, v=13, S=[0, 1, 2, 3, 6, 10] mod 13, r=6, s^2=[1.69722436227 +/- 2.00e-12]
+   charpoly of B^T B restricted to the complement of 1: (1, [(x^2 + (-7)*x + 9, 6)])
+   n=26  mu_k(G)=[19.12927027 +/- 3.74e-9]  mu_k(Gbar)=[20.12927027 +/- 3.74e-9]  product-n(n-k)=[21.058251 +/- 4.80e-7]  FAILS
+   n=27  mu_k(G)=[20.12019834 +/- 2.72e-9]  mu_k(Gbar)=[21.12019834 +/- 2.72e-9]  product-n(n-k)=[19.942579 +/- 4.69e-7]  FAILS
+   n=28  mu_k(G)=[21.11230743 +/- 3.06e-9]  mu_k(Gbar)=[22.11230743 +/- 3.06e-9]  product-n(n-k)=[18.841832 +/- 3.17e-7]  FAILS
+   n=29  mu_k(G)=[22.10538243 +/- 1.59e-9]  mu_k(Gbar)=[23.10538243 +/- 1.59e-9]  product-n(n-k)=[17.753315 +/- 1.22e-7]  FAILS
+   n=30  mu_k(G)=[23.09925720 +/- 1.72e-9]  mu_k(Gbar)=[24.09925720 +/- 1.72e-9]  product-n(n-k)=[16.674940 +/- 3.11e-7]  FAILS
+   n=31  mu_k(G)=[24.09380143 +/- 4.73e-9]  mu_k(Gbar)=[25.09380143 +/- 4.73e-9]  product-n(n-k)=[15.605069 +/- 4.55e-7]  FAILS
+   n=32  mu_k(G)=[25.08891153 +/- 1.68e-9]  mu_k(Gbar)=[26.08891153 +/- 1.68e-9]  product-n(n-k)=[14.542393 +/- 3.76e-7]  FAILS
+   n=33  mu_k(G)=[26.08450417 +/- 3.73e-10]  mu_k(Gbar)=[27.08450417 +/- 3.73e-10]  product-n(n-k)=[13.485862 +/- 1.55e-8]  FAILS
+   n=34  mu_k(G)=[27.08051154 +/- 4.06e-9]  mu_k(Gbar)=[28.08051154 +/- 4.06e-9]  product-n(n-k)=[12.434617 +/- 4.16e-7]  FAILS
+   n=35  mu_k(G)=[28.07687792 +/- 4.17e-9]  mu_k(Gbar)=[29.07687792 +/- 4.17e-9]  product-n(n-k)=[11.387951 +/- 4.17e-7]  FAILS
+   n=36  mu_k(G)=[29.07355712 +/- 2.06e-9]  mu_k(Gbar)=[30.07355712 +/- 2.06e-9]  product-n(n-k)=[10.345281 +/- 3.92e-7]  FAILS
+   n=37  mu_k(G)=[30.07051053 +/- 3.84e-9]  mu_k(Gbar)=[31.07051053 +/- 3.84e-9]  product-n(n-k)=[9.3061138 +/- 3.04e-8]  FAILS
+   n=38  mu_k(G)=[31.06770561 +/- 2.50e-9]  mu_k(Gbar)=[32.06770561 +/- 2.50e-9]  product-n(n-k)=[8.2700376 +/- 3.70e-8]  FAILS
+   n=39  mu_k(G)=[32.06511479 +/- 4.35e-9]  mu_k(Gbar)=[33.06511479 +/- 4.35e-9]  product-n(n-k)=[7.2367010 +/- 2.71e-9]  FAILS
+   n=40  mu_k(G)=[33.06271449 +/- 9.23e-10]  mu_k(Gbar)=[34.06271449 +/- 9.23e-10]  product-n(n-k)=[6.2058040 +/- 8.51e-10]  FAILS
+   n=41  mu_k(G)=[34.06048450 +/- 4.44e-10]  mu_k(Gbar)=[35.06048450 +/- 4.44e-10]  product-n(n-k)=[5.1770888 +/- 4.41e-8]  FAILS
+   n=42  mu_k(G)=[35.05840734 +/- 2.92e-9]  mu_k(Gbar)=[36.05840734 +/- 2.92e-9]  product-n(n-k)=[4.1503328 +/- 3.53e-8]  FAILS
+   n=43  mu_k(G)=[36.05646786 +/- 1.90e-9]  mu_k(Gbar)=[37.05646786 +/- 1.90e-9]  product-n(n-k)=[3.1253423 +/- 3.91e-8]  FAILS
+   n=44  mu_k(G)=[37.05465282 +/- 3.71e-10]  mu_k(Gbar)=[38.05465282 +/- 3.71e-10]  product-n(n-k)=[2.1019485 +/- 4.15e-8]  FAILS
+   n=45  mu_k(G)=[38.05295064 +/- 3.49e-9]  mu_k(Gbar)=[39.05295064 +/- 3.49e-9]  product-n(n-k)=[1.0800033 +/- 1.93e-8]  FAILS
+   n=46  mu_k(G)=[39.05135113 +/- 4.04e-9]  mu_k(Gbar)=[40.05135113 +/- 4.04e-9]  product-n(n-k)=[0.059376528 +/- 8.14e-11]  FAILS
+   n=47  mu_k(G)=[40.04984529 +/- 1.49e-9]  mu_k(Gbar)=[41.04984529 +/- 1.49e-9]  product-n(n-k)=[-0.96004708 +/- 2.44e-9]  holds
+   failing n: 26..46
+-- k=13, v=14, S=[0, 1, 2, 3, 5, 9] mod 14, r=6, s^2=[1.75302039628 +/- 2.54e-12]
+   charpoly of B^T B restricted to the complement of 1: (1, [(x + (-4), 1), (x^3 + (-10)*x^2 + 31*x + (-29), 2), (x^3 + (-12)*x^2 + 41*x + (-43), 2)])
+   n=28  mu_k(G)=[20.12411541 +/- 1.50e-9]  mu_k(Gbar)=[22.12411541 +/- 1.50e-9]  product-n(n-k)=[25.228252 +/- 8.20e-8]  FAILS
+   n=29  mu_k(G)=[21.11597140 +/- 2.02e-9]  mu_k(Gbar)=[23.11597140 +/- 2.02e-9]  product-n(n-k)=[24.116191 +/- 5.47e-8]  FAILS
+   n=30  mu_k(G)=[22.10882361 +/- 3.59e-9]  mu_k(Gbar)=[24.10882361 +/- 3.59e-9]  product-n(n-k)=[23.017729 +/- 1.97e-7]  FAILS
+   n=31  mu_k(G)=[23.10250082 +/- 2.22e-9]  mu_k(Gbar)=[25.10250082 +/- 2.22e-9]  product-n(n-k)=[21.930546 +/- 1.15e-7]  FAILS
+   n=32  mu_k(G)=[24.09686871 +/- 3.81e-9]  mu_k(Gbar)=[26.09686871 +/- 3.81e-9]  product-n(n-k)=[20.852819 +/- 2.39e-7]  FAILS
+   n=33  mu_k(G)=[25.09182049 +/- 4.38e-9]  mu_k(Gbar)=[27.09182049 +/- 4.38e-9]  product-n(n-k)=[19.783097 +/- 2.90e-7]  FAILS
+   n=34  mu_k(G)=[26.08727022 +/- 4.71e-9]  mu_k(Gbar)=[28.08727022 +/- 4.71e-9]  product-n(n-k)=[18.720208 +/- 2.84e-7]  FAILS
+   n=35  mu_k(G)=[27.08314794 +/- 3.61e-9]  mu_k(Gbar)=[29.08314794 +/- 3.61e-9]  product-n(n-k)=[17.663198 +/- 4.23e-7]  FAILS
+   n=36  mu_k(G)=[28.07939621 +/- 8.18e-10]  mu_k(Gbar)=[30.07939621 +/- 8.18e-10]  product-n(n-k)=[16.611284 +/- 1.43e-8]  FAILS
+   n=37  mu_k(G)=[29.07596736 +/- 3.31e-9]  mu_k(Gbar)=[31.07596736 +/- 3.31e-9]  product-n(n-k)=[15.563813 +/- 1.62e-7]  FAILS
+   n=38  mu_k(G)=[30.07282156 +/- 9.66e-10]  mu_k(Gbar)=[32.07282156 +/- 9.66e-10]  product-n(n-k)=[14.520240 +/- 3.61e-7]  FAILS
+   n=39  mu_k(G)=[31.06992523 +/- 4.32e-9]  mu_k(Gbar)=[33.06992523 +/- 4.32e-9]  product-n(n-k)=[13.480105 +/- 4.66e-7]  FAILS
+   n=40  mu_k(G)=[32.06724992 +/- 2.89e-9]  mu_k(Gbar)=[34.06724992 +/- 2.89e-9]  product-n(n-k)=[12.443017 +/- 8.09e-8]  FAILS
+   n=41  mu_k(G)=[33.06477130 +/- 9.23e-10]  mu_k(Gbar)=[35.06477130 +/- 9.23e-10]  product-n(n-k)=[11.408644 +/- 3.42e-7]  FAILS
+   n=42  mu_k(G)=[34.06246850 +/- 2.95e-9]  mu_k(Gbar)=[36.06246850 +/- 2.95e-9]  product-n(n-k)=[10.376698 +/- 4.81e-7]  FAILS
+   n=43  mu_k(G)=[35.06032350 +/- 9.75e-10]  mu_k(Gbar)=[37.06032350 +/- 9.75e-10]  product-n(n-k)=[9.3469309 +/- 4.57e-8]  FAILS
+   n=44  mu_k(G)=[36.05832064 +/- 3.35e-9]  mu_k(Gbar)=[38.05832064 +/- 3.35e-9]  product-n(n-k)=[8.3191284 +/- 9.08e-9]  FAILS
+   n=45  mu_k(G)=[37.05644627 +/- 4.99e-9]  mu_k(Gbar)=[39.05644627 +/- 4.99e-9]  product-n(n-k)=[7.2931023 +/- 2.20e-8]  FAILS
+   n=46  mu_k(G)=[38.05468842 +/- 4.15e-9]  mu_k(Gbar)=[40.05468842 +/- 4.15e-9]  product-n(n-k)=[6.2686879 +/- 6.83e-9]  FAILS
+   n=47  mu_k(G)=[39.05303659 +/- 1.41e-9]  mu_k(Gbar)=[41.05303659 +/- 1.41e-9]  product-n(n-k)=[5.2457402 +/- 7.85e-9]  FAILS
+   n=48  mu_k(G)=[40.05148147 +/- 2.19e-9]  mu_k(Gbar)=[42.05148147 +/- 2.19e-9]  product-n(n-k)=[4.2241311 +/- 3.89e-8]  FAILS
+   n=49  mu_k(G)=[41.05001483 +/- 3.91e-9]  mu_k(Gbar)=[43.05001483 +/- 3.91e-9]  product-n(n-k)=[3.2037469 +/- 2.49e-8]  FAILS
+   n=50  mu_k(G)=[42.04862932 +/- 1.82e-9]  mu_k(Gbar)=[44.04862932 +/- 1.82e-9]  product-n(n-k)=[2.1844865 +/- 1.30e-8]  FAILS
+   n=51  mu_k(G)=[43.04731842 +/- 4.77e-9]  mu_k(Gbar)=[45.04731842 +/- 4.77e-9]  product-n(n-k)=[1.1662596 +/- 2.66e-8]  FAILS
+   n=52  mu_k(G)=[44.04607625 +/- 3.27e-9]  mu_k(Gbar)=[46.04607625 +/- 3.27e-9]  product-n(n-k)=[0.14898523 +/- 3.72e-9]  FAILS
+   n=53  mu_k(G)=[45.04489755 +/- 4.00e-9]  mu_k(Gbar)=[47.04489755 +/- 4.00e-9]  product-n(n-k)=[-0.86740924 +/- 1.82e-9]  holds
+   failing n: 28..52
+==============================================================================
+B2. Closed forms at the pairs not covered by the anonymous preprint (exact checks)
+   k= 7 n=16  mu_k(G) = sqrt(17) + 7,  mu_k(Gbar) = sqrt(17) + 9
+              product = 16*sqrt(17) + 80 = [145.969690010 +/- 1.18e-10] > 144
+   k= 7 n=17  mu_k(G) = sqrt(85)/2 + 15/2,  mu_k(Gbar) = sqrt(85)/2 + 19/2
+              product = 17*sqrt(85)/2 + 185/2 = [170.866127887 +/- 1.05e-11] > 170
+   k= 8 n=20  mu_k(G) = 5*sqrt(5)/2 + 19/2,  mu_k(Gbar) = 5*sqrt(5)/2 + 21/2
+              product = 50*sqrt(5) + 131 = [242.803398875 +/- 1.06e-11] > 240
+   k= 8 n=21  mu_k(G) = sqrt(37) + 10,  mu_k(Gbar) = sqrt(37) + 11
+              product = 21*sqrt(37) + 147 = [274.738013136 +/- 2.63e-10] > 273
+   k= 8 n=22  mu_k(G) = sqrt(173)/2 + 21/2,  mu_k(Gbar) = sqrt(173)/2 + 23/2
+              product = 11*sqrt(173) + 164 = [308.682410818 +/- 3.76e-10] > 308
+   k= 9 n=25  mu_k(G) = sqrt(229)/2 + 25/2,  mu_k(Gbar) = sqrt(229)/2 + 25/2
+              product = 25*sqrt(229)/2 + 427/2 = [402.659324380 +/- 2.70e-10] > 400
+   k= 9 n=26  mu_k(G) = sqrt(65) + 13,  mu_k(Gbar) = sqrt(65) + 13
+              product = 26*sqrt(65) + 234 = [443.618701456 +/- 2.38e-10] > 442
+   k= 9 n=27  mu_k(G) = sqrt(293)/2 + 27/2,  mu_k(Gbar) = sqrt(293)/2 + 27/2
+              product = 27*sqrt(293)/2 + 511/2 = [486.582777376 +/- 4.20e-10] > 486
+   k=11 n=36  mu_k(G) = sqrt(145) + 18,  mu_k(Gbar) = sqrt(145) + 18
+              product = 36*sqrt(145) + 469 = [902.497404837 +/- 4.78e-10] > 900
+   k=11 n=37  mu_k(G) = sqrt(629)/2 + 37/2,  mu_k(Gbar) = sqrt(629)/2 + 37/2
+              product = 37*sqrt(629)/2 + 999/2 = [963.477639547 +/- 4.25e-10] > 962
+   k=11 n=38  mu_k(G) = sqrt(170) + 19,  mu_k(Gbar) = sqrt(170) + 19
+              product = 38*sqrt(170) + 531 = [1026.45938280 +/- 4.60e-9] > 1026
+   k=12 n=44  mu_k(G) = sqrt(975 - 2*sqrt(13))/2 + 43/2,  mu_k(Gbar) = sqrt(975 - 2*sqrt(13))/2 + 45/2
+              product = -sqrt(13)/2 + 22*sqrt(975 - 2*sqrt(13)) + 1455/2 = [1410.10194846 +/- 1.42e-9] > 1408
+   k=12 n=45  mu_k(G) = sqrt(1038 - 2*sqrt(13))/2 + 22,  mu_k(Gbar) = sqrt(1038 - 2*sqrt(13))/2 + 23
+              product = -sqrt(13)/2 + 45*sqrt(1038 - 2*sqrt(13))/2 + 1531/2 = [1486.08000332 +/- 7.64e-10] > 1485
+   k=12 n=46  mu_k(G) = sqrt(1103 - 2*sqrt(13))/2 + 45/2,  mu_k(Gbar) = sqrt(1103 - 2*sqrt(13))/2 + 47/2
+              product = -sqrt(13)/2 + 23*sqrt(1103 - 2*sqrt(13)) + 1609/2 = [1564.05937653 +/- 1.92e-9] > 1564
+   k=13 n=49  mu_k(G) = sqrt(1237 - 8*cos(2*pi/7))/2 + 47/2,  mu_k(Gbar) = sqrt(1237 - 8*cos(2*pi/7))/2 + 51/2
+              product = -2*sin(3*pi/14) + 49*sqrt(1237 - 8*sin(3*pi/14))/2 + 1817/2 = [1767.20374688 +/- 4.89e-9] > 1764
+   k=13 n=50  mu_k(G) = sqrt(327 - 2*cos(2*pi/7)) + 24,  mu_k(Gbar) = sqrt(327 - 2*cos(2*pi/7)) + 26
+              product = -2*cos(2*pi/7) + 50*sqrt(327 - 2*cos(2*pi/7)) + 951 = [1852.18448649 +/- 2.97e-9] > 1850
+   k=13 n=51  mu_k(G) = sqrt(1381 - 8*cos(2*pi/7))/2 + 49/2,  mu_k(Gbar) = sqrt(1381 - 8*cos(2*pi/7))/2 + 53/2
+              product = -2*sin(3*pi/14) + 51*sqrt(1381 - 8*sin(3*pi/14))/2 + 1989/2 = [1939.16625957 +/- 3.50e-9] > 1938
+   k=13 n=52  mu_k(G) = sqrt(364 - 2*cos(2*pi/7)) + 25,  mu_k(Gbar) = sqrt(364 - 2*cos(2*pi/7)) + 27
+              product = -2*cos(2*pi/7) + 52*sqrt(364 - 2*cos(2*pi/7)) + 1039 = [2028.14898523 +/- 3.72e-9] > 2028
+==============================================================================
+C. Corollary 2: n = floor((k+1)^2/4), k = v-1, v = 8..30, r = floor(v/2), B = circulant
+   with S = {0..r-1} (v odd) or S = {0..r-4} u {r-1, r, r+2} (v even)
+   v= 8 k= 7 n= 16  s^2=[0.58578644 +/- 2.38e-9]  product-n(n-k)=[1.7468279 +/- 2.75e-8]  FAILS
+   v= 9 k= 8 n= 20  s^2=[0.28311858 +/- 2.86e-9]  product-n(n-k)=[0.79668080 +/- 3.53e-9]  FAILS
+   v=10 k= 9 n= 25  s^2=[0.14589803 +/- 3.76e-9]  product-n(n-k)=[0.38890395 +/- 1.67e-9]  FAILS
+   v=11 k=10 n= 30  s^2=[0.27155413 +/- 6.62e-10]  product-n(n-k)=[0.70000176 +/- 7.79e-10]  FAILS
+   v=12 k=11 n= 36  s^2=1.0000000  product-n(n-k)=[2.4974048 +/- 3.66e-8]  FAILS
+   v=13 k=12 n= 42  s^2=[0.26518783 +/- 4.25e-9]  product-n(n-k)=[0.64913194 +/- 4.69e-9]  FAILS
+   v=14 k=13 n= 49  s^2=1.0000000  product-n(n-k)=[2.3988590 +/- 4.95e-9]  FAILS
+   v=15 k=14 n= 56  s^2=[0.26129507 +/- 2.98e-9]  product-n(n-k)=[0.61813045 +/- 3.61e-9]  FAILS
+   v=16 k=15 n= 64  s^2=[0.62150721 +/- 4.49e-9]  product-n(n-k)=[1.4499601 +/- 3.66e-8]  FAILS
+   v=17 k=16 n= 72  s^2=[0.25873593 +/- 2.73e-10]  product-n(n-k)=[0.59741582 +/- 1.23e-9]  FAILS
+   v=18 k=17 n= 81  s^2=1.0000000  product-n(n-k)=[2.2853905 +/- 9.75e-9]  FAILS
+   v=19 k=18 n= 90  s^2=[0.25696144 +/- 2.08e-10]  product-n(n-k)=[0.58267061 +/- 3.41e-9]  FAILS
+   v=20 k=19 n=100  s^2=[0.62105135 +/- 4.73e-9]  product-n(n-k)=[1.3972902 +/- 2.98e-8]  FAILS
+   v=21 k=20 n=110  s^2=[0.25567956 +/- 2.80e-9]  product-n(n-k)=[0.57167781 +/- 1.52e-9]  FAILS
+   v=22 k=21 n=121  s^2=[0.81699668 +/- 4.82e-9]  product-n(n-k)=[1.8154650 +/- 3.55e-8]  FAILS
+   v=23 k=22 n=132  s^2=[0.25472291 +/- 1.80e-9]  product-n(n-k)=[0.56318807 +/- 3.75e-9]  FAILS
+   v=24 k=23 n=144  s^2=[0.58578644 +/- 2.38e-9]  product-n(n-k)=[1.2887016 +/- 3.04e-8]  FAILS
+   v=25 k=24 n=156  s^2=[0.25398978 +/- 2.04e-9]  product-n(n-k)=[0.55644641 +/- 1.19e-9]  FAILS
+   v=26 k=25 n=169  s^2=[0.35215040 +/- 3.73e-9]  product-n(n-k)=[0.76832099 +/- 3.13e-9]  FAILS
+   v=27 k=26 n=182  s^2=[0.25341542 +/- 2.76e-9]  product-n(n-k)=[0.55097104 +/- 1.36e-9]  FAILS
+   v=28 k=27 n=196  s^2=[0.18830425 +/- 4.84e-9]  product-n(n-k)=[0.40799109 +/- 3.56e-9]  FAILS
+   v=29 k=28 n=210  s^2=[0.25295700 +/- 3.00e-9]  product-n(n-k)=[0.54644075 +/- 4.15e-10]  FAILS
+   v=30 k=29 n=225  s^2=[0.14589803 +/- 3.76e-9]  product-n(n-k)=[0.31424127 +/- 2.94e-9]  FAILS
+   Unit-circle certificate for the even pattern:
+     zeta^3 (zeta-1) f(zeta) = (zeta-1)^2 q(zeta) or -p(zeta);  q - q* = -x^3 + x,
+     p - p* = -x(x-1)^3(x+1), q(+-1), p(+-1) != 0: q and p have no root of modulus 1.
+   exact determinants: B nonsingular for every v in [8, 400]
+==============================================================================
+D. Theorem 3: all threshold graphs on n <= 14 vertices, every 1 <= k <= 3n/4
+   16383 threshold graphs: spectrum = conjugate degree sequence (exact), no violation
+==============================================================================
+E. Proposition 4: all complete multipartite graphs on n <= 12 vertices, 1 <= k <= 3n/4
+   271 complete multipartite graphs (exact integer spectra), no violation
+==============================================================================
+F. Theorem 1 on random instances: random regular 0/1 matrices B (switch chain),
+   random v in [2,10], r in [0,v], t in [0,8]
+   400 instances (186 with s > 0): mu_{v-1}(G), mu_{v-1}(Gbar) and the product agree with
+   Theorem 1 (certified balls of radius < 1e-60 overlap)
+==============================================================================
+G. All Laplacian spectra of cographs on n <= 13 vertices (exact integers)
+   168153 distinct cograph spectra, no violation
+==============================================================================
+ALL CHECKS PASSED in 113.1 s

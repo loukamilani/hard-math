@@ -1,0 +1,1 @@
+H1: 60 vertices, cubic, connected, A eps = 1; i(H1) = 19
