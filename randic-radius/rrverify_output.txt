@@ -1,0 +1,441 @@
+== 1. Theorem 1 and the lemmas used in its proof: all connected graphs with 2..9 vertices ==
+[nauty-geng -c -q  2]
+n=2: connected graphs 1 ; s(G)<=6: 1 ; m<=n+5: 1 ; in the class of Theorem 1: 1 ; max degree <= 6: 1
+  Theorem 1(i)  R' >= rad - 1/2 : violations 0 (any graph) ; equality on 0 graphs
+  Theorem 1(ii) R >= rad (not even paths): violations 0 (any graph) ; equality on 1 graphs ; even paths 0
+    equality R = rad: A_
+  min (R - rad) over graphs that are not even paths: 0.000000000
+  cut vertices tested for CPS 2.5: 0 (with >= 3 components: 0) ; graphs reduced: 0
+  CPS Section 5 (tree T, Lemma 5.1, path computation) on 1 graphs with bridges ; H_i of critical graphs checked to be bags: 0 (bags: 0)
+[nauty-geng -c -q  3]
+n=3: connected graphs 2 ; s(G)<=6: 2 ; m<=n+5: 2 ; in the class of Theorem 1: 2 ; max degree <= 6: 2
+  Theorem 1(i)  R' >= rad - 1/2 : violations 0 (any graph) ; equality on 0 graphs
+  Theorem 1(ii) R >= rad (not even paths): violations 0 (any graph) ; equality on 0 graphs ; even paths 0
+  min (R - rad) over graphs that are not even paths: 0.414213562
+  cut vertices tested for CPS 2.5: 1 (with >= 3 components: 0) ; graphs reduced: 0
+  CPS Section 5 (tree T, Lemma 5.1, path computation) on 1 graphs with bridges ; H_i of critical graphs checked to be bags: 0 (bags: 0)
+[nauty-geng -c -q  4]
+n=4: connected graphs 6 ; s(G)<=6: 6 ; m<=n+5: 6 ; in the class of Theorem 1: 6 ; max degree <= 6: 6
+  Theorem 1(i)  R' >= rad - 1/2 : violations 0 (any graph) ; equality on 1 graphs
+    equality R' = rad - 1/2: CU
+  Theorem 1(ii) R >= rad (not even paths): violations 0 (any graph) ; equality on 1 graphs ; even paths 1
+    equality R = rad: C]
+  min (R - rad) over graphs that are not even paths: 0.000000000
+  cut vertices tested for CPS 2.5: 4 (with >= 3 components: 1) ; graphs reduced: 1
+  CPS Section 5 (tree T, Lemma 5.1, path computation) on 3 graphs with bridges ; H_i of critical graphs checked to be bags: 0 (bags: 0)
+[nauty-geng -c -q  5]
+n=5: connected graphs 21 ; s(G)<=6: 21 ; m<=n+5: 21 ; in the class of Theorem 1: 21 ; max degree <= 6: 21
+  Theorem 1(i)  R' >= rad - 1/2 : violations 0 (any graph) ; equality on 1 graphs
+    equality R' = rad - 1/2: DCw
+  Theorem 1(ii) R >= rad (not even paths): violations 0 (any graph) ; equality on 0 graphs ; even paths 0
+  min (R - rad) over graphs that are not even paths: 0.270055610
+  cut vertices tested for CPS 2.5: 16 (with >= 3 components: 3) ; graphs reduced: 3
+  CPS Section 5 (tree T, Lemma 5.1, path computation) on 10 graphs with bridges ; H_i of critical graphs checked to be bags: 0 (bags: 0)
+[nauty-geng -c -q  6]
+n=6: connected graphs 112 ; s(G)<=6: 112 ; m<=n+5: 103 ; in the class of Theorem 1: 112 ; max degree <= 6: 112
+  Theorem 1(i)  R' >= rad - 1/2 : violations 0 (any graph) ; equality on 2 graphs
+    equality R' = rad - 1/2: E?bo
+    equality R' = rad - 1/2: ECZ?
+  Theorem 1(ii) R >= rad (not even paths): violations 0 (any graph) ; equality on 1 graphs ; even paths 1
+    equality R = rad: EEh_
+  min (R - rad) over graphs that are not even paths: 0.000000000
+  cut vertices tested for CPS 2.5: 86 (with >= 3 components: 15) ; graphs reduced: 14
+  CPS Section 5 (tree T, Lemma 5.1, path computation) on 52 graphs with bridges ; H_i of critical graphs checked to be bags: 0 (bags: 0)
+[nauty-geng -c -q  7]
+n=7: connected graphs 853 ; s(G)<=6: 853 ; m<=n+5: 614 ; in the class of Theorem 1: 853 ; max degree <= 6: 853
+  Theorem 1(i)  R' >= rad - 1/2 : violations 0 (any graph) ; equality on 4 graphs
+    equality R' = rad - 1/2: F?AFo
+    equality R' = rad - 1/2: F?bB_
+    equality R' = rad - 1/2: F?`e_
+    equality R' = rad - 1/2: F?`v?
+  Theorem 1(ii) R >= rad (not even paths): violations 0 (any graph) ; equality on 0 graphs ; even paths 0
+  min (R - rad) over graphs that are not even paths: 0.270055610
+  cut vertices tested for CPS 2.5: 575 (with >= 3 components: 80) ; graphs reduced: 75
+  CPS Section 5 (tree T, Lemma 5.1, path computation) on 351 graphs with bridges ; H_i of critical graphs checked to be bags: 0 (bags: 0)
+[nauty-geng -c -q  8]
+n=8: connected graphs 11117 ; s(G)<=6: 10119 ; m<=n+5: 4271 ; in the class of Theorem 1: 10163 ; max degree <= 6: 10073
+  Theorem 1(i)  R' >= rad - 1/2 : violations 0 (any graph) ; equality on 9 graphs
+    equality R' = rad - 1/2: G??CFw
+    equality R' = rad - 1/2: G?AEBo
+    equality R' = rad - 1/2: G?ABEo
+    equality R' = rad - 1/2: G?AF?w
+    equality R' = rad - 1/2: G?AFBo
+    equality R' = rad - 1/2: G?ABeO
+    equality R' = rad - 1/2: G?ABfO
+    equality R' = rad - 1/2: G?ABv_
+    equality R' = rad - 1/2: G?`ad?
+  Theorem 1(ii) R >= rad (not even paths): violations 0 (any graph) ; equality on 1 graphs ; even paths 1
+    equality R = rad: G?qa`_
+  min (R - rad) over graphs that are not even paths: 0.000000000
+  cut vertices tested for CPS 2.5: 5589 (with >= 3 components: 570) ; graphs reduced: 534
+  CPS Section 5 (tree T, Lemma 5.1, path computation) on 3711 graphs with bridges ; H_i of critical graphs checked to be bags: 2 (bags: 2)
+[nauty-geng -c -q  9]
+n=9: connected graphs 261080 ; s(G)<=6: 186040 ; m<=n+5: 29913 ; in the class of Theorem 1: 186586 ; max degree <= 6: 185323
+  Theorem 1(i)  R' >= rad - 1/2 : violations 0 (any graph) ; equality on 17 graphs
+    equality R' = rad - 1/2: H???CB}
+    equality R' = rad - 1/2: H??CE@{
+    equality R' = rad - 1/2: H??CBB[
+    equality R' = rad - 1/2: H??CF@[
+    equality R' = rad - 1/2: H??CF?]
+    equality R' = rad - 1/2: H??CF@{
+    equality R' = rad - 1/2: H??CBbK
+    equality R' = rad - 1/2: H??CBbk
+    equality R' = rad - 1/2: H??CF`{
+    equality R' = rad - 1/2: H??CBrc
+    equality R' = rad - 1/2: H??CBrs
+    equality R' = rad - 1/2: H??CBzw
+  Theorem 1(ii) R >= rad (not even paths): violations 0 (any graph) ; equality on 0 graphs ; even paths 0
+  min (R - rad) over graphs that are not even paths: 0.270055610
+  cut vertices tested for CPS 2.5: 85439 (with >= 3 components: 5596) ; graphs reduced: 5344
+  CPS Section 5 (tree T, Lemma 5.1, path computation) on 63600 graphs with bridges ; H_i of critical graphs checked to be bags: 7 (bags: 7)
+
+== 2. The same checks on all connected graphs with 10 vertices and maximum degree <= 6 ==
+[nauty-geng -c -q -D6 10]
+n=10: connected graphs 4992383 ; s(G)<=6: 4992383 ; m<=n+5: 192520 ; in the class of Theorem 1: 4992383 ; max degree <= 6: 4992383
+  Theorem 1(i)  R' >= rad - 1/2 : violations 0 (any graph) ; equality on 37 graphs
+    equality R' = rad - 1/2: I???CB?^_
+    equality R' = rad - 1/2: I???C@_v_
+    equality R' = rad - 1/2: I???CB_V_
+    equality R' = rad - 1/2: I???CB_Fo
+    equality R' = rad - 1/2: I???CB_^_
+    equality R' = rad - 1/2: I???C@or_
+    equality R' = rad - 1/2: I???C@oz_
+    equality R' = rad - 1/2: I???CBoBo
+    equality R' = rad - 1/2: I???CBoZ_
+    equality R' = rad - 1/2: I???CBo^_
+    equality R' = rad - 1/2: I???C@wp_
+    equality R' = rad - 1/2: I???C@wx_
+  Theorem 1(ii) R >= rad (not even paths): violations 0 (any graph) ; equality on 1 graphs ; even paths 1
+    equality R = rad: I?BDA_gE?
+  min (R - rad) over graphs that are not even paths: 0.000000000
+  cut vertices tested for CPS 2.5: 1504219 (with >= 3 components: 60768) ; graphs reduced: 58724
+  CPS Section 5 (tree T, Lemma 5.1, path computation) on 1187013 graphs with bridges ; H_i of critical graphs checked to be bags: 36 (bags: 36)
+
+== 2a. The same checks on all connected graphs with 10 vertices ==
+[nauty-geng -c -q  10]
+n=10: connected graphs 11716571 ; s(G)<=6: 5006897 ; m<=n+5: 201420 ; in the class of Theorem 1: 5011851 ; max degree <= 6: 4992383
+  Theorem 1(i)  R' >= rad - 1/2 : violations 0 (any graph) ; equality on 38 graphs
+    equality R' = rad - 1/2: I????A?~o
+    equality R' = rad - 1/2: I???CB?^_
+    equality R' = rad - 1/2: I???C@_v_
+    equality R' = rad - 1/2: I???CB_V_
+    equality R' = rad - 1/2: I???CB_Fo
+    equality R' = rad - 1/2: I???CB_^_
+    equality R' = rad - 1/2: I???C@or_
+    equality R' = rad - 1/2: I???C@oz_
+    equality R' = rad - 1/2: I???CBoBo
+    equality R' = rad - 1/2: I???CBoZ_
+    equality R' = rad - 1/2: I???CBo^_
+    equality R' = rad - 1/2: I???C@wp_
+  Theorem 1(ii) R >= rad (not even paths): violations 0 (any graph) ; equality on 1 graphs ; even paths 1
+    equality R = rad: I?BDA_gE?
+  min (R - rad) over graphs that are not even paths: 0.000000000
+  cut vertices tested for CPS 2.5: 2307591 (with >= 3 components: 85987) ; graphs reduced: 83791
+  CPS Section 5 (tree T, Lemma 5.1, path computation) on 1911661 graphs with bridges ; H_i of critical graphs checked to be bags: 36 (bags: 36)
+
+== 3. All bags whose core has 3..9 vertices: bag axioms, (B0), (B1), (C1)/(C2), local facts, discharging, Theorem 2 ==
+core size 3: connected graphs with min degree >= 2: 1 ; bridgeless: 1 ; (core, pendant set) pairs: 8
+  bags (core up to isomorphism, labelled pendant set): 0
+  bags up to isomorphism (labelg): 0
+  bags analysed: 0 ; by maximum degree:
+  largest core: 0 vertices, largest core radius: 0, largest N_bad: 0
+  tested: Thm 2(i) on 0, Thm 2(ii) on 0 (N_bad > 0 on 0), Thm 2(iii) on 0
+  min R'(H) - c/2 by max degree:
+  max demand by degree:
+  min final charge of local maxima by degree:
+core size 4: connected graphs with min degree >= 2: 3 ; bridgeless: 3 ; (core, pendant set) pairs: 48
+  bags (core up to isomorphism, labelled pendant set): 1
+  bags up to isomorphism (labelg): 1
+  bags analysed: 1 ; by maximum degree: D=4:1
+  largest core: 4 vertices, largest core radius: 1, largest N_bad: 0
+  tested: Thm 2(i) on 1, Thm 2(ii) on 1 (N_bad > 0 on 0), Thm 2(iii) on 1
+  min R'(H) - rad(C) - 1 = 5/12 ; equality cases: 0
+  min R'(H) - c/2 by max degree: D=4:5/12
+  max demand by degree: 3:1/6
+  min final charge of local maxima by degree: 4:5/12
+  max degree <= 6: min of sum(g) + N_bad/30 = 5/6 ; bags with R' < c/2: 0
+core size 5: connected graphs with min degree >= 2: 11 ; bridgeless: 11 ; (core, pendant set) pairs: 352
+  bags (core up to isomorphism, labelled pendant set): 5
+  bags up to isomorphism (labelg): 4
+  bags analysed: 5 ; by maximum degree: D=4:2 D=5:3
+  largest core: 5 vertices, largest core radius: 2, largest N_bad: 0
+  tested: Thm 2(i) on 5, Thm 2(ii) on 5 (N_bad > 0 on 0), Thm 2(iii) on 5
+  min R'(H) - rad(C) - 1 = 0 ; equality cases: 1 (core sizes 5..5)
+    equality: IFyA@?OA? (c=5, rad(C)=2)
+  min R'(H) - c/2 by max degree: D=4:1/4 D=5:1/4
+  max demand by degree: 3:1/6
+  min final charge of local maxima by degree: 4:1/4 5:3/10
+  max degree <= 6: min of sum(g) + N_bad/30 = 1/2 ; bags with R' < c/2: 0
+core size 6: connected graphs with min degree >= 2: 61 ; bridgeless: 60 ; (core, pendant set) pairs: 3840
+  bags (core up to isomorphism, labelled pendant set): 12
+  bags up to isomorphism (labelg): 10
+  bags analysed: 12 ; by maximum degree: D=4:1 D=5:6 D=6:5
+  largest core: 6 vertices, largest core radius: 2, largest N_bad: 0
+  tested: Thm 2(i) on 7, Thm 2(ii) on 12 (N_bad > 0 on 0), Thm 2(iii) on 11
+  min R'(H) - rad(C) - 1 = 1/3 ; equality cases: 0
+  min R'(H) - c/2 by max degree: D=4:1/3 D=5:2/15 D=6:2/15
+  max demand by degree: 3:1/6 4:1/6 5:1/15
+  min final charge of local maxima by degree: 4:1/3 5:2/15 6:1/6
+  max degree <= 6: min of sum(g) + N_bad/30 = 4/15 ; bags with R' < c/2: 0
+core size 7: connected graphs with min degree >= 2: 507 ; bridgeless: 502 ; (core, pendant set) pairs: 64256
+  bags (core up to isomorphism, labelled pendant set): 80
+  bags up to isomorphism (labelg): 67
+  bags analysed: 80 ; by maximum degree: D=4:3 D=5:16 D=6:37 D=7:24
+  largest core: 7 vertices, largest core radius: 2, largest N_bad: 0
+  tested: Thm 2(i) on 19, Thm 2(ii) on 56 (N_bad > 0 on 0), Thm 2(iii) on 42
+  min R'(H) - rad(C) - 1 = 2/3 ; equality cases: 0
+  min R'(H) - c/2 by max degree: D=4:7/12 D=5:1/6 D=6:0 D=7:0
+  max demand by degree: 3:1/6 4:1/6 5:11/90 6:1/6
+  min final charge of local maxima by degree: 4:1/4 5:1/10 6:0 7:0
+  max degree <= 6: min of sum(g) + N_bad/30 = 0 ; bags with R' < c/2: 0
+core size 8: connected graphs with min degree >= 2: 7442 ; bridgeless: 7403 ; (core, pendant set) pairs: 1895168
+  bags (core up to isomorphism, labelled pendant set): 504
+  bags up to isomorphism (labelg): 435
+  bags analysed: 504 ; by maximum degree: D=4:6 D=5:61 D=6:195 D=7:182 D=8:60
+  largest core: 8 vertices, largest core radius: 3, largest N_bad: 2
+  tested: Thm 2(i) on 67, Thm 2(ii) on 262 (N_bad > 0 on 17), Thm 2(iii) on 190
+  min R'(H) - rad(C) - 1 = 2/3 ; equality cases: 0
+  min R'(H) - c/2 by max degree: D=4:5/12 D=5:13/60 D=6:0 D=7:-5/28 D=8:-5/28
+  max demand by degree: 3:1/6 4:1/6 5:8/45 6:8/45 7:2/7
+  min final charge of local maxima by degree: 4:1/4 5:1/10 6:-1/90 7:-1/6 8:-5/14
+  max degree <= 6: min of sum(g) + N_bad/30 = 0 ; bags with R' < c/2: 0
+core size 9: connected graphs with min degree >= 2: 197772 ; bridgeless: 197442 ; (core, pendant set) pairs: 101090304
+  bags (core up to isomorphism, labelled pendant set): 5468
+  bags up to isomorphism (labelg): 4953
+  bags analysed: 5468 ; by maximum degree: D=4:12 D=5:301 D=6:1650 D=7:2209 D=8:1065 D=9:231
+  largest core: 9 vertices, largest core radius: 3, largest N_bad: 3
+  tested: Thm 2(i) on 313, Thm 2(ii) on 1963 (N_bad > 0 on 106), Thm 2(iii) on 866
+  min R'(H) - rad(C) - 1 = 1 ; equality cases: 0
+  min R'(H) - c/2 by max degree: D=4:1/2 D=5:13/60 D=6:-1/30 D=7:-17/84 D=8:-3/8 D=9:-3/8
+  max demand by degree: 3:1/6 4:1/6 5:8/45 6:17/90 7:127/420 8:19/42
+  min final charge of local maxima by degree: 4:1/4 5:1/15 6:-1/45 7:-1/5 8:-4/7 9:-3/4
+  max degree <= 6: min of sum(g) + N_bad/30 = 0 ; bags with R' < c/2: 4
+    max degree <= 6 and R' < c/2: M?B@|ln_A?C?C?A?? (c=9, N_bad=1, R'-c/2=-1/60)
+    max degree <= 6 and R' < c/2: M?B@x~f_A?C?C?A?? (c=9, N_bad=1, R'-c/2=-1/60)
+    max degree <= 6 and R' < c/2: M?BDzw~_A?C?C?A?? (c=9, N_bad=1, R'-c/2=-1/60)
+    max degree <= 6 and R' < c/2: L?rFffrG?_@?@? (c=9, N_bad=2, R'-c/2=-1/30)
+
+== 4. Discharging bounds over all local configurations allowed by (C1) ==
+local configurations (a vertex, its numbers of lower/equal/higher neighbours, the degrees of its lower
+neighbours, and for each lower neighbour the worst demand allowed by (C1) and by the table so far)
+  d=3 l=1: max demand by h: h=1:0 h=2:1/6 ; h=0: min final charge 1/3
+  d=3 l=2: impossible
+  d=3 l=3: impossible
+  degree 3: max demand 1/6 ; max demand excluding the bad type 1/6 ; min final charge at a local maximum 1/3
+  d=4 l=1: max demand by h: h=1:0 h=2:1/8 h=3:1/6 ; h=0: min final charge 1/4
+  d=4 l=2: impossible
+  d=4 l=3: max demand by h: h=1:0 ; h=0: min final charge 1/4
+  d=4 l=4: max demand by h: ; h=0: min final charge 1/3
+  degree 4: max demand 1/6 ; max demand excluding the bad type 1/6 ; min final charge at a local maximum 1/4
+  d=5 l=1: max demand by h: h=1:0 h=2:1/10 h=3:2/15 h=4:3/20 ; h=0: min final charge 1/5
+  d=5 l=2: max demand by h: h=1:2/15 h=2:1/6 h=3:8/45 ; h=0: min final charge 1/15
+  d=5 l=3: max demand by h: h=1:1/10 h=2:3/20 ; h=0: min final charge 1/10
+  d=5 l=4: max demand by h: h=1:1/15 ; h=0: min final charge 2/15
+  d=5 l=5: max demand by h: ; h=0: min final charge 1/6
+  degree 5: max demand 8/45 ; max demand excluding the bad type 1/6 ; min final charge at a local maximum 1/15
+  d=6 l=1: max demand by h: h=1:1/15 h=2:7/60 h=3:2/15 h=4:17/120 h=5:11/75 ; h=0: min final charge 1/10
+  d=6 l=2: max demand by h: h=1:1/6 h=2:1/6 h=3:1/6 h=4:1/6 ; h=0: min final charge 0
+  d=6 l=3: max demand by h: h=1:1/6 h=2:1/6 h=3:1/6 ; h=0: min final charge 0
+  d=6 l=4: max demand by h: h=1:19/90 h=2:17/90 ; h=0: min final charge -2/45
+  d=6 l=5: max demand by h: h=1:2/9 ; h=0: min final charge -1/18
+  d=6 l=6: max demand by h: ; h=0: min final charge -1/15
+  degree 6: max demand 2/9 ; max demand excluding the bad type 2/9 ; min final charge at a local maximum -1/15
+  d=7 l=1: max demand by h: h=1:2/9 h=2:23/126 h=3:32/189 h=4:41/252 h=5:10/63 h=6:59/378 ; h=0: min final charge -5/63
+  d=7 l=2: max demand by h: h=1:19/63 h=2:2/9 h=3:37/189 h=4:23/126 h=5:11/63 ; h=0: min final charge -10/63
+  d=7 l=3: max demand by h: h=1:8/21 h=2:11/42 h=3:2/9 h=4:17/84 ; h=0: min final charge -5/21
+  d=7 l=4: max demand by h: h=1:29/63 h=2:19/63 h=3:47/189 ; h=0: min final charge -20/63
+  d=7 l=5: max demand by h: h=1:34/63 h=2:43/126 ; h=0: min final charge -25/63
+  d=7 l=6: max demand by h: h=1:13/21 ; h=0: min final charge -10/21
+  d=7 l=7: max demand by h: ; h=0: min final charge -5/9
+  degree 7: max demand 13/21 ; max demand excluding the bad type 13/21 ; min final charge at a local maximum -5/9
+  d=8 l=1: max demand by h: h=1:13/21 h=2:125/336 h=3:73/252 h=4:167/672 h=5:47/210 h=6:209/1008 h=7:115/588 ; h=0: min final charge -83/168
+  d=8 l=2: max demand by h: h=1:187/168 h=2:13/21 h=3:229/504 h=4:125/336 h=5:271/840 h=6:73/252 ; h=0: min final charge -83/84
+  d=8 l=3: max demand by h: h=1:45/28 h=2:97/112 h=3:13/21 h=4:111/224 h=5:59/140 ; h=0: min final charge -83/56
+  d=8 l=4: max demand by h: h=1:353/168 h=2:187/168 h=3:395/504 h=4:13/21 ; h=0: min final charge -83/42
+  d=8 l=5: max demand by h: h=1:109/42 h=2:457/336 h=3:239/252 ; h=0: min final charge -415/168
+  d=8 l=6: max demand by h: h=1:173/56 h=2:45/28 ; h=0: min final charge -83/28
+  d=8 l=7: max demand by h: h=1:43/12 ; h=0: min final charge -83/24
+  d=8 l=8: max demand by h: ; h=0: min final charge -83/21
+  degree 8: max demand 43/12 ; max demand excluding the bad type 43/12 ; min final charge at a local maximum -83/21
+
+== 5. Sharpness of Theorem 2(ii): the Z-W-X family ==
+Z-W-X family: z vertices of degree 6 (Z), 2z of degree 5 (W, all bad), 2z of degree 3 (X) each with a pendant
+  z=3: c=15, N_bad=6, bag: yes, R'(H)=37/5, c/2 - N_bad/60 = 37/5, c/2 = 15/2, rad(C)=2
+  z=4: c=20, N_bad=8, bag: yes, R'(H)=148/15, c/2 - N_bad/60 = 148/15, c/2 = 10, rad(C)=3
+  z=5: c=25, N_bad=10, bag: yes, R'(H)=37/3, c/2 - N_bad/60 = 37/3, c/2 = 25/2, rad(C)=3
+  z=6: c=30, N_bad=12, bag: yes, R'(H)=74/5, c/2 - N_bad/60 = 74/5, c/2 = 15, rad(C)=4
+  z=8: c=40, N_bad=16, bag: yes, R'(H)=296/15, c/2 - N_bad/60 = 296/15, c/2 = 20, rad(C)=5
+  z=10: c=50, N_bad=20, bag: yes, R'(H)=74/3, c/2 - N_bad/60 = 74/3, c/2 = 25, rad(C)=6
+  z=20: c=100, N_bad=40, bag: yes, R'(H)=148/3, c/2 - N_bad/60 = 148/3, c/2 = 50, rad(C)=11
+  z=40: c=200, N_bad=80, bag: yes, R'(H)=296/3, c/2 - N_bad/60 = 296/3, c/2 = 100, rad(C)=21
+  z=80: c=400, N_bad=160, bag: yes, R'(H)=592/3, c/2 - N_bad/60 = 592/3, c/2 = 200, rad(C)=41
+
+== 6. Random graphs: Theorem 1 directly; critical reduction; CPS Section 5; extracted bags ==
+random: seed 100, 5000 graphs, kind 0: random graphs, max degree <= 6, plus pendants
+  Theorem 1 tested directly on 5000 graphs in its class (equality R' = rad - 1/2 on 0)
+  critical reductions: CPS Section 5 checked on 5000 ; H_i checked to be bags: 45
+  bags analysed: 45 ; by maximum degree: D=4:34 D=5:10 D=6:1
+  largest core: 10 vertices, largest core radius: 3, largest N_bad: 0
+  tested: Thm 2(i) on 44, Thm 2(ii) on 45 (N_bad > 0 on 0), Thm 2(iii) on 45
+  min R'(H) - rad(C) - 1 = 0 ; equality cases: 7 (core sizes 5..5)
+    equality: Ic]Gc?CO? (c=5, rad(C)=2)
+    equality: IBB?yD??O (c=5, rad(C)=2)
+    equality: IiEQGGA_? (c=5, rad(C)=2)
+    equality: ISFGgOO?_ (c=5, rad(C)=2)
+    equality: IbCOOG?RG (c=5, rad(C)=2)
+    equality: IGR?Q?{G? (c=5, rad(C)=2)
+    equality: I?AIOOWHg (c=5, rad(C)=2)
+  min R'(H) - c/2 by max degree: D=4:5/12 D=5:3/10 D=6:11/20
+  max demand by degree: 3:1/6 4:1/8
+  min final charge of local maxima by degree: 4:5/12 5:4/15 6:1/3
+  max degree <= 6: min of sum(g) + N_bad/30 = 3/5 ; bags with R' < c/2: 0
+random: seed 101, 20000 graphs, kind 1: perturbed Z-W-X graphs, max degree <= 6
+  Theorem 1 tested directly on 20000 graphs in its class (equality R' = rad - 1/2 on 0)
+  critical reductions: CPS Section 5 checked on 20000 ; H_i checked to be bags: 5780
+  bags analysed: 5780 ; by maximum degree: D=4:125 D=5:160 D=6:5495
+  largest core: 70 vertices, largest core radius: 8, largest N_bad: 28
+  tested: Thm 2(i) on 285, Thm 2(ii) on 5780 (N_bad > 0 on 5314), Thm 2(iii) on 379
+  min R'(H) - rad(C) - 1 = 0 ; equality cases: 121 (core sizes 5..5)
+    equality: IURE?_C?_ (c=5, rad(C)=2)
+    equality: IUp?_oG?O (c=5, rad(C)=2)
+    equality: I[rA@?G@? (c=5, rad(C)=2)
+    equality: IMqE?_G?_ (c=5, rad(C)=2)
+    equality: IUp?_oG?O (c=5, rad(C)=2)
+    equality: IUrA?_G@? (c=5, rad(C)=2)
+    equality: IBw__p??O (c=5, rad(C)=2)
+    equality: IUp?_oG?O (c=5, rad(C)=2)
+  min R'(H) - c/2 by max degree: D=4:1/3 D=5:1/6 D=6:-7/15
+  max demand by degree: 3:1/6 4:1/6 5:8/45
+  min final charge of local maxima by degree: 4:1/4 5:1/10 6:-1/15
+  max degree <= 6: min of sum(g) + N_bad/30 = 0 ; bags with R' < c/2: 5167
+    max degree <= 6 and R' < c/2: TFzfFB_E?W?o?o?WAC??_?A??C??C??A???_ (c=15, N_bad=6, R'-c/2=-1/10)
+    max degree <= 6 and R' < c/2: (graph on 91 vertices) (c=65, N_bad=26, R'-c/2=-13/30)
+    max degree <= 6 and R' < c/2: (graph on 70 vertices) (c=50, N_bad=20, R'-c/2=-1/3)
+    max degree <= 6 and R' < c/2: (graph on 98 vertices) (c=70, N_bad=28, R'-c/2=-7/15)
+    max degree <= 6 and R' < c/2: (graph on 70 vertices) (c=50, N_bad=20, R'-c/2=-1/3)
+    max degree <= 6 and R' < c/2: b?BfB`oM@oR?e?q?X??K??o?@_?@_??o??K??@_??E???K?@?G???C???@????G????_???@????@?????_????G????@?????C?? (c=25, N_bad=10, R'-c/2=-1/6)
+random: seed 102, 5000 graphs, kind 2: trees plus at most 6 edges, max degree <= 30
+  Theorem 1 tested directly on 5000 graphs in its class (equality R' = rad - 1/2 on 13)
+  critical reductions: CPS Section 5 checked on 5000 ; H_i checked to be bags: 6
+  bags analysed: 6 ; by maximum degree: D=4:6
+  largest core: 5 vertices, largest core radius: 2, largest N_bad: 0
+  tested: Thm 2(i) on 6, Thm 2(ii) on 6 (N_bad > 0 on 0), Thm 2(iii) on 6
+  min R'(H) - rad(C) - 1 = 0 ; equality cases: 1 (core sizes 5..5)
+    equality: IhQgK?GO? (c=5, rad(C)=2)
+  min R'(H) - c/2 by max degree: D=4:5/12
+  max demand by degree: 3:1/6
+  min final charge of local maxima by degree: 4:5/12
+  max degree <= 6: min of sum(g) + N_bad/30 = 5/6 ; bags with R' < c/2: 0
+random: seed 103, 5000 graphs, kind 3: trees of subcubic blocks (s(G) <= 6), cut vertices of any degree
+  Theorem 1 tested directly on 5000 graphs in its class (equality R' = rad - 1/2 on 5)
+  critical reductions: CPS Section 5 checked on 5000 ; H_i checked to be bags: 13
+  bags analysed: 13 ; by maximum degree: D=4:13
+  largest core: 4 vertices, largest core radius: 1, largest N_bad: 0
+  tested: Thm 2(i) on 13, Thm 2(ii) on 13 (N_bad > 0 on 0), Thm 2(iii) on 13
+  min R'(H) - rad(C) - 1 = 5/12 ; equality cases: 0
+  min R'(H) - c/2 by max degree: D=4:5/12
+  max demand by degree: 3:1/6
+  min final charge of local maxima by degree: 4:5/12
+  max degree <= 6: min of sum(g) + N_bad/30 = 5/6 ; bags with R' < c/2: 0
+random: seed 104, 5000 graphs, kind 4: random graphs, max degree 7 or 8, plus pendants
+  Theorem 1 tested directly on 542 graphs in its class (equality R' = rad - 1/2 on 0)
+  critical reductions: CPS Section 5 checked on 5000 ; H_i checked to be bags: 84
+  bags analysed: 84 ; by maximum degree: D=4:37 D=5:33 D=6:12 D=7:2
+  largest core: 16 vertices, largest core radius: 3, largest N_bad: 0
+  tested: Thm 2(i) on 70, Thm 2(ii) on 82 (N_bad > 0 on 0), Thm 2(iii) on 81
+  min R'(H) - rad(C) - 1 = 0 ; equality cases: 11 (core sizes 5..5)
+    equality: Ila__H?G? (c=5, rad(C)=2)
+    equality: IdUACO@A? (c=5, rad(C)=2)
+    equality: I?ASQM?gO (c=5, rad(C)=2)
+    equality: I_\`??CWO (c=5, rad(C)=2)
+    equality: IcQGJGGO? (c=5, rad(C)=2)
+    equality: Ik_OQo@_? (c=5, rad(C)=2)
+    equality: IgH@gGc?G (c=5, rad(C)=2)
+    equality: ILCO?Qi_? (c=5, rad(C)=2)
+  min R'(H) - c/2 by max degree: D=4:5/12 D=5:1/4 D=6:1/6 D=7:1/10
+  max demand by degree: 3:1/6 4:1/6 5:3/20
+  min final charge of local maxima by degree: 4:5/12 5:2/15 6:0 7:11/60
+  max degree <= 6: min of sum(g) + N_bad/30 = 1/3 ; bags with R' < c/2: 0
+random: seed 105, 20000 graphs, kind 5: perturbed Z-W-X graphs, max degree <= 8
+  Theorem 1 tested directly on 13412 graphs in its class (equality R' = rad - 1/2 on 0)
+  critical reductions: CPS Section 5 checked on 20000 ; H_i checked to be bags: 5249
+  bags analysed: 5249 ; by maximum degree: D=4:138 D=5:188 D=6:4301 D=7:618 D=8:4
+  largest core: 70 vertices, largest core radius: 8, largest N_bad: 28
+  tested: Thm 2(i) on 326, Thm 2(ii) on 4627 (N_bad > 0 on 4127), Thm 2(iii) on 422
+  min R'(H) - rad(C) - 1 = 0 ; equality cases: 133 (core sizes 5..5)
+    equality: IUp?_oG?O (c=5, rad(C)=2)
+    equality: I?Jba?E?G (c=5, rad(C)=2)
+    equality: IUp?_oG?O (c=5, rad(C)=2)
+    equality: I?OfB_B?G (c=5, rad(C)=2)
+    equality: IAHf?GE?G (c=5, rad(C)=2)
+    equality: IQr?OWC?O (c=5, rad(C)=2)
+    equality: IUp?_oG?O (c=5, rad(C)=2)
+    equality: IFHbA?C?_ (c=5, rad(C)=2)
+  min R'(H) - c/2 by max degree: D=4:1/3 D=5:1/6 D=6:-7/15 D=7:-71/105 D=8:-41/70
+  max demand by degree: 3:1/6 4:1/6 5:8/45 6:2/9 7:37/105
+  min final charge of local maxima by degree: 4:1/4 5:1/15 6:-1/15 7:-1/3 8:-27/35
+  max degree <= 6: min of sum(g) + N_bad/30 = 0 ; bags with R' < c/2: 3966
+    max degree <= 6 and R' < c/2: p???FB_[B_F?M?F?B_?[?B_AE?CK?EC?BA???W??@_??B???B???@_???W???B????K????W????W????K????B?????W??A?@?????A?????A?????@??????O?????A??????G??????O??????O??????G??????A???????O??????@???????A???????A?? (c=35, N_bad=14, R'-c/2=-7/30)
+    max degree <= 6 and R' < c/2: w????B_wB_M?M?M?B_?w?B_?M??M??M?AB??_o?EA??WG???K???E???@_???K????o???@_???@_????o????K????@_????E?????K?????K?????E?????@_??@??G??????_?????@??????@???????_??????G??????@???????C???????G???????G???????C???????@????????G????????_???????@????????@?????????_?? (c=40, N_bad=16, R'-c/2=-4/15)
+    max degree <= 6 and R' < c/2: (graph on 63 vertices) (c=45, N_bad=18, R'-c/2=-3/10)
+    max degree <= 6 and R' < c/2: i??FF@o[@oF?F?F?P_CW?p?BC??E??B???o??E???W???o???o???W???E????o???B??A?C????C????A?????_????C?????O?????_?????_?????O?????C??????_?????A??????C?? (c=30, N_bad=12, R'-c/2=-1/5)
+    max degree <= 6 and R' < c/2: (graph on 84 vertices) (c=60, N_bad=24, R'-c/2=-2/5)
+    max degree <= 6 and R' < c/2: (graph on 64 vertices) (c=45, N_bad=17, R'-c/2=-1/5)
+random: seed 106, 20000 graphs, kind 6: degree-layered random graphs, max degree <= 6
+  Theorem 1 tested directly on 20000 graphs in its class (equality R' = rad - 1/2 on 2)
+  critical reductions: CPS Section 5 checked on 19990 ; H_i checked to be bags: 1424
+  bags analysed: 1424 ; by maximum degree: D=4:163 D=5:359 D=6:902
+  largest core: 89 vertices, largest core radius: 6, largest N_bad: 2
+  tested: Thm 2(i) on 522, Thm 2(ii) on 1424 (N_bad > 0 on 27), Thm 2(iii) on 717
+  min R'(H) - rad(C) - 1 = 0 ; equality cases: 82 (core sizes 5..5)
+    equality: I?zsA?_A? (c=5, rad(C)=2)
+    equality: IEwWc@?@? (c=5, rad(C)=2)
+    equality: IX?CpM?C? (c=5, rad(C)=2)
+    equality: I?]Ii?O?_ (c=5, rad(C)=2)
+    equality: IHGDAl?C? (c=5, rad(C)=2)
+    equality: IsYI@?G@? (c=5, rad(C)=2)
+    equality: I?v@[@?@? (c=5, rad(C)=2)
+    equality: IFF_K@?G? (c=5, rad(C)=2)
+  min R'(H) - c/2 by max degree: D=4:1/3 D=5:2/15 D=6:0
+  max demand by degree: 3:1/6 4:1/6 5:8/45
+  min final charge of local maxima by degree: 4:1/4 5:1/15 6:-1/45
+  max degree <= 6: min of sum(g) + N_bad/30 = 0 ; bags with R' < c/2: 0
+random: seed 107, 20000 graphs, kind 7: degree-layered random graphs, max degree <= 8
+  Theorem 1 tested directly on 1324 graphs in its class (equality R' = rad - 1/2 on 0)
+  critical reductions: CPS Section 5 checked on 19998 ; H_i checked to be bags: 1318
+  bags analysed: 1318 ; by maximum degree: D=4:99 D=5:184 D=6:407 D=7:407 D=8:221
+  largest core: 73 vertices, largest core radius: 5, largest N_bad: 2
+  tested: Thm 2(i) on 283, Thm 2(ii) on 690 (N_bad > 0 on 5), Thm 2(iii) on 625
+  min R'(H) - rad(C) - 1 = 0 ; equality cases: 48 (core sizes 5..5)
+    equality: I]GsA?O@? (c=5, rad(C)=2)
+    equality: IlDOK@?G? (c=5, rad(C)=2)
+    equality: IECOLY?A? (c=5, rad(C)=2)
+    equality: IsUI?_G@? (c=5, rad(C)=2)
+    equality: IXs_S@?C? (c=5, rad(C)=2)
+    equality: IHCTW_G@? (c=5, rad(C)=2)
+    equality: IbX`?_G@? (c=5, rad(C)=2)
+    equality: IHA_@C\C? (c=5, rad(C)=2)
+  min R'(H) - c/2 by max degree: D=4:5/12 D=5:2/15 D=6:0 D=7:-11/42 D=8:-171/280
+  max demand by degree: 3:1/6 4:1/6 5:8/45 6:8/45 7:2/7
+  min final charge of local maxima by degree: 4:1/4 5:1/10 6:-1/90 7:-11/60 8:-109/252
+  max degree <= 6: min of sum(g) + N_bad/30 = 0 ; bags with R' < c/2: 0
+random: seed 108, 20000 graphs, kind 8: subdivided kernels with cyclomatic number <= 6, max degree <= 8
+  Theorem 1 tested directly on 20000 graphs in its class (equality R' = rad - 1/2 on 0)
+  critical reductions: CPS Section 5 checked on 20000 ; H_i checked to be bags: 3963
+  bags analysed: 3963 ; by maximum degree: D=4:858 D=5:1085 D=6:1013 D=7:650 D=8:357
+  largest core: 14 vertices, largest core radius: 4, largest N_bad: 0
+  tested: Thm 2(i) on 1943, Thm 2(ii) on 2956 (N_bad > 0 on 0), Thm 2(iii) on 3963
+  min R'(H) - rad(C) - 1 = 0 ; equality cases: 368 (core sizes 5..5)
+    equality: I]R@C?O@? (c=5, rad(C)=2)
+    equality: I]bA@?O@? (c=5, rad(C)=2)
+    equality: IMrC?_G@? (c=5, rad(C)=2)
+    equality: I]qA@?OA? (c=5, rad(C)=2)
+    equality: I]qA@?OA? (c=5, rad(C)=2)
+    equality: I]qA@?OA? (c=5, rad(C)=2)
+    equality: IpeP?_G@? (c=5, rad(C)=2)
+    equality: IQXb?OC?_ (c=5, rad(C)=2)
+  min R'(H) - c/2 by max degree: D=4:1/4 D=5:2/15 D=6:0 D=7:-1/6 D=8:-1/6
+  max demand by degree: 3:1/6 4:1/6 5:3/20 6:1/6 7:2/7
+  min final charge of local maxima by degree: 4:1/4 5:1/15 6:0 7:-1/6 8:-2/7
+  max degree <= 6: min of sum(g) + N_bad/30 = 0 ; bags with R' < c/2: 0
+failed checks: 0
