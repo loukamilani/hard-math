@@ -1,0 +1,53 @@
+wheel r=3 d=1: values [1]; printed formula allows [1] -> ok; corrected set [1] -> equal
+wheel r=3 d=2: values [2]; printed formula allows [2] -> ok; corrected set [2] -> equal
+wheel r=3 d=3: values [6]; printed formula allows [6] -> ok; corrected set [6] -> equal
+wheel r=4 d=1: values [1]; printed formula allows [1] -> ok; corrected set [1] -> equal
+wheel r=4 d=2: values [2]; printed formula allows [2] -> ok; corrected set [2] -> equal
+wheel r=4 d=3: values [4, 6]; printed formula allows [2] -> VIOLATED; corrected set [4, 6] -> equal
+wheel r=4 d=4: values [14]; printed formula allows [14] -> ok; corrected set [14] -> equal
+wheel r=5 d=1: values [1]; printed formula allows [1] -> ok; corrected set [1] -> equal
+wheel r=5 d=2: values [2]; printed formula allows [2] -> ok; corrected set [2] -> equal
+wheel r=5 d=3: values [4, 6]; printed formula allows [2] -> VIOLATED; corrected set [4, 6] -> equal
+wheel r=5 d=4: values [8, 14]; printed formula allows [4, 6] -> VIOLATED; corrected set [8, 14] -> equal
+wheel r=5 d=5: values [30]; printed formula allows [30] -> ok; corrected set [30] -> equal
+wheel r=6 d=1: values [1]; printed formula allows [1] -> ok; corrected set [1] -> equal
+wheel r=6 d=2: values [2]; printed formula allows [2] -> ok; corrected set [2] -> equal
+wheel r=6 d=3: values [4, 6]; printed formula allows [2] -> VIOLATED; corrected set [4, 6] -> equal
+wheel r=6 d=4: values [8, 14]; printed formula allows [4, 6] -> VIOLATED; corrected set [8, 14] -> equal
+wheel r=6 d=5: values [16, 30]; printed formula allows [8, 14] -> VIOLATED; corrected set [16, 30] -> equal
+wheel r=6 d=6: values [62]; printed formula allows [62] -> ok; corrected set [62] -> equal
+wheel r=7 d=1: values [1]; printed formula allows [1] -> ok; corrected set [1] -> equal
+wheel r=7 d=2: values [2]; printed formula allows [2] -> ok; corrected set [2] -> equal
+wheel r=7 d=3: values [4, 6]; printed formula allows [2] -> VIOLATED; corrected set [4, 6] -> equal
+wheel r=7 d=4: values [8, 14]; printed formula allows [4, 6] -> VIOLATED; corrected set [8, 14] -> equal
+wheel r=7 d=5: values [16, 30]; printed formula allows [8, 14] -> VIOLATED; corrected set [16, 30] -> equal
+wheel r=7 d=6: values [32, 62]; printed formula allows [16, 30] -> VIOLATED; corrected set [32, 62] -> equal
+wheel r=7 d=7: values [126]; printed formula allows [126] -> ok; corrected set [126] -> equal
+whirl r=3 d=1: values [1]; printed formula allows [1] -> ok; corrected set [1] -> equal
+whirl r=3 d=2: values [2, 3]; printed formula allows [1] -> VIOLATED; corrected set [2, 3] -> equal
+whirl r=3 d=3: values [7]; printed formula allows [7] -> ok; corrected set [7] -> equal
+whirl r=4 d=1: values [1]; printed formula allows [1] -> ok; corrected set [1] -> equal
+whirl r=4 d=2: values [2, 3]; printed formula allows [1] -> VIOLATED; corrected set [2, 3] -> equal
+whirl r=4 d=3: values [4, 7]; printed formula allows [2, 3] -> VIOLATED; corrected set [4, 7] -> equal
+whirl r=4 d=4: values [15]; printed formula allows [15] -> ok; corrected set [15] -> equal
+whirl r=5 d=1: values [1]; printed formula allows [1] -> ok; corrected set [1] -> equal
+whirl r=5 d=2: values [2, 3]; printed formula allows [1] -> VIOLATED; corrected set [2, 3] -> equal
+whirl r=5 d=3: values [4, 7]; printed formula allows [2, 3] -> VIOLATED; corrected set [4, 7] -> equal
+whirl r=5 d=4: values [8, 15]; printed formula allows [4, 7] -> VIOLATED; corrected set [8, 15] -> equal
+whirl r=5 d=5: values [31]; printed formula allows [31] -> ok; corrected set [31] -> equal
+whirl r=6 d=1: values [1]; printed formula allows [1] -> ok; corrected set [1] -> equal
+whirl r=6 d=2: values [2, 3]; printed formula allows [1] -> VIOLATED; corrected set [2, 3] -> equal
+whirl r=6 d=3: values [4, 7]; printed formula allows [2, 3] -> VIOLATED; corrected set [4, 7] -> equal
+whirl r=6 d=4: values [8, 15]; printed formula allows [4, 7] -> VIOLATED; corrected set [8, 15] -> equal
+whirl r=6 d=5: values [16, 31]; printed formula allows [8, 15] -> VIOLATED; corrected set [16, 31] -> equal
+whirl r=6 d=6: values [63]; printed formula allows [63] -> ok; corrected set [63] -> equal
+whirl r=7 d=1: values [1]; printed formula allows [1] -> ok; corrected set [1] -> equal
+whirl r=7 d=2: values [2, 3]; printed formula allows [1] -> VIOLATED; corrected set [2, 3] -> equal
+whirl r=7 d=3: values [4, 7]; printed formula allows [2, 3] -> VIOLATED; corrected set [4, 7] -> equal
+whirl r=7 d=4: values [8, 15]; printed formula allows [4, 7] -> VIOLATED; corrected set [8, 15] -> equal
+whirl r=7 d=5: values [16, 31]; printed formula allows [8, 15] -> VIOLATED; corrected set [16, 31] -> equal
+whirl r=7 d=6: values [32, 63]; printed formula allows [16, 31] -> VIOLATED; corrected set [32, 63] -> equal
+whirl r=7 d=7: values [127]; printed formula allows [127] -> ok; corrected set [127] -> equal
+W_4 example: d = 3  Delta = 4
+whirl_3 example 1: d = 2  Delta = 3
+whirl_3 example 2: d = 2  Delta = 2
