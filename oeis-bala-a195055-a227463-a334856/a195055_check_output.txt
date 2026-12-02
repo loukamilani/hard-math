@@ -1,0 +1,14 @@
+k=0: exact identity HOLDS;  c(k) = 4;  numerical error 6.22e-61
+k=1: exact identity HOLDS;  c(k) = 40/9;  numerical error 6.22e-61
+k=2: exact identity HOLDS;  c(k) = 1036/225;  numerical error 3.11e-61
+k=3: exact identity HOLDS;  c(k) = 51664/11025;  numerical error 3.11e-61
+k=4: exact identity HOLDS;  c(k) = 469876/99225;  numerical error 6.22e-61
+k=5: exact identity HOLDS;  c(k) = 57251896/12006225;  numerical error 3.11e-61
+k=6: exact identity HOLDS;  c(k) = 9723595324/2029052025;  numerical error 3.11e-61
+k=7: exact identity HOLDS;  c(k) = 1951933472/405810405;  numerical error 9.33e-61
+k=8: exact identity HOLDS;  c(k) = 565732015028/117279207045;  numerical error 3.11e-61
+k=9: exact identity HOLDS;  c(k) = 204698374253288/42337793743245;  numerical error 6.22e-61
+k=10: exact identity HOLDS;  c(k) = 205082390523068/42337793743245;  numerical error 3.07e-46
+the six listed values of c(k) agree with 4*Sum 1/(2i+1)^2
+lemmas (a), (b), A, B hold for n = 1..150
+ALL OK

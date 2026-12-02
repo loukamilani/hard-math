@@ -1,0 +1,4 @@
+computed a(1..520); matches 19 DATA terms of A227463 and 20 of A334856
+A227463: conjectured valuations checked for all m <= 520 ; failures: 0
+A334856: conjectured valuations checked for all m <= 520 (n >= 1 for the p, q cases); failures: 0
+  (n = 0, outside the stated range: v2(a(2)) = 1 , v2(a(6)) = 5 )

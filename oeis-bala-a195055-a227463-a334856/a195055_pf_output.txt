@@ -1,0 +1,14 @@
+m = 1  partial fractions as claimed: True
+m = 3  partial fractions as claimed: True
+m = 5  partial fractions as claimed: True
+m = 7  partial fractions as claimed: True
+m = 9  partial fractions as claimed: True
+m = 11  partial fractions as claimed: True
+m = 1  identity (1) error: 0.0
+m = 2  identity (1) error: 0.0
+m = 3  identity (1) error: 0.0
+m = 4  identity (1) error: 0.0
+m = 5  identity (1) error: 0.0
+m = 6  identity (1) error: 0.0
+m = 7  identity (1) error: 2.3e-41
+m = 8  identity (1) error: 0.0
