@@ -52,7 +52,7 @@ Each edge list starts with a line giving the numbers of vertices and edges. `G41
 
 ## Verification
 
-- `verify.py` rebuilds $`H_1`$ and $`\varepsilon`$ from `base_H1.json` and checks that $`H_1`$ is cubic and connected and that $`A\varepsilon=\mathbf1`$. For each $`t`$ from 14 up and both signs it computes $`i(G_{t,s})`$ exactly as the minimum weight of a maximal independent set of $`H_1`$, and an upper bound for $`\gamma_e`$ from the optimal matching pattern on $`H_1`$; both are optimal solutions of CP-SAT models. For $`t=14`$ it also builds the explicit graphs and checks that the matching it constructs is a maximal matching of them. Output: `results.txt`.
+- `verify.py` rebuilds $`H_1`$ and $`\varepsilon`$ from `base_H1.json` and checks that $`H_1`$ is cubic and connected and that $`A\varepsilon=\mathbf1`$. For $`t=14`$ and both signs (larger $`t`$ is covered by the proof; the script accepts a larger bound as an argument, but its pattern model becomes slow) it computes $`i(G_{t,s})`$ exactly as the minimum weight of a maximal independent set of $`H_1`$, and an upper bound for $`\gamma_e`$ from the optimal matching pattern on $`H_1`$; both are optimal solutions of CP-SAT models. For $`t=14`$ it also builds the explicit graphs and checks that the matching it constructs is a maximal matching of them. Output: `results.txt`.
 - `check_lift.py` confirms that at $`t=14`$ a matching pattern of the stated size exists with all unmatched copies in clause classes, which is the hypothesis of the extension step. Output: `results_lift.txt`.
 - The explicit edge lists were also checked directly: both graphs are regular of the stated degree and connected, and the given matchings are maximal.
 

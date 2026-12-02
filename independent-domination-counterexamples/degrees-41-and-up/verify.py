@@ -50,7 +50,7 @@ def blowup(w):
     G = nx.Graph(); G.add_nodes_from(range(k))
     for u, v in H.edges(): G.add_edges_from((a, b) for a in cls[u] for b in cls[v])
     return G, cls
-tmax = int(sys.argv[1]) if len(sys.argv) > 1 else 16
+tmax = int(sys.argv[1]) if len(sys.argv) > 1 else 14   # larger t is covered by the proof in README.md; the pattern model gets slow
 print("H1: 60 vertices, cubic, connected, A eps = 1; i(H1) =", min_weight_mis(np.ones(60, int)))
 for t in range(14, tmax + 1):
     for s in (-1, 1):

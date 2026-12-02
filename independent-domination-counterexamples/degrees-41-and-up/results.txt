@@ -5,3 +5,4 @@ t=15 s=-1: degree 44, 880 vertices, i = 272, gamma_e <= 270, i - gamma_e >= 2
 t=15 s=+1: degree 46, 920 vertices, i = 284, gamma_e <= 282, i - gamma_e >= 2
 t=16 s=-1: degree 47, 940 vertices, i = 291, gamma_e <= 288, i - gamma_e >= 3
 t=16 s=+1: degree 49, 980 vertices, i = 303, gamma_e <= 300, i - gamma_e >= 3
+t=17 s=-1: degree 50, 1000 vertices, i = 310, gamma_e <= 306, i - gamma_e >= 4
