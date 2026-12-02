@@ -1,3 +1,7 @@
 H1: 60 vertices, cubic, connected, A eps = 1; i(H1) = 19
 t=14 s=-1: degree 41, 820 vertices, i = 253, gamma_e <= 252, i - gamma_e >= 1; explicit maximal matching of size 252 checked on the 16810-edge graph
 t=14 s=+1: degree 43, 860 vertices, i = 265, gamma_e <= 264, i - gamma_e >= 1; explicit maximal matching of size 264 checked on the 18490-edge graph
+t=15 s=-1: degree 44, 880 vertices, i = 272, gamma_e <= 270, i - gamma_e >= 2
+t=15 s=+1: degree 46, 920 vertices, i = 284, gamma_e <= 282, i - gamma_e >= 2
+t=16 s=-1: degree 47, 940 vertices, i = 291, gamma_e <= 288, i - gamma_e >= 3
+t=16 s=+1: degree 49, 980 vertices, i = 303, gamma_e <= 300, i - gamma_e >= 3

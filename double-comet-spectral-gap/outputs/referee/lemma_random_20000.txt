@@ -1,0 +1,11 @@
+progress 2000 trees; failures so far: none
+progress 4000 trees; failures so far: none
+progress 6000 trees; failures so far: none
+progress 8000 trees; failures so far: none
+progress 10000 trees; failures so far: none
+progress 12000 trees; failures so far: none
+progress 14000 trees; failures so far: none
+progress 16000 trees; failures so far: none
+progress 18000 trees; failures so far: none
+tests: {'L41': 119568, 'CNT': 119568, 'J': 119568, '612': 119568, 'Rcount': 119568, 'R': 46819, 'R_nonpath': 46819, 'R_path': 45480, '613': 36064, 'M': 17518, 'LOCK_A': 1089, 'LOCK_B': 1089}
+failures: none

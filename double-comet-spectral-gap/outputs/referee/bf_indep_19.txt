@@ -1,0 +1,8 @@
+n=19 trees=317955 time=15s min_gap=4.226014595879235e-03
+  gap=4.226014595879235e-03 ratio=1.000000000 C(4,11)
+  gap=5.495062842963527e-03 ratio=1.300294336 C(5,9)
+  gap=8.341493180588966e-03 ratio=1.973843912 C(3,13)
+  gap=9.969926108452931e-03 ratio=2.359179289 non-comet
+  gap=1.071601923599497e-02 ratio=2.535726982 non-comet
+minimisers within 1e-6 relative: 1
+smallest non-comet gap / min gap = 2.359179

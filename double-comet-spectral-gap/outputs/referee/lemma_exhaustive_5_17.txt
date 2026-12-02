@@ -1,0 +1,15 @@
+done n = 5 trees 3
+done n = 6 trees 6
+done n = 7 trees 11
+done n = 8 trees 23
+done n = 9 trees 47
+done n = 10 trees 106
+done n = 11 trees 235
+done n = 12 trees 551
+done n = 13 trees 1301
+done n = 14 trees 3159
+done n = 15 trees 7741
+done n = 16 trees 19320
+done n = 17 trees 48629
+tests: {'L41': 1324251, 'CNT': 1324251, 'J': 1324251, '612': 1324251, 'Rcount': 1324251, 'R': 185870, 'R_nonpath': 185870, 'R_path': 182360, 'M': 2993, '613': 21095, 'LOCK_A': 2083, 'LOCK_B': 2083}
+failures: none
