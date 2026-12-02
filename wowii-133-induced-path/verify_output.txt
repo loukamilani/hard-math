@@ -1,0 +1,33 @@
+X5_noP5_K2 (no induced P5, bound suma <= 2n): SUMMARY states=10 errors=0 exceptions=0 countmismatch=0 children=10
+   other messages: 
+   distinct states 10 / lines 10; children not isomorphic to a state: 0; root is a state: 1
+X7_noP7_K3 (no induced P7, bound suma <= 3n): SUMMARY states=207 errors=0 exceptions=0 countmismatch=0 children=359
+   other messages: 
+   distinct states 207 / lines 207; children not isomorphic to a state: 0; root is a state: 1
+X8_noP8_K4 (no induced P8, bound suma <= 4n): SUMMARY states=940 errors=0 exceptions=0 countmismatch=0 children=1068
+   other messages: 
+   distinct states 940 / lines 940; children not isomorphic to a state: 0; root is a state: 1
+Q1_noP8_C61_K3 (no induced P8, bound suma <= 3n): SUMMARY states=402 errors=0 exceptions=0 countmismatch=0 children=819
+   other messages: 
+   distinct states 402 / lines 402; children not isomorphic to a state: 0; root is a state: 1
+Q3_noP8_C8_K3 (no induced P8, bound suma <= 3n): SUMMARY states=511 errors=0 exceptions=1 countmismatch=0 children=875
+   other messages: EXCEPTION L?a?_`IIQICo{? suma=40 n=13;
+   distinct states 511 / lines 511; children not isomorphic to a state: 0; root is a state: 1
+X9_noP9_K4 (no induced P9, bound suma <= 4n): SUMMARY states=39486 errors=0 exceptions=0 countmismatch=0 children=44470
+   other messages: 
+   distinct states 39486 / lines 39486; children not isomorphic to a state: 0; root is a state: 1
+--- radius lemma for G13:
+graphs by number of added vertices [1, 1, 2, 4, 10] max distance from hub over all of them: 2
+--- Lemma A sanity check: connected C4-free graphs, n <= 10, with radius >= 3 and no induced P6:
+   n=4: graphs=3 rad>=3&P<=5: 0   rad>=4&P<=7: 0 (max l = -1/1)
+   n=5: graphs=8 rad>=3&P<=5: 0   rad>=4&P<=7: 0 (max l = -1/1)
+   n=6: RAD3P5 EEh_ n=6 m=6
+   n=6: graphs=19 rad>=3&P<=5: 1   rad>=4&P<=7: 0 (max l = -1/1)
+   n=7: graphs=57 rad>=3&P<=5: 0   rad>=4&P<=7: 0 (max l = -1/1)
+   n=8: graphs=186 rad>=3&P<=5: 0   rad>=4&P<=7: 1 (max l = 16/8)
+   n=9: graphs=740 rad>=3&P<=5: 0   rad>=4&P<=7: 0 (max l = -1/1)
+   n=10: graphs=3389 rad>=3&P<=5: 0   rad>=4&P<=7: 0 (max l = -1/1)
+
+real	37m6.170s
+user	33m25.773s
+sys	0m1.935s
