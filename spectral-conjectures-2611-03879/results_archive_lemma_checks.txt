@@ -1,0 +1,6 @@
+(1) mined_6 on connected graphs with at most 4 edges: smallest (m^2+2)/3 - R^2 = -4.44e-16
+(2) mined_19 on the 3390 connected graphs with at most 10 edges: smallest (m-1)/3 - lambda_2 = 4.44e-16
+(3) x* = 2.05250049492;  threshold 2.0526 > x*: True
+    20 certificates; smallest certified lower bound for lambda_1: 2.052881 at T(1,7,7)
+    38 small trees; smallest slack 2.2959e-41 at P_4, next 0.0065727 at P_3
+ALL CHECKS PASS
