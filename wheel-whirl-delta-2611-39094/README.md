@@ -83,6 +83,14 @@ The case $`d = r`$ recovers the known counts of base-cobase sets of wheels and w
 
 The first pass also checked, for $`r \le 7`$, that the predicted value, the case (a)/(b) and the test $`H \cong W_d`$ agree for every single pair, and confirmed $`\tau(W_d) = 2^{d+1} - 4`$ for $`d \le 10`$.
 
+## Addendum: Conjecture 6.6 (partial; the computation has not been reproduced independently)
+
+The paper's Conjecture 6.6 reads: "Up to isomorphism, the whirl $`\mathcal{W}^r`$ is the only matroid $`M = (E,\mathcal{B})`$ of rank $`r`$ with $`|E| = 2r`$ and $`\Delta^M_{\{B_1,B_2\}} = 2^r-1`$ for any bases $`B_1, B_2`$ with $`|B_1\setminus B_2| = r`$."
+
+- **Read literally, it is false for every $`r`$, but only vacuously.** For example, $`U_{r,2r-1}\oplus U_{0,1}`$ (a loop added) has rank $`r`$ and $`2r`$ elements but no two disjoint bases, so the condition holds trivially. This was checked for $`r = 3, 4, 5`$. The intended statement, matching the authors' remarks about "3-pure" matroids, is that $`P(M) = 2^r-1`$ implies $`M \cong \mathcal{W}^r`$, where $`P(M)`$ is half the number of base-cobase sets.
+- **Reduction (first pass, not refereed).** $`P`$ is odd only for connected matroids. A first pass also derived a 2-sum formula, which reduces the intended conjecture, by induction on rank, to a statement about 3-connected matroids: every 3-connected matroid of rank $`r`$ on $`2r`$ elements other than $`W_r`$ and $`\mathcal{W}^r`$ has $`P = 0`$ or $`P \ge 2^r`$.
+- **$`r \le 5`$ (first pass only).** Using the published complete lists of small matroids, the first pass checked this 3-connected statement for $`r = 3, 4`$, confirming the authors' checks. For $`r = 5`$ it used Tutte's wheels-and-whirls theorem, under which every other 3-connected candidate is a single-element extension of a 3-connected 9-element matroid, and enumerated all such extensions. It found no 3-connected rank-5 matroid with $`1 \le P \le 33`$ other than $`W_5`$ ($`P = 30`$) and $`\mathcal{W}^5`$ ($`P = 31`$). If correct, this proves the intended conjecture for $`r \le 5`$, with $`r = 5`$ new. It is reported here as evidence only: we have not reproduced this computation independently, as we did for the theorem above.
+
 ## Prior work
 
 arXiv shows only version 1. GitHub issue, pull request and code search for the arXiv number found nothing relevant, and neither did a web search, on 2 Dec 2026. The paper's Conjecture 6.6 (the whirl is the unique matroid of rank $`r`$ on $`2r`$ elements with $`\Delta = 2^r - 1`$ for all bases with $`|B_1 \setminus B_2| = r`$) is not addressed here.
