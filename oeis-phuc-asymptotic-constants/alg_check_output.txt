@@ -1,0 +1,33 @@
+A216359: OK
+   series = b-file for n <= 150: True
+   identity exact: True; c = 1.27852844884923435863262213681 matches 38 printed digits: True; s = 2.3695136723282940992
+   (ii) disc*lc zeros: x0 found 1x, nearest other zero has |x|/x0 - 1 = 0.131989; (iii) P(x,a0) roots in (0,x0]: 0, P(x,s) roots in [0,x0): 0, P(x0,y) roots in [a0,s): 0
+A216617: OK
+   series = b-file for n <= 150: True
+   identity exact: True; c = 0.561628033316642807992620703422 matches 9 printed digits: True; s = 2.0286554870830198017
+   (ii) disc*lc zeros: x0 found 1x, nearest other zero has |x|/x0 - 1 = 0.163229; (iii) P(x,a0) roots in (0,x0]: 0, P(x,s) roots in [0,x0): 0, P(x0,y) roots in [a0,s): 0
+A216447: OK
+   series = b-file for n <= 26: True
+   identity exact: True; c = 0.448853665050529472948816897221 matches 24 printed digits: True; s = 1.8183370189262084687
+   (ii) disc*lc zeros: x0 found 1x, nearest other zero has |x|/x0 - 1 = 2.29894; (iii) P(x,a0) roots in (0,x0]: 0, P(x,s) roots in [0,x0): 0, P(x0,y) roots in [a0,s): 0
+A200755: OK
+   series = b-file for n <= 24: True
+   identity exact: True; c = 0.214566307956522153666714736272 matches 39 printed digits: True; s = 1.469902760212518658
+   (ii) disc*lc zeros: x0 found 1x, nearest other zero has |x|/x0 - 1 = 4.99115; (iii) P(x,a0) roots in (0,x0]: 0, P(x,s) roots in [0,x0): 0, P(x0,y) roots in [a0,s): 0
+A200030: OK
+   series = b-file for n <= 27: True
+   identity exact: True; c = 0.173559437769138492910993971174 matches 36 printed digits: True; s = 1.4307475472673507748
+   (ii) disc*lc zeros: x0 found 1x, nearest other zero has |x|/x0 - 1 = 2.62478; (iii) P(x,a0) roots in (0,x0]: 0, P(x,s) roots in [0,x0): 0, P(x0,y) roots in [a0,s): 0
+A200757: OK
+   series = b-file for n <= 150: True
+   identity exact: True; c = 0.111497433709953662540111795179 matches 20 printed digits: True; s = 0.31110781746598189993
+   (ii) disc*lc zeros: x0 found 1x, nearest other zero has |x|/x0 - 1 = 14.876; (iii) P(x,a0) roots in (0,x0]: 0, P(x,s) roots in [0,x0): 0, P(x0,y) roots in [a0,s): 0
+A243412: OK
+   series = b-file for n <= 150: True
+   identity exact: True; c = 0.561628116766703176534980400621 matches 44 printed digits: True; s = 2.0268181926784466906
+   (ii) disc*lc zeros: x0 found 1x, nearest other zero has |x|/x0 - 1 = 0.316139; (iii) P(x,a0) roots in (0,x0]: 0, P(x,s) roots in [0,x0): 0, P(x0,y) roots in [a0,s): 0
+A122446: OK
+   series = b-file for n <= 150: True
+   identity exact: True; c = 0.908214882020417619380249683074 matches 20 printed digits: True; s = 1.8401046138250011953
+   (ii) disc*lc zeros: x0 found 1x, nearest other zero has |x|/x0 - 1 = 1.39877; (iii) P(x,a0) roots in (0,x0]: 0, P(x,s) roots in [0,x0): 0, P(x0,y) roots in [a0,s): 0
+ALL OK

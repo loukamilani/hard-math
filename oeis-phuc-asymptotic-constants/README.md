@@ -1,8 +1,8 @@
-# Fourteen asymptotic-constant conjectures of Le Duy Phuc (OEIS, 27–28 Nov 2026)
+# Twenty-five asymptotic-constant conjectures of Le Duy Phuc (OEIS, 27–28 Nov 2026)
 
-Status: not peer reviewed, prepared with assistance from Claude (Anthropic). The proofs were written by one pass and refereed by a second pass. The second pass re-derived every exact identity with its own program, `nf_check.py`, and checked A109143 with its own program, `a109143_check.py`.
+Status: not peer reviewed, prepared with assistance from Claude (Anthropic). The proofs were written by one pass and refereed by a second pass, which re-derived every exact identity with its own programs: `nf_check.py`, `a109143_check.py`, `alg_check.py`, `three_check.py` and `a243412_count.py`.
 
-On 27–28 November 2026 Le Duy Phuc added closed-form conjectures for asymptotic constants to many OEIS entries. Vaclav Kotesovec had computed these constants numerically years earlier. Each conjecture was found numerically and is labelled "Conjecture" in the entry. This note proves fourteen of them:
+On 27–28 November 2026 Le Duy Phuc added closed-form conjectures for asymptotic constants to many OEIS entries. Vaclav Kotesovec had computed these constants numerically years earlier. Each conjecture was found numerically and is labelled "Conjecture" in the entry. This note proves twenty-five of them:
 
 | Entry | Generating function | Conjectured quantity | Section |
 |---|---|---|---|
@@ -20,11 +20,19 @@ On 27–28 November 2026 Le Duy Phuc added closed-form conjectures for asymptoti
 | [A200075](https://oeis.org/A200075) | $`A = (1+xA^2)(1+x^2A^3)`$ | $`c`$ | 2 |
 | [A198888](https://oeis.org/A198888) | $`A = (1+xA)(1+x^3A^4)`$ | $`c`$ | 2 |
 | [A212383](https://oeis.org/A212383) | $`A = 1+xA/(1-x^3A^3)`$ | $`c`$ | 2 |
+| A216359, A216617, A216447, A200755, A200030, A200757, A243412, A122446 | algebraic, with negative coefficients or $`1/A`$ | $`c`$ | 3 |
+| [A246455](https://oeis.org/A246455) | a sum of products of $`\sum_k\binom nk^2x^k`$ | $`c`$ | 4 |
+| [A187925](https://oeis.org/A187925) | $`[x^n](1+x+x^2+x^3+x^4)^n`$ | $`c`$ | 5 |
+| [A075514](https://oeis.org/A075514) | a binomial sum | $`c`$ | 6 |
 
 Files in this folder:
 
 - `README.md`: statements, proofs, checks and the prior-work search.
 - `a109143_check.py` and `a109143_check_output.txt`: the A109143 check. It evaluates both closed forms to 120 digits and compares them with Kotesovec's printed digits. It confirms that the modular function $`t`$ takes the value $`-81`$ at $`\tau_0`$. It rebuilds the sequence as the exact cube root of the $`E_6`$ theta series and compares it with the OEIS b-files. Finally it compares the terms with the proved asymptotic formula. Run it as `python3 a109143_check.py b004007.txt b109143.txt`, where the two arguments are the OEIS b-files of A004007 and A109143.
+- `certify_all.py` (with `algcert.py`) and `certify_all_output.txt`: exact certificates for every hypothesis of Lemma 3 in Section 3. Run it as `BFILES=<folder with the OEIS b-files> python3 certify_all.py`.
+- `alg_check.py` and `alg_check_output.txt`: an independent second check of Section 3. Run it as `python3 alg_check.py <b-file folder>`.
+- `a243412_count.py` and its output: a direct count of the paths in A243412, compared with the generating function of Section 3.4.
+- `three_check.py` and `three_check_output.txt`: the checks for Sections 4–6. Run it as `python3 three_check.py <b-file folder>`.
 - `nf_check.py` and `nf_check_output.txt`: the exact check for Section 2. For each entry it finds $`s`$ as an element of $`\mathbb{Q}(d)`$ by Euclid's algorithm over that field, then checks Phuc's identity exactly in $`\mathbb{Q}(d)`$ and numerically at Kotesovec's root.
 
 ---
@@ -212,17 +220,186 @@ For A212383, Kotesovec (2014, [Asymptotic of subsequences of A212382](https://oe
 
 ---
 
-## 3. Credit and prior work
+## 3. Eight more algebraic entries: a fold-point lemma
 
-- The asymptotic forms and decimal values of $`c`$ and $`d`$ are due to Vaclav Kotesovec (2013 and 2017). The closed-form conjectures are due to Le Duy Phuc (27–28 Nov 2026).
-- The methods are classical. For A109143: cubic theta functions and the cubic inversion of the Borweins and Berndt–Bhargava–Garvan, the Hauptmodul of $`\Gamma_0(3)`$, and singularity analysis. For Section 2: the smooth implicit-function schema of Flajolet and Sedgewick.
+These eight entries have algebraic generating functions whose defining equation has negative coefficients or a $`1/A`$ term, so the lemma of Section 2.2 does not apply verbatim. Here $`P(x,y)`$ is a polynomial with $`P(x, A(x)) = 0`$, obtained from the entry's equation by clearing a denominator that is invertible near $`x = 0`$.
+
+### 3.1 Statements
+
+| Entry | Definition | $`P(x,y)`$ | Phuc's conjecture |
+|---|---|---|---|
+| [A216359](https://oeis.org/A216359) | $`A = (1+xA^2)(1+x/A)`$ | $`y^2-(1+xy^2)(y+x)`$ | $`c = \sqrt{5092d^6-160521d^5-135130d^4+3253293d^3+2758068d^2+574519d-2059844}\,/2482`$ (with $`\sqrt\pi`$) |
+| [A216617](https://oeis.org/A216617) | $`A = (1+x(1-x)A^2)(1+x^2A)`$ | $`(1+x(1-x)y^2)(1+x^2y)-y`$ | $`c = \sqrt{(-245714d^5+1043860d^4+876655d^3-2748766d^2-796064d-87424)/\pi}\,/5238`$ |
+| [A216447](https://oeis.org/A216447) | $`A = (1+x(1-x)A^2)(1+x^2A^2)`$ | $`(1+x(1-x)y^2)(1+x^2y^2)-y`$ | $`c = r/\sqrt\pi`$, $`r`$ the positive root of $`1739968r^{10}+1737337r^8-886816r^6-807296r^4+165888r^2-12288`$ |
+| [A200755](https://oeis.org/A200755) | $`A = 1+xA^3-x^2A^2`$ | $`1+xy^3-x^2y^2-y`$ | $`c = \sqrt{(4308d^3-29335d^2+21720d+708)/(29768\pi)}`$ |
+| [A200030](https://oeis.org/A200030) | $`A = 1+xA^3-2x^2A^2+x^3A`$ | $`1+xy^3-2x^2y^2+x^3y-y`$ | $`c = \sqrt{(322008d^5-1774578d^4+322056d^3+2218316d^2-80673d-219564)/\pi}\,/1510`$ |
+| [A200757](https://oeis.org/A200757) | $`F = x+(x+F)^2/(1-x-F)-F^2/(1-F)`$ (FORMULA line) | numerator of the difference | $`c = \sqrt{(105d^2-758d-815)/\pi}\,/37`$ |
+| [A243412](https://oeis.org/A243412) | Dyck paths avoiding $`UDUUDU`$ | $`(y-1-xy^2)(1+x^2(1+x)y)+x^4y^3`$ (Section 3.4) | $`c = \sqrt{(-53215d^7+156201d^6+244495d^5-710022d^4+2291552d^3-713591d^2-120576d+610566)/(5339912\pi)}`$ |
+| [A122446](https://oeis.org/A122446) | $`A = 1+xA^2+2x^2(A^2-A)`$ | $`1+xy^2+2x^2(y^2-y)-y`$ | $`c = r`$, $`r`$ the positive root of $`5184r^8-320r^6-2032r^4-944r^2-59`$ (with $`\sqrt\pi`$) |
+
+In each entry $`d`$ is the root of Kotesovec's polynomial $`K(d)`$ printed there. All the conjectures were posted on Nov 27 2026.
+
+For A122446, Kotesovec's own FORMULA line (updated Mar 18 2024) already states that $`c`$ is the positive root of the same polynomial, without proof. Phuc's line repeats that value as a conjecture. Since the generating function is explicit, $`A = (1+2x^2-\sqrt{1-4x-4x^2+4x^4})/(2x(1+2x))`$, the proof below is routine for that entry.
+
+**Theorem 3.** All eight conjectures are true.
+
+### 3.2 The fold-point lemma
+
+**Lemma 3.** Let $`P \in \mathbb{Q}[x,y]`$ and $`A \in \mathbb{Q}[[x]]`$ with $`P(x, A) = 0`$, $`A(0) = a_0`$, $`P_y(0, a_0) \ne 0`$ and $`a_1 = A'(0) > 0`$. Let $`Z`$ be the zero set of $`\operatorname{lc}_y(P)\cdot\operatorname{disc}_y(P)`$. Suppose $`x_0 > 0`$ and $`s > a_0`$ satisfy:
+
+- (i) $`P(x_0,s) = P_y(x_0,s) = 0`$, $`P_x(x_0,s) \ne 0`$ and $`P_{yy}(x_0,s) \ne 0`$;
+- (ii) $`Z \cap \{0 < |x| \le x_0\} = \{x_0\}`$;
+- (iii) $`P(x,a_0) \ne 0`$ for $`0 < x \le x_0`$, $`P(x,s) \ne 0`$ for $`0 \le x < x_0`$, and $`P(x_0,y) \ne 0`$ for $`a_0 \le y < s`$.
+
+Then $`T := x_0P_x(x_0,s)/(2P_{yy}(x_0,s)) > 0`$, the radius of convergence of $`A`$ is $`x_0`$, and
+
+```math
+[x^n]A = \sqrt{T/\pi}\;x_0^{-n}\,n^{-3/2}\bigl(1 + O(1/n)\bigr).
+```
+
+*Proof.*
+
+1. *Continuation.* Let $`\zeta \notin Z`$, $`\zeta \ne 0`$. Near $`\zeta`$ the roots of $`P(x,\cdot)`$ are given by $`\deg_y P`$ analytic functions that are pairwise distinct at every point of a disc $`B`$ around $`\zeta`$. Wherever $`A`$ is defined on the connected set $`B \cap \{|x| < R\}`$, it is a continuous root, so it equals one of these functions and continues across $`\zeta`$. By (ii), therefore, the radius of convergence is at least $`x_0`$, and $`A`$ continues analytically across every point of $`|x| = x_0`$ except possibly $`x_0`$.
+2. *The real segment.* $`A`$ is real on $`[0,x_0)`$, and $`A > a_0`$ just to the right of 0 because $`a_1 > 0`$. By (iii), $`A \ne a_0`$ on $`(0,x_0)`$ and $`A \ne s`$ on $`[0,x_0)`$. So $`a_0 < A(x) < s`$ on $`(0,x_0)`$. Every limit point $`L`$ of $`A(x)`$ as $`x \uparrow x_0`$ lies in $`[a_0,s]`$ and satisfies $`P(x_0,L) = 0`$, so $`L = s`$ by (iii).
+3. *$`x_0`$ is singular.* If $`A`$ were analytic at $`x_0`$, then $`A(x_0) = s`$, and $`P_x + P_yA' = 0`$ would give $`P_x(x_0,s) = 0`$, contradicting (i).
+4. *Local form.* By (i), $`s`$ is a double root of $`P(x_0,\cdot)`$. By the Weierstrass preparation theorem, the two roots near $`s`$ are $`s \pm 2\sqrt{T}\,Z + O(Z^2)`$, where $`Z = \sqrt{1-x/x_0}`$; this uses $`P_x(x_0,s) \ne 0`$. If $`T < 0`$, both roots would be non-real for real $`x < x_0`$ near $`x_0`$, while $`A`$ is a real root tending to $`s`$; so $`T > 0`$. On the connected set $`\{|x-x_0| < \varepsilon,\ |x| < x_0\}`$, $`A`$ stays near $`s`$ and so equals one branch throughout. Since $`A < s`$ on the real segment, $`A = s - 2\sqrt{T}\,Z + O(Z^2)`$ on a slit disc at $`x_0`$.
+5. *Transfer.* By steps 1 and 4, $`A`$ is $`\Delta`$-analytic at $`x_0`$. Flajolet–Sedgewick Thms VI.1 and VI.4, with $`\Gamma(-\tfrac12) = -2\sqrt\pi`$, give the stated asymptotics. $`\blacksquare`$
+
+So with $`d = 1/x_0`$: if Kotesovec's formula is $`c\,d^n/n^{3/2}`$, then $`\pi c^2 = T`$; if it is $`c\,d^n/(\sqrt\pi\,n^{3/2})`$, then $`c^2 = T`$.
+
+### 3.3 Proof of Theorem 3 (exact certificates)
+
+`certify_all.py` (with its library `algcert.py`) checks every hypothesis of Lemma 3 exactly for each entry. Its output is `certify_all_output.txt`. The checks are:
+
+- **(E1)** $`K`$ is irreducible. Euclid's algorithm over $`\mathbb{Q}(d)`$ on $`P(1/d,y)`$ and $`P_y(1/d,y)`$ gives a linear gcd, so $`s = S(d) \in \mathbb{Q}(d)`$. $`P_x`$ and $`P_{yy}`$ at $`(1/d, S(d))`$ are nonzero.
+- **(E2)** $`T \in \mathbb{Q}(d)`$ equals Phuc's expression exactly. For A216447 and A122446, Phuc's polynomial in $`u = r^2`$ vanishes at $`u = T`$ and has exactly one positive root.
+- **(E3)** $`\operatorname{lc}_y(P)\operatorname{disc}_y(P)`$ is factored, and its roots get exact isolating rectangles. Every nonzero root other than $`x_0`$ has modulus greater than $`x_0`$, and $`\operatorname{lc}_y(P)(x_0) \ne 0`$. This is hypothesis (ii).
+- **(I)** Kotesovec's root $`d_0`$ is isolated exactly. $`s = S(d_0)`$ is matched to a unique real root of its minimal polynomial by rational interval arithmetic.
+- **(B1–B3)** Hypothesis (iii), by exact real-root isolation, resultants, and rational interval enclosures that exclude spurious candidates.
+- **(T)** $`a_1 > 0`$, and the series coefficients equal the b-file. For A216359, A216617, A243412 and A122446 this covers 1001 terms.
+
+All checks pass for all eight entries. As a second, independent pass, `alg_check.py` recomputes $`s`$ and $`T`$ in $`\mathbb{Q}(d)`$ with its own code. It re-checks (ii) and (iii) by high-precision numerical root-finding: the nearest other zero of $`\operatorname{lc}\cdot\operatorname{disc}`$ lies at least 13% beyond $`x_0`$ in every case. It also checks every printed digit of $`c`$ and 150 terms against the b-files. Output: `alg_check_output.txt`. $`\blacksquare`$
+
+| Entry | $`d`$ | $`s = A(1/d)`$ | $`c`$ |
+|---|---|---|---|
+| A216359 | 4.77053998540509708… | 2.36951367232829409… | 1.27852844884923435863… |
+| A216617 | 3.87819070529141310… | 2.02865548708301980… | 0.56162803331664280799… |
+| A216447 | 4.54477579… | 1.81833701892620846… | 0.44885366505052947294… |
+| A200755 | 5.99115110767431648… | 1.46990276021251865… | 0.21456630795652215366… |
+| A200030 | 5.04628569865058488… | 1.43074754726735077… | 0.17355943776913849291… |
+| A200757 | 8.22469154097785606… | 0.31110781746598189… | 0.11149743370995366254… |
+| A243412 | 3.88215902686285067… | 2.02681819267844669… | 0.56162811676670317653… |
+| A122446 | 4.79753651416016555… | 1.84010461382500119… | 0.90821488202041761938… |
+
+For A200757, the entry defines the sequence combinatorially; the theorem is proved for the generating function in its FORMULA line, whose series agrees with the b-file. For A216359, $`P`$ is the entry's equation multiplied by $`A`$.
+
+### 3.4 The generating function of A243412
+
+A243412 counts Dyck paths avoiding the factor $`p = UDUUDU`$; the entry gives no generating function. Let $`x`$ mark up-steps. By the Goulden–Jackson cluster method, $`\sum_w 0^{\mathrm{occ}(w)} = \sum_{(w,M)}(-1)^{|M|}`$. The sum on the right runs over Dyck words $`w`$ with a set $`M`$ of marked occurrences of $`p`$. Each pair decomposes uniquely into single letters and clusters.
+
+- **Clusters.** The periods of $`p`$ are exactly 3 and 5. So a cluster with $`j`$ copies is $`p`$ followed by $`j-1`$ extensions, each $`UDU`$ (shift 3) or $`DUUDU`$ (shift 5).
+  - Its weight is $`(-1)^jx^4(x^2+x^3)^{j-1}`$.
+  - Its height change is $`j+1`$.
+  - It never goes below its starting level: $`p`$ has relative heights $`1,0,1,2,1,2`$, and each extension starts at height $`h \ge 2`$ and dips at most to $`h-1`$.
+- **Dyck condition.** Hence $`w`$ is a Dyck word exactly when the sequence of super-steps ($`U`$: $`+1`$, $`D`$: $`-1`$, a $`j`$-cluster: $`+(j+1)`$) is a Łukasiewicz excursion.
+- **Equation.** The first-step decomposition of Łukasiewicz excursions gives
+
+  ```math
+  L = 1 + xL^2 + \sum_{j\ge1}(-1)^jx^4(x^2+x^3)^{j-1}L^{j+2} = 1 + xL^2 - \frac{x^4L^3}{1+x^2(1+x)L}.
+  ```
+
+  Clearing the denominator gives the $`P`$ in the table.
+
+`a243412_count.py` confirms the result independently. A height × automaton dynamic programme counting the paths directly agrees with the series of $`P`$ for $`n \le 40`$. `certify_all.py` also matches the b-file for $`n \le 1000`$.
+
+---
+
+## 4. A246455
+
+**Statement** (revision #17). Kotesovec: $`a(n) \sim c\,d^n/n`$, with $`d^4 - 10d^3 + 19d^2 - 10d + 1 = 0`$, $`d = 7.6985322344546991\ldots`$. Phuc (Nov 27 2026): $`c = \sqrt{d^3-5d^2+d}/(8\pi)`$.
+
+**Theorem 4.** Let $`q(x) = 1 - 6x - x^2 - 6x^3 + x^4`$. Then
+
+```math
+A(x) = q^{-1/2}\,{}_2F_1\!\Bigl(\tfrac14,\tfrac34;1;\frac{128x^4}{q^2}\Bigr) = \sum_{m\ge0}\binom{4m}{2m}\binom{2m}{m}2^m\,x^{4m}q^{-2m-1/2},
+```
+
+and $`a(n) = c\,d^n n^{-1}(1 + O(\log n/n))`$ with $`c = d/(2^{9/4}\pi)`$, which equals Phuc's value.
+
+*Proof.*
+
+1. *Closed form.* With $`S_n(t) = \sum_k\binom nk^2t^k = (1-t)^nP_n\bigl(\tfrac{1+t}{1-t}\bigr)`$, the defining generating function is $`(1-2x)^{-1}\sum_n w^nP_n(\alpha)P_n(\beta)`$. Here $`P_n`$ is the Legendre polynomial, $`w = x(1-x)/(1-2x)`$, $`\alpha = \tfrac{1+x}{1-x}`$ and $`\beta = \tfrac{1+2x}{1-2x}`$.
+   - Laplace's form of the addition theorem gives $`P_n(\alpha)P_n(\beta) = \tfrac1\pi\int_0^\pi P_n(\alpha\beta + \gamma\cos\varphi)\,d\varphi`$, with $`\gamma^2 = (\alpha^2-1)(\beta^2-1)`$.
+   - Summing $`\sum_n w^nP_n(\xi) = (1 - 2w\xi + w^2)^{-1/2}`$ under the integral, for small $`x`$, and expanding binomially gives the closed form.
+2. *Singularities.* Write $`t = x + 1/x`$, so $`q/x^2 = t^2 - 6t - 3`$. The argument $`z = 128x^4/q^2`$ lies in $`[1,\infty)`$, or $`q = 0`$, exactly when $`q = 8\sqrt2\mu x^2`$ with $`\mu \in [-1,1]`$. Then $`t = 3 \pm\sqrt{12 + 8\sqrt2\mu}`$ is real.
+   - Either $`|x| = 1`$, or $`|x| = (|t| - \sqrt{t^2-4})/2 \ge x_0 = 1/d`$.
+   - Equality holds only for $`\mu = 1`$ and $`x = x_0`$, where $`t_0 = 5 + 2\sqrt2`$.
+   - Hence $`q \ne 0`$ on $`|x| \le x_0`$, and $`z \notin [1,\infty)`$ there except at $`z(x_0) = 1`$, a simple zero of $`1 - z`$. So $`A`$ is $`\Delta`$-analytic at $`x_0`$.
+3. *Asymptotics.* By DLMF §15.4(ii) (see also 15.8.10), $`{}_2F_1(a,b;a+b;z) = -\tfrac{\Gamma(a+b)}{\Gamma(a)\Gamma(b)}\log(1-z) + O(1)`$, and $`\Gamma(\tfrac14)\Gamma(\tfrac34) = \pi\sqrt2`$. So $`A = -(\pi\sqrt2\,\sqrt{q(x_0)})^{-1}\log(1-x/x_0) + O(1)`$. Flajolet–Sedgewick Thms VI.2–VI.3 give $`c = 1/(\pi\sqrt2\sqrt{8\sqrt2}\,x_0) = d/(2^{9/4}\pi)`$.
+4. *Matching Phuc.* $`d`$ is a root of $`d^2 - (5+2\sqrt2)d + 1`$, whose product with its conjugate is Kotesovec's quartic. So $`d^3 - 5d^2 + d = 2\sqrt2\,d^2`$ and $`\sqrt{d^3-5d^2+d}/(8\pi) = 2^{3/4}d/(8\pi) = d/(2^{9/4}\pi)`$. $`\blacksquare`$
+
+**Checks** (`three_check.py`, `three_check_output.txt`): the closed form equals the defining series through $`x^{40}`$ exactly; the defining series matches the b-file; and $`c`$ agrees with the printed digits.
+
+## 5. A187925
+
+**Statement** (revision #50). A187925 is the coefficient of $`x^n`$ in $`\varphi(x)^n`$, where $`\varphi = 1+x+x^2+x^3+x^4`$. Kotesovec: $`a(n) \sim c\,d^n/\sqrt n`$, with $`27d^4-94d^3-15d^2-50d-125 = 0`$. Phuc: $`c = \sqrt{(3834d^3-2413d^2-3975d+66075)/(635800\pi)}`$.
+
+**Theorem 5.** The conjecture is true.
+
+*Proof.* Apply the saddle-point theorem for large powers (Flajolet–Sedgewick, Thm VIII.8, with $`A = 1`$, $`B = \varphi`$, $`\lambda = 1`$). Its hypotheses hold: $`\varphi`$ has nonnegative coefficients, $`\varphi(0) = 1`$, $`\varphi`$ is aperiodic, and $`x\varphi'/\varphi \to 4 > 1`$. The saddle point $`\zeta`$ is the unique positive root of $`\zeta\varphi'(\zeta) = \varphi(\zeta)`$, that is of $`3\zeta^4 + 2\zeta^3 + \zeta^2 - 1 = 0`$. The theorem gives
+
+```math
+a(n) = \frac{\varphi(\zeta)^n}{\zeta^{n+1}\sqrt{2\pi n\,\varphi''(\zeta)/\varphi(\zeta)}}\bigl(1 + O(1/n)\bigr).
+```
+
+So $`d = \varphi(\zeta)/\zeta`$ and $`\pi c^2 = \varphi(\zeta)/(2\zeta^2\varphi''(\zeta))`$. `three_check.py` verifies exactly, in the field $`\mathbb{Q}(\zeta)`$, that $`K(\varphi(\zeta)/\zeta) = 0`$ and that $`\pi c^2`$ equals Phuc's expression. Both identities hold at every conjugate, in particular at the positive root. $`\blacksquare`$
+
+All 40 printed digits of $`c`$ match. $`a(2000)`$ divided by the asymptotic formula is $`0.999896`$.
+
+## 6. A075514
+
+**Statement** (revision #10). The entry defines $`a(n) = \sum_{k=0}^{n}\binom nk\binom{n+k}{k+1}^2\binom{n+k}{k}`$. Kotesovec: $`a(n) \sim c\,d^n/n^{3/2}`$, with $`4d^4-284d^3-112d^2-16d+1 = 0`$. Phuc: $`c = \sqrt{(1288d^3-90921d^2-64619d-10453)/(421572\pi^3)}`$.
+
+**Theorem 6.** The conjecture is true.
+
+*Proof.* Write $`t_k = \binom nk\binom{n+k}{k}^3 n^2/(k+1)^2`$.
+
+1. The ratio $`t_{k+1}/t_k = (n-k)(n+k+1)^3/((k+1)^2(k+2)^2)`$ is strictly decreasing in $`k`$. So $`(t_k)`$ is log-concave, hence unimodal.
+2. By Stirling's formula with Robbins' bounds, $`t_k = (2\pi n)^{-2}h(u)e^{ng(u)}e^{O(1/k+1/(n-k))}`$, where $`u = k/n`$ and
+   ```math
+   g(u) = -u\log u - (1-u)\log(1-u) + 3\bigl((1+u)\log(1+u) - u\log u\bigr), \qquad h(u) = \frac{(1+u)^{3/2}}{u^4(1-u)^{1/2}}.
+   ```
+3. $`g`$ is strictly concave on $`(0,1)`$, and $`g'(u) = \log\bigl((1-u)(1+u)^3/u^4\bigr)`$ vanishes only at $`\kappa`$, the root in $`(0,1)`$ of $`2\kappa^4+2\kappa^3-2\kappa-1 = 0`$ ($`\kappa = 0.9034\ldots`$). At this point $`e^{g(\kappa)} = (1+\kappa)^6/\kappa^4 = d`$.
+4. The Laplace method gives $`a(n) = (2\pi)^{-3/2}h(\kappa)\gamma^{-1/2}d^nn^{-3/2}(1 + o(1))`$, where $`\gamma = -g''(\kappa) = \tfrac{1}{1-\kappa} - \tfrac{3}{1+\kappa} + \tfrac4\kappa`$.
+   - Central range $`|k-\kappa n| \le n^{3/5}`$: a Gaussian sum.
+   - Tails: bounded through unimodality by $`n+1`$ times the boundary term, which is exponentially smaller.
+
+   Hence $`\pi^3c^2 = (1+\kappa)^3/(8\kappa^8(1-\kappa)\gamma)`$.
+5. `three_check.py` verifies exactly, in $`\mathbb{Q}(\kappa)`$, that $`K((1+\kappa)^6/\kappa^4) = 0`$ and that this value of $`\pi^3c^2`$ equals Phuc's expression. $`\blacksquare`$
+
+All 31 printed digits of $`c`$ match. $`a(1600)`$ divided by the asymptotic formula is $`0.99857`$, with the error decreasing like $`1/n`$.
+
+---
+
+## 7. Credit and prior work
+
+- The asymptotic forms and decimal values of $`c`$ and $`d`$ are due to Vaclav Kotesovec (2013–2017, and 2024 for A122446). The closed-form conjectures are due to Le Duy Phuc (27–28 Nov 2026).
+- The methods are classical:
+  - A109143: cubic theta functions and the cubic inversion of the Borweins and Berndt–Bhargava–Garvan, the Hauptmodul of $`\Gamma_0(3)`$, and singularity analysis.
+  - Section 2: the smooth implicit-function schema of Flajolet and Sedgewick.
+  - Section 3: a fold-point version of the same analysis, with exact algebraic certificates.
+  - Section 3.4: the Goulden–Jackson cluster method.
+  - Sections 4–6: the Legendre addition theorem, the saddle-point method for large powers, and the Laplace method.
 - Prior-work search, last run on 2 Dec 2026:
-  - OEIS revision histories: none of the fourteen entries had been edited after Phuc's conjecture or Kotesovec's subsequent edits, and none has a pending edit.
-  - GitHub issues, pull requests and code search for each A-number: no proof found. This includes the-omega-institute/trureturing, whose library covers Phuc's conjectures for A082489, A229049 and A023433 but none of these fourteen.
-  - lefttosolve.com and a web search: nothing.
+  - OEIS revision histories: none of the 25 entries has been edited after Phuc's conjecture or Kotesovec's approval of it, and none has a pending edit.
+  - GitHub issues, pull requests and code search for each A-number: no proof found.
+    - This includes the-omega-institute/trureturing, whose library covers Phuc's conjectures for A082489, A229049 and A023433 but none of these 25.
+    - The only hits were two lefttosolve pull requests for A216359, which concern Peter Bala's binomial-sum conjecture in that entry, not Phuc's constant.
+  - lefttosolve.com has no page for any of the other entries. A web search found nothing.
 
-  We found no earlier proof of any of the fourteen conjectures.
+  We found no earlier proof of any of the 25 conjectures. For A122446, the value was already stated, without proof, by Kotesovec.
 
-## 4. Not settled here
+## 8. Not settled here
 
-Phuc's conjectures for A216359, A216617, A216447, A200755, A200030, A200757, A122446 and A243412 have algebraic generating functions whose defining equation has negative coefficients or a $`1/A`$ term, so the Lemma does not apply directly. The same certificate method would check the constant, but proving that the dominant singularity is unique needs a separate argument, and we did not give one. A246455 (a Legendre-polynomial sum) was not attempted.
+- Phuc's conjectures in A356481 (a hafnian constant) and A203639 were not attempted.
+- His Nov 27–29 closed forms that are not labelled "Conjecture" were not examined. These involve Bessel, Lambert W and polylogarithm constants.

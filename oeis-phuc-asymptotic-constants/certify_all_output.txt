@@ -1,0 +1,299 @@
+==============================================================================
+A216359:  P(x,y) = -x**2*y**2 - x*y**3 - x + y**2 - y
+  [OK] E0 P(0,a0)=0 and P_y(0,a0) != 0 (P_y(0,a0) = 1)
+  [OK] E1 K irreducible over Q (deg 7)
+  [OK] E1 gcd(P(1/d,y), P_y(1/d,y)) over Q(d) is linear 
+      s = A(1/d) = -231*d**6/1241 + 4*d**5/1241 + 9213*d**4/2482 + 2660*d**3/1241 + 2178*d**2/1241 - 1746*d/1241 - 2/1241
+  [OK] E1 P(1/d,s) = 0 and P_y(1/d,s) = 0 exactly in Q(d) 
+  [OK] E1 P_x(1/d,s) != 0 and P_yy(1/d,s) != 0 in Q(d) 
+      T = x0*P_x/(2*P_yy) = 1273*d**6/1540081 - 160521*d**5/6160324 - 67565*d**4/3080162 + 3253293*d**3/6160324 + 689517*d**2/1540081 + 574519*d/6160324 - 514961/1540081
+  [OK] E2 Phuc: c^2 = 1273*d**6/1540081 - 160521*d**5/6160324 - 67565*d**4/3080162 + 3253293*d**3/6160324 + 689517*d**2/1540081 + 574519*d/6160324 - 514961/1540081 equals T exactly in Q(d) 
+  [OK] N  d0 matches printed d = 4.77053998540509708 (diff in ulps: 0.066)
+      d0 = 4.77053998540509708065682984757873780788776767052627885173102
+      s  = 2.369513672328294099216885468946913175194
+      T  = 1.634634994516829277782882561374045735715
+      c  = 1.27852844884923435863262213680985089152066803414350272514710052839537
+  [OK] N  c matches every printed digit of 1.27852844884923435863262213680985089152 (diff in ulps: 0.067)
+  [OK] N  T > 0 and s > a0 
+  [OK] E3 K_x(x) = x^deg K(1/x) divides lc_y*disc_y 
+      x0 in [0.0, 1.0]
+      ('factor t (root 0) ignored', "Poly(x, x, domain='QQ')")
+      ("Poly(4*x**7 - 12*x**5 + 8*x**4 + 12*x**3 + 20*x**2 - 1, x, domain='QQ')", 'ok', 3, 4)
+  [OK] E3 all nonzero roots of lc*disc other than x0 have modulus > x0 
+  [OK] E3 lc_y(P)(x0) != 0 
+  [OK] B1 P(x,a0) has no zero in (0,x0] (P(x,a0) = -x*(x + 2))
+  [OK] I  d0 = unique root of K within 1e-3 of printed d; isolating interval width < 1e-30 [4.77053998540509708065683, 4.77053998540509708065683]
+  [OK] I  x0 = 1/d0 is the root of K_x located above 
+      minpoly(s) = y**7 - 2*y**6 - 4*y**4 + 4*y**3 + 4*y - 2   s in [2.369513672328294, 2.369513672328294]
+  [OK] I  s = S(d0) identified with exactly one real root of minpoly(s) 
+  [OK] B  a0 < s (exact) 
+      B2 candidate zero r=0.056603773585 of Res_y(P,minpoly s) (factor x**7 + 6*x**6 - 22*x**4 + 10*x**3 + 20*x**2 + 34*x - 2): P(r,s) in [2.409384586891945, 2.4174398434897286] -> not a zero of P(x,s)
+  [OK] B2 P(x,s) has no zero in [0,x0)  [Res_y(P, minpoly s) + interval exclusion] (deg Res = 14, 1 candidates)
+      B3 candidate zero r=1.126213592233 of Res_x(P,K_x) (factor y**7 - 2*y**6 - 4*y**4 + 4*y**3 + 4*y - 2): P(x0,r) in [-0.42283209657392024, -0.42240806003236914] -> not a zero of P(x0,y)
+  [OK] B3 P(x0,y) has no zero in [a0,s)  [Res_x(P, K_x) + interval exclusion] (deg Res = 21, 1 candidates)
+  [OK] B  a1 = A'(0) > 0 (a1 = 2)
+  [OK] T  series coefficients equal b-file for n = 0..1000 (1001 terms compared)
+      a(N)/asymptotic at N=1000: 0.998965761845
+  ALL CHECKS PASSED
+  (1.8 s)
+==============================================================================
+A216617:  P(x,y) = -x**4*y**3 + x**3*y**3 - x**2*y**2 + x**2*y + x*y**2 - y + 1
+  [OK] E0 P(0,a0)=0 and P_y(0,a0) != 0 (P_y(0,a0) = -1)
+  [OK] E1 K irreducible over Q (deg 6)
+  [OK] E1 gcd(P(1/d,y), P_y(1/d,y)) over Q(d) is linear 
+      s = A(1/d) = -4*d**5/291 + 19*d**4/582 + 80*d**3/291 - 158*d**2/291 - 70*d/291 - 68/291
+  [OK] E1 P(1/d,s) = 0 and P_y(1/d,s) = 0 exactly in Q(d) 
+  [OK] E1 P_x(1/d,s) != 0 and P_yy(1/d,s) != 0 in Q(d) 
+      T = x0*P_x/(2*P_yy) = -122857*d**5/13718322 + 260965*d**4/6859161 + 876655*d**3/27436644 - 1374383*d**2/13718322 - 199016*d/6859161 - 21856/6859161
+  [OK] E2 Phuc: pi*c^2 = -122857*d**5/13718322 + 260965*d**4/6859161 + 876655*d**3/27436644 - 1374383*d**2/13718322 - 199016*d/6859161 - 21856/6859161 equals T exactly in Q(d) 
+  [OK] N  d0 matches printed d = 3.8781907052914131 (diff in ulps: 0.055)
+      d0 = 3.87819070529141310545111979195604224036659991935194871409212
+      s  = 2.028655487083019801705585274366578731181
+      T  = 0.9909401545417112413413603924786581623623
+      c  = 0.5616280333166428079926207034220008735651721949169014822607295600270496
+  [OK] N  c matches every printed digit of 0.561628033 (diff in ulps: 0.317)
+  [OK] N  T > 0 and s > a0 
+  [OK] E3 K_x(x) = x^deg K(1/x) divides lc_y*disc_y 
+      x0 in [0.0, 1.0]
+      ("Poly(x - 1, x, domain='QQ')", 'ok', 1, 0)
+      ('factor t (root 0) ignored', "Poly(x, x, domain='QQ')")
+      ("Poly(4*x**6 + 4*x**5 - 16*x**4 - 8*x**3 - 12*x**2 + 1, x, domain='QQ')", 'ok', 4, 2)
+  [OK] E3 all nonzero roots of lc*disc other than x0 have modulus > x0 
+  [OK] E3 lc_y(P)(x0) != 0 
+  [OK] B1 P(x,a0) has no zero in (0,x0] (P(x,a0) = -x*(x**3 - x**2 - 1))
+  [OK] I  d0 = unique root of K within 1e-3 of printed d; isolating interval width < 1e-30 [3.87819070529141310545112, 3.87819070529141310545112]
+  [OK] I  x0 = 1/d0 is the root of K_x located above 
+      minpoly(s) = 3*y**6 + 8*y**5 - 52*y**4 + 44*y**3 + 16*y**2 - 16*y - 4   s in [2.02865548708302, 2.02865548708302]
+  [OK] I  s = S(d0) identified with exactly one real root of minpoly(s) 
+  [OK] B  a0 < s (exact) 
+  [OK] B2 P(x,s) has no zero in [0,x0)  [Res_y(P, minpoly s) + interval exclusion] (deg Res = 24, 0 candidates)
+  [OK] B3 P(x0,y) has no zero in [a0,s)  [Res_x(P, K_x) + interval exclusion] (deg Res = 18, 0 candidates)
+  [OK] B  a1 = A'(0) > 0 (a1 = 1)
+  [OK] T  series coefficients equal b-file for n = 0..1000 (1001 terms compared)
+      a(N)/asymptotic at N=1000: 0.998973829322
+  ALL CHECKS PASSED
+  (1.7 s)
+==============================================================================
+A216447:  P(x,y) = -x**4*y**4 + x**3*y**4 + x*y**2 - y + 1
+  [OK] E0 P(0,a0)=0 and P_y(0,a0) != 0 (P_y(0,a0) = -1)
+  [OK] E1 K irreducible over Q (deg 5)
+  [OK] E1 gcd(P(1/d,y), P_y(1/d,y)) over Q(d) is linear 
+      s = A(1/d) = -4619*d**4/7016 + 23523*d**3/7016 - 2212*d**2/877 + 4744*d/877 - 3972/877
+  [OK] E1 P(1/d,s) = 0 and P_y(1/d,s) = 0 exactly in Q(d) 
+  [OK] E1 P_x(1/d,s) != 0 and P_yy(1/d,s) != 0 in Q(d) 
+      T = x0*P_x/(2*P_yy) = 1594733*d**4/49224256 - 453307*d**3/6153032 - 165521*d**2/769129 - 246638*d/769129 - 284924/769129
+  [OK] E2 Phuc polynomial vanishes at u = T exactly in Q(d) (poly in u: 1739968*y**5 + 1737337*y**4 - 886816*y**3 - 807296*y**2 + 165888*y - 12288)
+  [OK] E2 Phuc polynomial (in u = r^2) has exactly one positive root 
+  [OK] N  d0 matches printed d = 4.54477579 (diff in ulps: 0.259)
+      d0 = 4.54477579258767043527063760444233058460781394321731096785756
+      s  = 1.818337018926208468710188253908280890326
+      T  = 0.6329354549577680127188769662598762672581
+      c  = 0.4488536650505294729488168972214354176260295753845629269763006461433925
+  [OK] N  c matches every printed digit of 0.448853665050529472948816 (diff in ulps: 0.897)
+  [OK] N  T > 0 and s > a0 
+  [OK] E3 K_x(x) = x^deg K(1/x) divides lc_y*disc_y 
+      x0 in [0.0, 1.0]
+      ("Poly(x - 1, x, domain='QQ')", 'ok', 1, 0)
+      ('factor t (root 0) ignored', "Poly(x, x, domain='QQ')")
+      ("Poly(256*x**5 - 512*x**4 + 384*x**3 - 272*x**2 + 187*x - 31, x, domain='QQ')", 'ok', 1, 4)
+  [OK] E3 all nonzero roots of lc*disc other than x0 have modulus > x0 
+  [OK] E3 lc_y(P)(x0) != 0 
+  [OK] B1 P(x,a0) has no zero in (0,x0] (P(x,a0) = -x*(x**3 - x**2 - 1))
+  [OK] I  d0 = unique root of K within 1e-3 of printed d; isolating interval width < 1e-30 [4.544775792587670435270638, 4.544775792587670435270638]
+  [OK] I  x0 = 1/d0 is the root of K_x located above 
+      minpoly(s) = 62*y**5 - 313*y**4 + 720*y**3 - 992*y**2 + 768*y - 256   s in [1.8183370189262085, 1.8183370189262085]
+  [OK] I  s = S(d0) identified with exactly one real root of minpoly(s) 
+  [OK] B  a0 < s (exact) 
+  [OK] B2 P(x,s) has no zero in [0,x0)  [Res_y(P, minpoly s) + interval exclusion] (deg Res = 20, 0 candidates)
+  [OK] B3 P(x0,y) has no zero in [a0,s)  [Res_x(P, K_x) + interval exclusion] (deg Res = 20, 0 candidates)
+  [OK] B  a1 = A'(0) > 0 (a1 = 1)
+  [OK] T  series coefficients equal b-file for n = 0..26 (27 terms compared)
+      a(N)/asymptotic at N=26: 0.960100917275
+  ALL CHECKS PASSED
+  (0.1 s)
+==============================================================================
+A200755:  P(x,y) = -x**2*y**2 + x*y**3 - y + 1
+  [OK] E0 P(0,a0)=0 and P_y(0,a0) != 0 (P_y(0,a0) = -1)
+  [OK] E1 K irreducible over Q (deg 4)
+  [OK] E1 gcd(P(1/d,y), P_y(1/d,y)) over Q(d) is linear 
+      s = A(1/d) = 36*d**3/61 - 203*d**2/61 - 54*d/61 - 42/61
+  [OK] E1 P(1/d,s) = 0 and P_y(1/d,s) = 0 exactly in Q(d) 
+  [OK] E1 P_x(1/d,s) != 0 and P_yy(1/d,s) != 0 in Q(d) 
+      T = x0*P_x/(2*P_yy) = 1077*d**3/7442 - 29335*d**2/29768 + 2715*d/3721 + 177/7442
+  [OK] E2 Phuc: pi*c^2 = 1077*d**3/7442 - 29335*d**2/29768 + 2715*d/3721 + 177/7442 equals T exactly in Q(d) 
+  [OK] N  d0 matches printed d = 5.991151107674316485 (diff in ulps: 0.334)
+      d0 = 5.99115110767431648533365394981905635242849633507994010274068
+      s  = 1.4699027602125186580294275327805835741
+      T  = 0.1446348433033291560676282794812954752316
+      c  = 0.2145663079565221536667147362721218991430458919046938950274684928177663
+  [OK] N  c matches every printed digit of 0.214566307956522153666714736272121899143 (diff in ulps: 0.046)
+  [OK] N  T > 0 and s > a0 
+  [OK] E3 K_x(x) = x^deg K(1/x) divides lc_y*disc_y 
+      x0 in [0.0, 1.0]
+      ("Poly(x - 1, x, domain='QQ')", 'ok', 1, 0)
+      ('factor t (root 0) ignored', "Poly(x, x, domain='QQ')")
+      ("Poly(4*x**4 + 4*x**3 + 5*x**2 + 23*x - 4, x, domain='QQ')", 'ok', 2, 2)
+  [OK] E3 all nonzero roots of lc*disc other than x0 have modulus > x0 
+  [OK] E3 lc_y(P)(x0) != 0 
+  [OK] B1 P(x,a0) has no zero in (0,x0] (P(x,a0) = -x*(x - 1))
+  [OK] I  d0 = unique root of K within 1e-3 of printed d; isolating interval width < 1e-30 [5.991151107674316485333654, 5.991151107674316485333654]
+  [OK] I  x0 = 1/d0 is the root of K_x located above 
+      minpoly(s) = 2*y**4 - y**3 - y**2 - 4   s in [1.4699027602125188, 1.4699027602125188]
+  [OK] I  s = S(d0) identified with exactly one real root of minpoly(s) 
+  [OK] B  a0 < s (exact) 
+  [OK] B2 P(x,s) has no zero in [0,x0)  [Res_y(P, minpoly s) + interval exclusion] (deg Res = 8, 0 candidates)
+  [OK] B3 P(x0,y) has no zero in [a0,s)  [Res_x(P, K_x) + interval exclusion] (deg Res = 12, 0 candidates)
+  [OK] B  a1 = A'(0) > 0 (a1 = 1)
+  [OK] T  series coefficients equal b-file for n = 0..24 (25 terms compared)
+      a(N)/asymptotic at N=24: 0.97183737129
+  ALL CHECKS PASSED
+  (0.1 s)
+==============================================================================
+A200030:  P(x,y) = x**3*y - 2*x**2*y**2 + x*y**3 - y + 1
+  [OK] E0 P(0,a0)=0 and P_y(0,a0) != 0 (P_y(0,a0) = -1)
+  [OK] E1 K irreducible over Q (deg 6)
+  [OK] E1 gcd(P(1/d,y), P_y(1/d,y)) over Q(d) is linear 
+      s = A(1/d) = -371*d**5/755 + 9369*d**4/3020 - 4779*d**3/1510 + 128*d**2/755 - 54*d/755 + 323/755
+  [OK] E1 P(1/d,s) = 0 and P_y(1/d,s) = 0 exactly in Q(d) 
+  [OK] E1 P_x(1/d,s) != 0 and P_yy(1/d,s) != 0 in Q(d) 
+      T = x0*P_x/(2*P_yy) = 80502*d**5/570025 - 887289*d**4/1140050 + 80514*d**3/570025 + 554579*d**2/570025 - 80673*d/2280100 - 54891/570025
+  [OK] E2 Phuc: pi*c^2 = 80502*d**5/570025 - 887289*d**4/1140050 + 80514*d**3/570025 + 554579*d**2/570025 - 80673*d/2280100 - 54891/570025 equals T exactly in Q(d) 
+  [OK] N  d0 matches printed d = 5.046285698650584886 (diff in ulps: 0.701)
+      d0 = 5.04628569865058488670127048041692874872240982874417501774621
+      s  = 1.430747547267350774785872308245800478795
+      T  = 0.09463381360812225934974108151184770788173
+      c  = 0.173559437769138492910993971173612172024276239796050767747964092887971
+  [OK] N  c matches every printed digit of 0.173559437769138492910993971173612172 (diff in ulps: 0.024)
+  [OK] N  T > 0 and s > a0 
+  [OK] E3 K_x(x) = x^deg K(1/x) divides lc_y*disc_y 
+      x0 in [0.0, 0.5]
+      ('factor t (root 0) ignored', "Poly(x, x, domain='QQ')")
+      ("Poly(4*x**6 - 4*x**5 - 8*x**3 + 36*x**2 - 27*x + 4, x, domain='QQ')", 'ok', 2, 4)
+  [OK] E3 all nonzero roots of lc*disc other than x0 have modulus > x0 
+  [OK] E3 lc_y(P)(x0) != 0 
+  [OK] B1 P(x,a0) has no zero in (0,x0] (P(x,a0) = x*(x - 1)**2)
+  [OK] I  d0 = unique root of K within 1e-3 of printed d; isolating interval width < 1e-30 [5.04628569865058488670127, 5.04628569865058488670127]
+  [OK] I  x0 = 1/d0 is the root of K_x located above 
+      minpoly(s) = 8*y**6 - 20*y**5 + 12*y**4 + 1   s in [1.4307475472673508, 1.4307475472673508]
+  [OK] I  s = S(d0) identified with exactly one real root of minpoly(s) 
+  [OK] B  a0 < s (exact) 
+      B2 candidate zero r=0.152098575279 of Res_y(P,minpoly s) (factor x**12 - 4*x**11 + 21*x**10/4 - 25*x**9/4 + 16*x**8 - 47*x**7/2 + 41*x**6/2 - 371*x**5/16 + 109*x**4/4 - 95*x**3/4 + 19*x**2 - 9*x + 1): P(r,s) in [-0.07496017113716737, -0.07495935851871326] -> not a zero of P(x,s)
+  [OK] B2 P(x,s) has no zero in [0,x0)  [Res_y(P, minpoly s) + interval exclusion] (deg Res = 18, 1 candidates)
+      B3 candidate zero r=1.200934579439 of Res_x(P,K_x) (factor y**6 - 5*y**5/2 + 3*y**4/2 + 1/8): P(x0,r) in [0.03834250205463617, 0.03838842276247279] -> not a zero of P(x0,y)
+  [OK] B3 P(x0,y) has no zero in [a0,s)  [Res_x(P, K_x) + interval exclusion] (deg Res = 18, 1 candidates)
+  [OK] B  a1 = A'(0) > 0 (a1 = 1)
+  [OK] T  series coefficients equal b-file for n = 0..27 (28 terms compared)
+      a(N)/asymptotic at N=27: 0.967905268992
+  ALL CHECKS PASSED
+  (0.1 s)
+==============================================================================
+A200757:  P(x,y) = -x*y**2 + x*y + x - y**3 + 2*y**2 - y
+  [OK] E0 P(0,a0)=0 and P_y(0,a0) != 0 (P_y(0,a0) = -1)
+  [OK] E1 K irreducible over Q (deg 3)
+  [OK] E1 gcd(P(1/d,y), P_y(1/d,y)) over Q(d) is linear 
+      s = A(1/d) = 20*d**2/37 - 162*d/37 - 9/37
+  [OK] E1 P(1/d,s) = 0 and P_y(1/d,s) = 0 exactly in Q(d) 
+  [OK] E1 P_x(1/d,s) != 0 and P_yy(1/d,s) != 0 in Q(d) 
+      T = x0*P_x/(2*P_yy) = 105*d**2/1369 - 758*d/1369 - 815/1369
+  [OK] E2 Phuc: pi*c^2 = 105*d**2/1369 - 758*d/1369 - 815/1369 equals T exactly in Q(d) 
+  [OK] N  d0 matches printed d = 8.2246915409778560686084627753299649671371935 (diff in ulps: 0.059)
+      d0 = 8.22469154097785606860846277532996496713719350587358181110129
+      s  = 0.3111078174659818999302814767914862551326
+      T  = 0.03905526740921743638257120787784365560241
+      c  = 0.111497433709953662540111795179324618629208493462385567224738757352559
+  [OK] N  c matches every printed digit of 0.11149743370995366254 (diff in ulps: 0.011)
+  [OK] N  T > 0 and s > a0 
+  [OK] E3 K_x(x) = x^deg K(1/x) divides lc_y*disc_y 
+      x0 in [0.0, 1.0]
+      ('factor t (root 0) ignored', "Poly(x, x, domain='QQ')")
+      ("Poly(5*x**3 - 8*x**2 - 32*x + 4, x, domain='QQ')", 'ok', 3, 0)
+  [OK] E3 all nonzero roots of lc*disc other than x0 have modulus > x0 
+  [OK] E3 lc_y(P)(x0) != 0 
+  [OK] B1 P(x,a0) has no zero in (0,x0] (P(x,a0) = x)
+  [OK] I  d0 = unique root of K within 1e-3 of printed d; isolating interval width < 1e-30 [8.224691540977856068608463, 8.224691540977856068608463]
+  [OK] I  x0 = 1/d0 is the root of K_x located above 
+      minpoly(s) = y**3 - y**2 - 3*y + 1   s in [0.3111078174659819, 0.3111078174659819]
+  [OK] I  s = S(d0) identified with exactly one real root of minpoly(s) 
+  [OK] B  a0 < s (exact) 
+  [OK] B2 P(x,s) has no zero in [0,x0)  [Res_y(P, minpoly s) + interval exclusion] (deg Res = 3, 0 candidates)
+  [OK] B3 P(x0,y) has no zero in [a0,s)  [Res_x(P, K_x) + interval exclusion] (deg Res = 9, 0 candidates)
+  [OK] B  a1 = A'(0) > 0 (a1 = 1)
+  [OK] T  series coefficients equal b-file for n = 1..400 (400 terms compared)
+      a(N)/asymptotic at N=400: 1.00061757318
+  ALL CHECKS PASSED
+  (0.2 s)
+==============================================================================
+A243412:  P(x,y) = -x**3*y**3 + x**3*y**2 - x**3*y + x**2*y**2 - x**2*y - x*y**2 + y - 1
+  [OK] E0 P(0,a0)=0 and P_y(0,a0) != 0 (P_y(0,a0) = 1)
+  [OK] E1 K irreducible over Q (deg 8)
+  [OK] E1 gcd(P(1/d,y), P_y(1/d,y)) over Q(d) is linear 
+      s = A(1/d) = 62*d**7/817 - 337*d**6/1634 - 476*d**5/817 + 1112*d**4/817 - 143*d**3/86 + 123*d**2/817 - 309*d/1634 - 197/1634
+  [OK] E1 P(1/d,s) = 0 and P_y(1/d,s) = 0 exactly in Q(d) 
+  [OK] E1 P_x(1/d,s) != 0 and P_yy(1/d,s) != 0 in Q(d) 
+      T = x0*P_x/(2*P_yy) = -53215*d**7/5339912 + 156201*d**6/5339912 + 244495*d**5/5339912 - 355011*d**4/2669956 + 15076*d**3/35131 - 713591*d**2/5339912 - 15072*d/667489 + 305283/2669956
+  [OK] E2 Phuc: pi*c^2 = -53215*d**7/5339912 + 156201*d**6/5339912 + 244495*d**5/5339912 - 355011*d**4/2669956 + 15076*d**3/35131 - 713591*d**2/5339912 - 15072*d/667489 + 305283/2669956 equals T exactly in Q(d) 
+  [OK] N  d0 matches printed d = 3.8821590268628506747194368909643384060073824 (diff in ulps: 0.244)
+      d0 = 3.88215902686285067471943689096433840600738242439781826567881
+      s  = 2.026818192678446690642460445287688650685
+      T  = 0.9909404490213915855110080201136746052778
+      c  = 0.5616281167667031765349804006209192028203821856358942338767703374204888
+  [OK] N  c matches every printed digit of 0.56162811676670317653498040062091920282038218 (diff in ulps: 0.564)
+  [OK] N  T > 0 and s > a0 
+  [OK] E3 K_x(x) = x^deg K(1/x) divides lc_y*disc_y 
+      x0 in [0.0, 1.0]
+      ('factor t (root 0) ignored', "Poly(x, x, domain='QQ')")
+      ("Poly(x**2 + 1, x, domain='QQ')", 'ok', 0, 2)
+      ("Poly(3*x**8 + 8*x**7 + 5*x**6 + 2*x**5 + 5*x**4 - 12*x**3 + 10*x**2 + 2*x - 1, x, domain='QQ')", 'ok', 2, 6)
+  [OK] E3 all nonzero roots of lc*disc other than x0 have modulus > x0 
+  [OK] E3 lc_y(P)(x0) != 0 
+  [OK] B1 P(x,a0) has no zero in (0,x0] (P(x,a0) = -x*(x**2 + 1))
+  [OK] I  d0 = unique root of K within 1e-3 of printed d; isolating interval width < 1e-30 [3.882159026862850674719437, 3.882159026862850674719437]
+  [OK] I  x0 = 1/d0 is the root of K_x located above 
+      minpoly(s) = y**8 + 2*y**7 - 15*y**6 + 28*y**5 - 39*y**4 + 28*y**3 - 16*y**2 + 4*y - 1   s in [2.0268181926784465, 2.0268181926784465]
+  [OK] I  s = S(d0) identified with exactly one real root of minpoly(s) 
+  [OK] B  a0 < s (exact) 
+  [OK] B2 P(x,s) has no zero in [0,x0)  [Res_y(P, minpoly s) + interval exclusion] (deg Res = 24, 0 candidates)
+  [OK] B3 P(x0,y) has no zero in [a0,s)  [Res_x(P, K_x) + interval exclusion] (deg Res = 24, 0 candidates)
+  [OK] B  a1 = A'(0) > 0 (a1 = 1)
+  [OK] T  series coefficients equal b-file for n = 0..1000 (1001 terms compared)
+      a(N)/asymptotic at N=1000: 0.99896414278
+  ALL CHECKS PASSED
+  (1.6 s)
+==============================================================================
+A122446:  P(x,y) = 2*x**2*y**2 - 2*x**2*y + x*y**2 - y + 1
+  [OK] E0 P(0,a0)=0 and P_y(0,a0) != 0 (P_y(0,a0) = -1)
+  [OK] E1 K irreducible over Q (deg 4)
+  [OK] E1 gcd(P(1/d,y), P_y(1/d,y)) over Q(d) is linear 
+      s = A(1/d) = -d**3/12 + d**2/2 - d/6 + 1/3
+  [OK] E1 P(1/d,s) = 0 and P_y(1/d,s) = 0 exactly in Q(d) 
+  [OK] E1 P_x(1/d,s) != 0 and P_yy(1/d,s) != 0 in Q(d) 
+      T = x0*P_x/(2*P_yy) = 7*d**3/324 - 11*d**2/108 + 65*d/324 - 29/162
+  [OK] E2 Phuc polynomial vanishes at u = T exactly in Q(d) (poly in u: 5184*y**4 - 320*y**3 - 2032*y**2 - 944*y - 59)
+  [OK] E2 Phuc polynomial (in u = r^2) has exactly one positive root 
+  [OK] N  d0 matches printed d = 4.797536514160165558 (diff in ulps: 0.791)
+      d0 = 4.79753651416016555879132741773702838562583423575648829219008
+      s  = 1.840104613825001195262671366213738189993
+      T  = 0.8248542719233610955527256372680553453114
+      c  = 0.9082148820204176193802496830738447412156795448305958110881898750893033
+  [OK] N  c matches every printed digit of 0.908214882020417619380249683 (diff in ulps: 0.074)
+  [OK] N  T > 0 and s > a0 
+  [OK] E3 K_x(x) = x^deg K(1/x) divides lc_y*disc_y 
+      x0 in [0.0, 1.0]
+      ('factor t (root 0) ignored', "Poly(x, x, domain='QQ')")
+      ("Poly(2*x + 1, x, domain='QQ')", 'ok', 1, 0)
+      ("Poly(4*x**4 - 4*x**2 - 4*x + 1, x, domain='QQ')", 'ok', 2, 2)
+  [OK] E3 all nonzero roots of lc*disc other than x0 have modulus > x0 
+  [OK] E3 lc_y(P)(x0) != 0 
+  [OK] B1 P(x,a0) has no zero in (0,x0] (P(x,a0) = x)
+  [OK] I  d0 = unique root of K within 1e-3 of printed d; isolating interval width < 1e-30 [4.797536514160165558791327, 4.797536514160165558791327]
+  [OK] I  x0 = 1/d0 is the root of K_x located above 
+      minpoly(s) = 3*y**4 - 10*y**3 + 12*y**2 - 8*y + 2   s in [1.8401046138250012, 1.8401046138250012]
+  [OK] I  s = S(d0) identified with exactly one real root of minpoly(s) 
+  [OK] B  a0 < s (exact) 
+  [OK] B2 P(x,s) has no zero in [0,x0)  [Res_y(P, minpoly s) + interval exclusion] (deg Res = 8, 0 candidates)
+  [OK] B3 P(x0,y) has no zero in [a0,s)  [Res_x(P, K_x) + interval exclusion] (deg Res = 8, 0 candidates)
+  [OK] B  a1 = A'(0) > 0 (a1 = 1)
+  [OK] T  series coefficients equal b-file for n = 0..1000 (1001 terms compared)
+      a(N)/asymptotic at N=1000: 0.998518938469
+  ALL CHECKS PASSED
+  (0.9 s)
