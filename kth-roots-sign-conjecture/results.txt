@@ -1,0 +1,64 @@
+$ python3 verify.py --suff 10000000
+# run 2026-12-02T15:55Z, Python 3.13.18, numpy 2.5.3
+
+== A. T_k(c) from the definition (enumerate S_c, c <= 8) vs the recurrence, all k <= 3000   [0.0s]
+  OK   definition == recurrence: 27000 pairs (k,c), 1<=k<=3000, 0<=c<=8
+  OK   T_k(0)=T_k(1)=1, and T_k(2)=0 for even k
+  OK   EGF exp(sum_{d|k} (-1)^(d-1) z^d/d) reproduces T_k(c), c<=30 (11 values of k)
+
+== B. Table T_k(c), 1<=k<=3000, 0<=c<=60, and Conjecture 1.4 (every k, even or odd)   [0.5s]
+  OK   Conjecture 1.4: T_k(c)=0 with c>=2 implies c(c-1)|k: 2699 zeros among 177000 pairs; 0 counterexamples
+  OK   no zeros for odd k
+     zeros with c>=3: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 21]
+
+== C. Theorem 1 valuation formula, primes p<=31, 1<=k<=3000, 2<=c<=60   [0.8s]
+  OK   v_p(T_k(c)) = m((p^e-1)/(p-1)-e) whenever p^e | c or c-1  (e=v_p(k)+1, m=floor(c/p^e)): 415032 triples (k,c,p), 39862 of them with predicted valuation > 0
+  OK   remark: same formula for r_k(c) = #{pi^k=1}: 65259 triples, k = 1,8,15,...
+
+== D. All k at once for c <= 40: every divisor d of lcm(1..40)   [3.8s]
+  OK   Conjecture 1.4 for ALL k >= 1 and 2 <= c <= 40: 36864 divisors of lcm(1..40), 224849 zeros
+  OK   Theorem 1 formula for ALL k, all primes, 2 <= c <= 40: 1689600 triples
+  OK   Conjecture 7 (zero set)  T_k(c)=0 <=> c,c-1 not in S_k  for ALL k, c <= 40
+  OK   least even k with T_k(c)=0 equals the paper's Table 2 for 3<=c<=40
+  OK   Corollary 4 (c in {2..7,9,10}, k even: T_k(c)=0 iff c(c-1)|k)
+
+== E. Theorem 2 congruence (integer form) and g_s in Z_(p): primes p<=31, k<=3000, c<=60   [25.9s]
+  OK   g_s in Z_(p) for 0 <= s < q: 595579 cases
+  OK   T_k(qm+s) == (-1)^{qm} A prod(1+iq) T_k(s)  mod p^{e+v_p(m)+v_p(s!)+v_p(A)}: 1417421 cases
+  OK   valuation corollary of Theorem 2: 1265430 cases
+  OK   rational form g_{qm+s} - gamma_m g_s in p^{-phi(m-1)} Z_(p), v_p(gamma_m) = -phi(m): 11223 cases
+
+== F. Lemmas 1-3 as truncated power-series identities (exact rationals)   [40.9s]
+  OK   Lemma 1: C(a/b, j) in Z_(p) for p not dividing b (p<=7, |a|<=30, b<20, j<20)
+  OK   Lemma 2(b) inclusion-exclusion product == exp(-sum_{d in D} w^d/d): 160 pairs (k,p), degree <= 48
+  OK   Lemma 2(b): H in Z_(p)[[w]], H = 1 - w + O(w^2)
+  OK   Lemma 2(c): eta_s = g_s for s < q
+  OK   Lemma 3: v_p(h_m - gamma_m) >= -phi(m-1) and v_p(h_m) = -phi(m)
+  OK   Lemma 2(a): G_k(w) = H(w) H(w^q)^(-1/q)
+  OK   Kallat blocks of A = non-divisors of k at p are exactly q*Q_S, all of depth e
+
+== G. Proposition 3 and the semigroup S_k, 1<=k<=3000, c<=40   [48.3s]
+  OK   (-1)^c T_k(c) = N_k(c) - c N_k(c-1), c<=40
+  OK   N_k(n) > 0 <=> n in S_k, n<=40
+  OK   Prop 3(i),(ii) for c<=60 (zeros and signs): 7390 sign cases
+  OK   Conjecture 7 (zero set): T_k(c) != 0 when c, c-1 both in S_k (c<=60): 144 such pairs not covered by Theorem 1 or Prop 3
+
+== H. Proposition 5: c(c-1) | k is not sufficient   [51.1s]
+  OK   Prop 5 construction: k even, c(c-1)|k, T_k(c) != 0 and p does not divide T_k(c), 8<=c<=60 (c != 9,10,16)
+  OK   c=16, k=34320: 240 | k and T_k(16) = 332107776000: 332107776000
+  OK   a Prop 5 certificate exists for every 8<=c<=10000000 except c in {9,10,16}: [9, 10, 16]
+  OK   c = 2 mod 3: g = 3 always works (8<=c<=10000000)
+  OK   c = 2, 3 mod 4, c != 10: g = 4 always works (8<=c<=10000000)
+  OK   n, n+1 both 5-smooth only for n in {1,2,3,4,5,8,9,15,24,80} (n < 10000000): [1, 2, 3, 4, 5, 8, 9, 15, 24, 80]
+
+== I. Proposition 6: the remark at the end of Section 6 of the paper (m = 2^r)   [67.8s]
+  OK   p^A_m(2j) = p^A_m(2j+1) for j<=m, != for m<j, 2j+1<=61 (m=2,4,8): 76 nonzero differences
+  OK   v_2(D_N) = -2mN + s_2(N) (N odd), -2mN + m + 1 + s_2(N-2) (N even), m<=32, N<=22
+     n=8, m=2: p_m = 17/48, p^A_m = 9/16
+     n=8, m=4: p_m = 53/192, p^A_m = 35/64
+  OK   paper's Theorem 1.9 formula p^A_m(n) = 2p_m(n) - 2[x^n]B by brute force, n<=8, m=2,4: 14 pairs (n,m)
+  OK   omega_i != 0 and v_2(omega_i) < m for odd 3<=i<=2m+1, every m=2^r, r<=16: max v_2(omega_i) = 17 over odd i <= 131073
+
+== SUMMARY   [82.3s]
+total failures: 0 []
+time: 82.3s
