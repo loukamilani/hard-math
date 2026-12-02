@@ -1,0 +1,34 @@
+id 720695: λ2 ≤ (sqrt(sqrt(sqrt(rank(A)))) ^ Randić)
+   graph I?ouPzMLo: 10 vertices, 21 edges, tree=False, rank=6, radius=2, Randic=4.89838667697, lambda1=4.37228132327, lambda2=3.0, mu1=7.0, mu2=7.0
+   left side 3.0 > right side 2.9954406193166: True (difference 0.0045593807)
+id 732667: λ2 ≤ sqrt((sqrt(sqrt(rank(A))) ^ Randić))
+   graph I?ouPzMLo: 10 vertices, 21 edges, tree=False, rank=6, radius=2, Randic=4.89838667697, lambda1=4.37228132327, lambda2=3.0, mu1=7.0, mu2=7.0
+   left side 3.0 > right side 2.9954406193166: True (difference 0.0045593807)
+id 736731: λ2 ≤ sqrt(sqrt((sqrt(rank(A)) ^ Randić)))
+   graph I?ouPzMLo: 10 vertices, 21 edges, tree=False, rank=6, radius=2, Randic=4.89838667697, lambda1=4.37228132327, lambda2=3.0, mu1=7.0, mu2=7.0
+   left side 3.0 > right side 2.9954406193166: True (difference 0.0045593807)
+id 738071: λ2 ≤ sqrt(sqrt(sqrt((rank(A) ^ Randić))))
+   graph I?ouPzMLo: 10 vertices, 21 edges, tree=False, rank=6, radius=2, Randic=4.89838667697, lambda1=4.37228132327, lambda2=3.0, mu1=7.0, mu2=7.0
+   left side 3.0 > right side 2.9954406193166: True (difference 0.0045593807)
+id 861166: rad ≤ (2 * (Randić - λ2))
+   graph ICdcrHdu?: 10 vertices, 19 edges, tree=False, rank=10, radius=3, Randic=4.98205080757, lambda1=3.8384692524, lambda2=3.51711323184, mu1=6.0, mu2=5.0
+   left side 3.0 > right side 2.92987515146097: True (difference 0.070124849)
+id 1053490: λ2 ≤ (Randić - (rad / 2))
+   graph ICdcrHdu?: 10 vertices, 19 edges, tree=False, rank=10, radius=3, Randic=4.98205080757, lambda1=3.8384692524, lambda2=3.51711323184, mu1=6.0, mu2=5.0
+   left side 3.51711323183839 > right side 3.48205080756888: True (difference 0.035062424)
+id 121183: λ2 ≤ (sqrt(log(rank(A))) ^ Randić)
+   graph JiPC?CA?_C?: 11 vertices, 10 edges, tree=True, rank=4, radius=2, Randic=4.21016429603, lambda1=2.44948974278, lambda2=2.0, mu1=6.2360679775, mu2=5.82842712475
+   left side 2.0 > right side 1.98892034162621: True (difference 0.011079658)
+id 123215: λ2 ≤ sqrt((log(rank(A)) ^ Randić))
+   graph JiPC?CA?_C?: 11 vertices, 10 edges, tree=True, rank=4, radius=2, Randic=4.21016429603, lambda1=2.44948974278, lambda2=2.0, mu1=6.2360679775, mu2=5.82842712475
+   left side 2.0 > right side 1.98892034162621: True (difference 0.011079658)
+id 715458: λ2 ≤ (log(rank(A)) ^ (Randić / 2))
+   graph JiPC?CA?_C?: 11 vertices, 10 edges, tree=True, rank=4, radius=2, Randic=4.21016429603, lambda1=2.44948974278, lambda2=2.0, mu1=6.2360679775, mu2=5.82842712475
+   left side 2.0 > right side 1.98892034162621: True (difference 0.011079658)
+id 753029: μ2 ≤ (1 + (2 ^ λ1))
+   graph MhG`@A??G@?C?G?G?: 14 vertices, 13 edges, tree=True, rank=6, radius=3, Randic=5.15983317383, lambda1=2.57577347265, lambda2=2.38848974754, mu1=7.06951799192, mu2=7.0
+   left side 7.0 > right side 6.96190535444189: True (difference 0.038094646)
+id 120595: λ2 ≤ (log(rank(A)) ^ λ1)
+   graph RiPAA@?OC??@?A?A?@??O?A??G??O?: 19 vertices, 18 edges, tree=True, rank=4, radius=2, Randic=5.80473785412, lambda1=3.16227766017, lambda2=2.82842712475, mu1=10.1231056256, mu2=9.89897948557
+   left side 2.82842712474619 > right side 2.80922381670144: True (difference 0.019203308)
+ALL ELEVEN STATEMENTS VIOLATED
