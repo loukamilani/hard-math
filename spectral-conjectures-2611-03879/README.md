@@ -16,7 +16,7 @@ Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edge
 | 5 | $\mu_2+\mathrm{rk}\leq 2m$ | **True.** Proof below |
 | 6(i) | $R^2\geq(m+1)/2$ | **True.** Proof below |
 | 6(ii) | $\mu_2^2\geq4\lambda_2+1$ | **True.** Proof below |
-| 6(iii) | $\mu_1^2\geq4\lambda_2+8$ | No counterexample with at most 11 vertices |
+| 6(iii) | $\mu_1^2\geq4\lambda_2+8$ | No counterexample with at most 16 vertices |
 | 6(iv), first half | $R\geq\tfrac23\sqrt m+\tfrac13$ | **True.** Proof below |
 | 6(iv), second half | $R\geq\tfrac32\sqrt{\mathrm{rk}}+1-\tfrac32\sqrt2$ | No counterexample with at most 10 vertices |
 | 7 | $R\geq\mathrm{rad}+\sqrt2-\tfrac32$ | Not examined |
@@ -67,7 +67,7 @@ For $n=2$ the claim reads $0\geq-3$. Let $n\geq3$, so $\mu_2\geq1$ because $G$ c
 
 Equality holds for stars.
 
-**A reduction for item 6(iii).** This is not a proof, but it says where a counterexample would have to be. The item holds whenever $\Delta\geq4$, because $\mu_1\geq\Delta+1$ and $\lambda_2\leq\Delta$, and $(\Delta+1)^2\geq4\Delta+8$ once $\Delta\geq4$. Paths and cycles satisfy it too, so a counterexample would have maximum degree exactly 3.
+**A reduction for item 6(iii).** This is not a proof, but it says where a counterexample would have to be. The item holds whenever $\Delta\geq4$, because $\mu_1\geq\Delta+1$ and $\lambda_2\leq\Delta$, and $(\Delta+1)^2\geq4\Delta+8$ once $\Delta\geq4$. Paths and cycles satisfy it too, so a counterexample would have maximum degree exactly 3. It would also need $\lambda_2>2$, since $\mu_1\geq4$ when $\Delta=3$. `subcubic.py` runs over every connected graph with maximum degree at most 3 and up to 16 vertices (4,101,318 graphs of order 16) and finds none: among those with $\lambda_2>2$ the smallest value of $\mu_1^2-4\lambda_2-8$ decreases with the order towards 1 (it is $+1.03$ at 16 vertices). Together with the reduction, the item holds for every connected graph with at most 16 vertices.
 
 ## Exhaustive data
 
@@ -114,6 +114,7 @@ python3 tree_check.py 17              # mu_2 <= ceil(n/2) and item 5 on every tr
 python3 item3_steps.py 9              # the three steps of the proof of item 3, up to 9 vertices
 python3 item4_steps.py 9              # the five inequalities in the proof of item 4, up to 9 vertices
 python3 item6ii_cases.py              # the finite checks in the proof of item 6(ii); needs networkx
+python3 subcubic.py 16 4              # item 6(iii) on all graphs of maximum degree 3 up to 16 vertices, 4 processes
 ```
 
 `results_n6_to_10.txt` and `results_n11.txt` are the raw outputs behind the first table. Eigenvalues are computed in double precision; a violation is counted when a margin is below $-10^{-9}$, and an eigenvalue is treated as zero for the rank when its absolute value is below $10^{-7}$. The one violation found has margin $-0.0232$, far from that threshold.
