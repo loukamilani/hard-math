@@ -262,7 +262,7 @@ nice -n 10 ./verify_subquorum 8 > results_n8.txt   # about 15 CPU seconds
 * checks Theorem 1 and its set-level form (for $n \le 8$, every pair of domains $S$, $T$);
 * checks $\psi \ge 2$ for $n \ge 2$, $\beta_2 \le \psi$, and all inequalities of Theorem 4 (the fractional bound in exact integer arithmetic);
 * searches for certificates of types D, P, Q and checks that they exist exactly for the extremal graphs, that type D exists exactly when $\beta_2(G) + \beta_2(\overline{G}) = n + 2$, that every type-Q certificate meets in an induced $P_4$, and that the structural description of 2-independent and pivot sets agrees with the colouring definition on every subset;
-* checks Theorem 2 (the set of attained extremal pairs, the maximum product, and the family $K_a$ plus isolated vertices) and the small-$n$ bounds of Theorem 5;
+* checks Theorem 2 (the set of attained extremal pairs, the maximum product, and the family $K_a$ plus isolated vertices) and the bounds of Theorem 5 for small $n$;
 * checks the first-moment inequality of Theorem 5 numerically for $2 \le n \le 10^6$, and reports the three example graphs.
 
 The program prints `TOTAL FAILURES: 0` when every check passes. `results_n8.txt` is its output for $N = 8$.
@@ -278,7 +278,7 @@ The program prints `TOTAL FAILURES: 0` when every check passes. `results_n8.txt`
 ## Status
 
 * Not peer reviewed. The proofs are written proofs; none of the results here is formalised (only Blair's proofs of the $n+2$ bound and of the logarithmic order are).
-* Checked by computer: every statement of Theorems 1–4, and the small-$n$ part of Theorem 5, on all graphs of order at most $8$ (12,346 graphs at $n = 8$), with exact arithmetic; and the first-moment inequality of Theorem 5 numerically for $n \le 10^6$ (it is proved for all $n$ above).
+* Checked by computer: every statement of Theorems 1–4, and the part of Theorem 5 for small $n$, on all graphs of order at most $8$ (12,346 graphs at $n = 8$), with exact arithmetic; and the first-moment inequality of Theorem 5 numerically for $n \le 10^6$ (it is proved for all $n$ above).
 * An earlier, separate program (not included here) gave the same counts for $n \le 8$ and, for $n = 9$, $m(9) = 8$ and 21,354 extremal graphs among 274,668, with Theorem 3 holding; that $n = 9$ run has not been repeated with `verify_subquorum.c`.
 * Open: the leading constant of $m(n) / \log_2 n$ (between $1$ and $4$); the minimum of the product $\psi(G)\,\psi(\overline{G})$.
 * This note and the verification program were prepared with assistance from Claude (Anthropic). The proofs were checked line by line, and the statements were re-verified with an independently written program.
