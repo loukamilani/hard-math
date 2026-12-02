@@ -1,6 +1,6 @@
 # Checks and short proofs for a list of spectral graph conjectures
 
-Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test of items 1 to 5, 6(ii) and 6(iii) to all 1,006,700,565 connected graphs on 11 vertices, gives short self-contained proofs of six items on the list and a computer-assisted proof of a seventh, and derives three more from a theorem announced in 2026. Several items were also taken up by others within days of the paper; the section on prior work says which. [Paper](https://arxiv.org/abs/2611.03879)
+Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test of items 1 to 5, 6(ii) and 6(iii) to all 1,006,700,565 connected graphs on 11 vertices, gives short self-contained proofs of six items on the list and computer-assisted proofs of two more, and derives three more from a theorem announced in 2026. With these, every part of items 1 to 6 is settled; item 7, a well-known open conjecture, is not touched. Several items were also taken up by others within days of the paper; the section on prior work says which. [Paper](https://arxiv.org/abs/2611.03879)
 
 Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edges. $\lambda_1\geq\lambda_2\geq\dots$ are the adjacency eigenvalues, $\mu_1\geq\mu_2\geq\dots$ the Laplacian eigenvalues, $\mathrm{rk}$ the rank of the adjacency matrix, $\Delta$ the maximum degree, and $R=\sum_{uv\in E}(d_ud_v)^{-1/2}$ the Randić index.
 
@@ -16,7 +16,7 @@ Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edge
 | 5 | $\mu_2+\mathrm{rk}\leq 2m$ | **True.** Proof below. An outline was posted earlier by others |
 | 6(i) | $R^2\geq(m+1)/2$ | **True.** Proof below |
 | 6(ii) | $\mu_2^2\geq4\lambda_2+1$ | **True.** Proof below |
-| 6(iii) | $\mu_1^2\geq4\lambda_2+8$ | Open. No counterexample with at most 30 vertices; partial results below |
+| 6(iii) | $\mu_1^2\geq4\lambda_2+8$ | **True.** Computer-assisted proof below |
 | 6(iv), first half | $R\geq\tfrac23\sqrt m+\tfrac13$ | **True.** Proof below |
 | 6(iv), second half | $R\geq\tfrac32\sqrt{\mathrm{rk}}+1-\tfrac32\sqrt2$ | **True.** Computer-assisted proof below |
 | 7 | $R\geq\mathrm{rad}+\sqrt2-\tfrac32$ | Not examined. This is the Caporossi–Hansen conjecture |
@@ -117,17 +117,37 @@ $$R\geq r\,\psi(N)\geq r\,\psi(b^2)>\tfrac49b^2\,\psi(b^2)=\tfrac23\,4^{-1/3}\,b
 
 `rank_bound_selftest.py` checks a consequence of the lower bound, namely that $R$ is at least the smaller of the two extreme values of the right side, on every connected graph with at most 10 vertices, and confirms that the floating-point rank is unambiguous there: eigenvalues counted as zero are below $10^{-13}$ and the smallest one counted as nonzero is above $0.005$. The idea of sharing the Randić index among the edges of a matching comes from a paper of Akbari, Ghasemi Nezhad, Ghazizadeh, Haslegrave and Tohidi on the Randić index and the matching number; using a cover by edges and cycles of a nonsingular induced subgraph instead of a matching is what makes the bound strong enough here.
 
-**Partial results for item 6(iii).** This item is still open. What follows says where a counterexample would have to be. The item holds whenever $\Delta\geq4$, because $\mu_1\geq\Delta+1$ (Grone and Merris) and $\lambda_2\leq\Delta$, and $(\Delta+1)^2\geq4\Delta+8$ once $\Delta\geq4$.
+**Item 6(iii).** Equality holds for $K_2$. Like the previous item, the proof has a human part and a small computer part: the exhaustive run for graphs with at most 9 vertices, and three checks on a list of 23 graphs with 10 vertices.
+
+*Reductions.* The item holds whenever $\Delta\geq4$, because $\mu_1\geq\Delta+1$ (Grone and Merris) and $\lambda_2\leq\Delta$, and $(\Delta+1)^2\geq4\Delta+8$ once $\Delta\geq4$.
 
 Paths and cycles satisfy it too. For an even cycle $\mu_1=4$ and $\lambda_2<2$. For an odd cycle, with $c=\cos(\pi/n)$, we have $\mu_1=2+2c$ and $4\lambda_2+8=16c^2$, and $2+2c\geq4c$. For the path, $\mu_1=2+2\cos(\pi/n)$ and $\lambda_2=2\cos\frac{2\pi}{n+1}$, and the claim reduces to $\sqrt2\,\sin\frac{\pi}{2n+2}\geq\sin\frac{\pi}{2n}$. That is an equality for $n=2$, and for $n\geq3$ it holds because $\sin(tx)\leq t\sin x$ for $t\geq1$ and $(n+1)/n\leq\sqrt2$.
 
-So a counterexample would have maximum degree exactly 3. It would need $\lambda_2>2$, since $\mu_1\geq4$ when $\Delta=3$, and it would need $\mu_1^2<20$, since $\lambda_2<\lambda_1\leq3$. Three more facts narrow it down.
+So let $\Delta=3$. Then $\lambda_2<\lambda_1\leq3$, so the item holds if $\mu_1^2\geq20$. Graphs with at most 9 vertices are covered by the exhaustive run. What remains is the case
 
-1. *If $\lambda_2\geq2$ and $G$ has a bipartite subgraph $B$ with $\lambda_1(B)\geq\lambda_2(G)$, the item holds.* Indeed $\mu_1(G)\geq\mu_1(B)$. For a bipartite graph the Laplacian $D-A$ and the matrix $D+A$ are conjugate by a diagonal matrix of signs, so $\mu_1(B)$ is the largest eigenvalue of $D+A$. With $x$ the unit Perron vector of $B$ we get $x^{\mathsf T}Dx=\sum_{ij\in E}(x_i^2+x_j^2)\geq\sum_{ij\in E}2x_ix_j=\lambda_1(B)$, so $\mu_1(B)\geq2\lambda_1(B)$. Hence $\mu_1^2\geq4\lambda_2^2\geq4\lambda_2+8$, the last step because $(\lambda_2-2)(\lambda_2+1)\geq0$.
-2. *Let $x$ be an eigenvector for $\lambda_2$, and let $P$ and $Q$ be the sets of vertices where $x$ is positive and negative. Every connected component $C$ of the subgraphs induced on $P$ and on $Q$ has $\lambda_1(C)\geq\lambda_2$.* For a vertex $i$ of $P$, dropping the nonpositive terms gives $\lambda_2x_i=\sum_{j\sim i}x_j\leq\sum_{j\sim i,\,j\in P}x_j$. So the adjacency matrix of $C$ maps the positive vector $x_C$ to a vector that is at least $\lambda_2x_C$ in every entry, and the Collatz–Wielandt bound gives $\lambda_1(C)\geq\lambda_2$. Both $P$ and $Q$ are nonempty because $x$ is orthogonal to the Perron vector.
-3. By the first two facts, in a counterexample every such component is non-bipartite. So a counterexample contains two vertex-disjoint odd cycles. *Each has length 3 or 5.* Otherwise let $Z_1$ have length at least 7, and take a shortest path from $Z_1$ to the other cycle $Z_2$, starting at $u$ on $Z_1$. Three vertices of $Z_1$ on each side of $u$, and three vertices along the path continued around $Z_2$, form a spider with three legs of length three. Its largest Laplacian eigenvalue is $4.4812>\sqrt{20}$.
+$$\Delta=3,\qquad\mu_1<\sqrt{20},\qquad n\geq10.$$
 
-`subcubic_small_mu1.py` uses the condition $\mu_1^2<20$ to go much further than brute force. The connected graphs with maximum degree at most 3 and $\mu_1<\sqrt{20}$ form a class that is closed under deleting a vertex that leaves the graph connected, so the class can be generated one vertex at a time. It is small: 26,789 graphs with between 3 and 30 vertices. Every one of them satisfies the item, so **the item holds for every connected graph with at most 30 vertices** (for maximum degree 3 and $\mu_1<\sqrt{20}$ by this run, for maximum degree 3 and $\mu_1\geq\sqrt{20}$ because $\lambda_2<3$, and otherwise by the reduction). The smallest value of $\mu_1^2-4\lambda_2-8$ among graphs of maximum degree 3 is $1.00004$ at 30 vertices. It is attained by two triangles joined by a long path, a family along which $\lambda_2\to\sqrt5$ and $\mu_1\to2+\sqrt5$, so the value tends to exactly 1 and the margin does not close. In exploratory runs, every graph in the class that is not settled by the first fact consisted of two odd cycles of length 3 or 5 joined by a path, with single pendant vertices attached along the way. No script in this folder verifies that description; an independent check confirmed it up to 14 vertices. Proving that it holds for all orders, and proving the item on that family, would finish the item. The earlier brute-force script `subcubic.py` checks the same statement on all graphs of maximum degree at most 3 up to 16 vertices, as an independent confirmation.
+*The list.* Let $\mathcal C$ be the set of connected graphs on 10 vertices with maximum degree at most 3 and $\mu_1<\sqrt{20}$. Deleting vertices or edges does not increase $\mu_1$, so every connected induced subgraph of $G$ on 10 vertices belongs to $\mathcal C$. The list is short: of the 1,733 connected graphs on 10 vertices with maximum degree at most 3, only 23 have $\mu_1<\sqrt{20}$.
+
+Call the *type* of a vertex its degree together with the sorted list of the degrees of its neighbours. `item6iii_local.py` builds $\mathcal C$ and checks three facts, the last two in exact rational arithmetic.
+
+- (A) Every graph in $\mathcal C$ has radius at least 4.
+- (B) Every graph in $\mathcal C$ with a vertex of degree 3 has $\mu_1^2\geq17.9$. The smallest value of $\mu_1$ is $4.2357$, against $\sqrt{17.9}=4.2308$.
+- (C) There are positive weights $f(t)$, one for each of the 14 types $t$ that occur, such that every vertex $v$ of every graph in $\mathcal C$ satisfies $\sum_{u\sim v}f(\mathrm{type}(u))\leq\tfrac{99}{40}\,f(\mathrm{type}(v))$. The weights are listed in the script; 36 different local pictures occur, and the largest ratio is $1304/527\approx2.4744$.
+
+*Step 1: a ball of radius 3 has at most 9 vertices.* Suppose the ball around $v$ has at least 10. Take the first 10 vertices in breadth-first order from $v$. Each of them has its breadth-first parent among them, so they induce a connected subgraph in which every vertex is within distance 3 of $v$. That subgraph is in $\mathcal C$ and has radius at most 3, contradicting (A).
+
+*Step 2: $\lambda_1\leq99/40$.* Fix a vertex $v$. By Step 1 the ball of radius 3 around $v$ has at most 9 vertices, and since $G$ is connected with at least 10 vertices we can add neighbouring vertices one at a time to get a set $S$ of exactly 10 vertices that contains the ball and induces a connected subgraph $H$. Then $H$ is in $\mathcal C$. Every vertex within distance 2 of $v$ has all its neighbours in $S$, so it has the same degree in $H$ as in $G$. Therefore $v$ and each of its neighbours have the same type in $H$ as in $G$. Put $w_v=f(\mathrm{type}(v))$, with types taken in $G$. Applying (C) to $v$ in $H$ gives $\sum_{u\sim v}w_u\leq\tfrac{99}{40}w_v$. This holds at every vertex, so $Aw\leq\tfrac{99}{40}w$ entrywise with $w$ positive, and pairing with the Perron vector gives $\lambda_1\leq99/40$.
+
+*Step 3: $\mu_1^2\geq17.9$.* Take the first 10 vertices in breadth-first order from a vertex of degree 3. They include that vertex and its three neighbours, and they induce a connected subgraph, which is therefore a graph in $\mathcal C$ with a vertex of degree 3. By (B) and monotonicity, $\mu_1(G)^2\geq17.9$.
+
+*Conclusion.* For the remaining case,
+
+$$\mu_1^2\geq17.9=4\cdot\tfrac{99}{40}+8\geq4\lambda_1+8\geq4\lambda_2+8.$$
+
+So in this range the stronger inequality with $\lambda_1$ in place of $\lambda_2$ holds. The margin cannot be improved much: for two triangles joined by a long path, $\lambda_2\to\sqrt5$ and $\mu_1\to2+\sqrt5$, so $\mu_1^2-4\lambda_2-8\to1$.
+
+*Cross-checks.* `subcubic_small_mu1.py` generates every connected graph with maximum degree at most 3 and $\mu_1<\sqrt{20}$ one vertex at a time, which is possible because the class is closed under deleting a vertex that leaves the graph connected. `subcubic.py` checks the item by brute force on all graphs of maximum degree at most 3 up to 16 vertices. Neither is needed for the proof; both agree with it.
 
 ## Exhaustive data
 
@@ -178,13 +198,14 @@ python3 item3_steps.py 9              # the three steps of the proof of item 3, 
 python3 item4_steps.py 9              # the five inequalities in the proof of item 4, up to 9 vertices
 python3 item6ii_cases.py              # the finite checks in the proof of item 6(ii); needs networkx
 python3 subcubic.py 16 4              # item 6(iii) on all graphs of maximum degree 3 up to 16 vertices, 4 processes
-python3 subcubic_small_mu1.py 30      # item 6(iii) on all graphs of maximum degree 3 up to 30 vertices; needs nauty-labelg
+python3 item6iii_local.py             # the three checks in the proof of item 6(iii); needs networkx
+python3 subcubic_small_mu1.py 30      # cross-check of item 6(iii) up to 30 vertices; needs nauty-labelg
 python3 rank_bound_scan.py 295        # the arithmetic in the proof of item 6(iv), second half
 python3 rank_bound_selftest.py 10     # the lower bound of that proof on every graph up to 10 vertices
 python3 anneal_rank_randic.py 11 12 14 16 20 26   # heuristic search for item 6(iv), second half
 ```
 
-`results_n6_to_10.txt` and `results_n11.txt` are the raw outputs behind the first table. Eigenvalues are computed in double precision; a violation is counted when a margin is below $-10^{-9}$, and an eigenvalue is treated as zero for the rank when its absolute value is below $10^{-7}$. The one violation found has margin $-0.0232$, far from that threshold.
+`results_n2_to_5.txt`, `results_n6_to_10.txt` and `results_n11.txt` are the raw outputs behind the first table and the orders below it. Eigenvalues are computed in double precision; a violation is counted when a margin is below $-10^{-9}$, and an eigenvalue is treated as zero for the rank when its absolute value is below $10^{-7}$. The one violation found has margin $-0.0232$, far from that threshold.
 
 ## Prior work
 
@@ -195,7 +216,7 @@ The paper appeared in early November 2026 and several items were taken up in pub
 - **Item 4.** Proved earlier in the issue tracker of `the-omega-institute/trureturing` (issue 26532, opened 4 November 2026 and closed 13 November citing a Lean formalisation). Its outline uses the same three ingredients in a slightly different form.
 - **Item 5.** A proof outline by reduction to trees was posted in the same tracker (issue 26564, 4 November 2026). The issue was still open when we read it.
 - **Items 6(i) and 6(iv), first half.** Issue 29416 of the same tracker records these two as covered and lists 6(ii), 6(iii) and the second half of 6(iv) as unresolved.
-- **Items 1, 1a, 1b, 6(ii) and 6(iv), second half.** We found no earlier proof. Issue 26398 of the same tracker took up item 1 and was closed without a result. This describes our search, not the literature.
+- **Items 1, 1a, 1b, 6(ii), 6(iii) and 6(iv), second half.** We found no earlier proof. Issue 26398 of the same tracker took up item 1 and was closed without a result. This describes our search, not the literature.
 
 ## References
 
@@ -211,4 +232,4 @@ The paper appeared in early November 2026 and several items were taken up in pub
 
 ## Status
 
-Nothing here has been peer reviewed. The proofs are short enough to check by hand, and each has had one independent read-through that found no failing step and reproduced the computations up to 8 or 9 vertices. Only the proofs of item 6(ii) and of the second half of item 6(iv), and the derivation of items 1, 1a and 1b, appear to be new, and even that rests on a search that may have missed something. The proof of the second half of item 6(iv) depends on two computations, the exhaustive run to 10 vertices and the arithmetic scan, both of which the scripts here reproduce. The 30-vertex figure for item 6(iii) is provisional: it comes from an exploratory run, and the run with the script in this folder had reached 27 vertices when this was written. The note and scripts were prepared with assistance from Claude.
+Nothing here has been peer reviewed. The proofs are short enough to check by hand. The proofs other than that of item 6(iii) have each had one independent read-through, which found no failing step and reproduced the computations up to 8 or 9 vertices; the proof of item 6(iii) is the newest and its three finite checks have been run with two independently written programs. Only the proofs of items 6(ii), 6(iii) and the second half of 6(iv), and the derivation of items 1, 1a and 1b, appear to be new, and even that rests on a search that may have missed something. The proofs of item 6(iii) and of the second half of item 6(iv) depend on computations that the scripts here reproduce: the exhaustive runs to 9 and 10 vertices, the arithmetic scan, and the checks on the 23 graphs. The note and scripts were prepared with assistance from Claude.
