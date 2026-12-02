@@ -1,0 +1,9 @@
+subcubic n=14:
+graphs 262044  violations 0 (static dominates 0, incomparable 0)  equal laws 172
+subcubic n=15:
+VIOLATION N???C@?G?_@?p?K_@I? (laws incomparable)
+VIOLATION N???C@?G?_P?X?CgWO? (static model dominates)
+VIOLATION N???C@?G?_P?X?CgWC? (static model dominates)
+graphs 1016740  violations 3 (static dominates 2, incomparable 1)  equal laws 260
+subcubic n=16:
+graphs 4101318  violations 0 (static dominates 0, incomparable 0)  equal laws 399

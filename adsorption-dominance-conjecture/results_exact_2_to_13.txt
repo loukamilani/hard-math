@@ -1,0 +1,24 @@
+subcubic n=2:
+graphs 1  violations 0 (static dominates 0, incomparable 0)  equal laws 1
+subcubic n=3:
+graphs 2  violations 0 (static dominates 0, incomparable 0)  equal laws 1
+subcubic n=4:
+graphs 6  violations 0 (static dominates 0, incomparable 0)  equal laws 3
+subcubic n=5:
+graphs 10  violations 0 (static dominates 0, incomparable 0)  equal laws 5
+subcubic n=6:
+graphs 29  violations 0 (static dominates 0, incomparable 0)  equal laws 9
+subcubic n=7:
+graphs 64  violations 0 (static dominates 0, incomparable 0)  equal laws 9
+subcubic n=8:
+graphs 194  violations 0 (static dominates 0, incomparable 0)  equal laws 22
+subcubic n=9:
+graphs 531  violations 0 (static dominates 0, incomparable 0)  equal laws 23
+subcubic n=10:
+graphs 1733  violations 0 (static dominates 0, incomparable 0)  equal laws 46
+subcubic n=11:
+graphs 5524  violations 0 (static dominates 0, incomparable 0)  equal laws 47
+subcubic n=12:
+graphs 19430  violations 0 (static dominates 0, incomparable 0)  equal laws 80
+subcubic n=13:
+graphs 69322  violations 0 (static dominates 0, incomparable 0)  equal laws 115

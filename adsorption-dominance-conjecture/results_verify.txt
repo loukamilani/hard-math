@@ -1,0 +1,10 @@
+tree: 15 vertices, 14 edges, maximum degree 3, 55 maximal independent sets
+   k=6:  P(N_stat<=k) = 1/55   P(N_seq<=k) = 64/3375   <-- the conjectured inequality fails
+   k=7:  P(N_stat<=k) = 51/55   P(N_seq<=k) = 8185211/10135125
+   k=8:  P(N_stat<=k) = 1   P(N_seq<=k) = 1
+unicyclic, 5-cycle: 15 vertices, 15 edges, maximum degree 3, 55 maximal independent sets
+   k=6:  P(N_stat<=k) = 1/55   P(N_seq<=k) = 64/3375   <-- the conjectured inequality fails
+   k=7:  P(N_stat<=k) = 1   P(N_seq<=k) = 1
+unicyclic, triangle: 15 vertices, 15 edges, maximum degree 3, 55 maximal independent sets
+   k=6:  P(N_stat<=k) = 1/55   P(N_seq<=k) = 64/3375   <-- the conjectured inequality fails
+   k=7:  P(N_stat<=k) = 1   P(N_seq<=k) = 1
