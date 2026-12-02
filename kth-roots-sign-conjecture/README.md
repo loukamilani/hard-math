@@ -32,7 +32,7 @@ Why it matters there: by the paper's Theorem 1.1, for even $k$ a permutation wit
 
 ### 3.1 Notation
 
-Let $p$ be a prime. Write $v_p$ for the $p$-adic valuation (with $v_p(0)=\infty$) and $\mathbb Z_{(p)}$ for the ring of rationals whose denominator is prime to $p$. For rationals $x,y$ and an integer $t$ (possibly negative), "$x\equiv y \bmod p^{t}\mathbb Z_{(p)}$" means $v_p(x-y)\ge t$.
+Let $p$ be a prime. Write $v_p$ for the $p$-adic valuation (with $v_p(0)=\infty$) and $\mathbb Z_{(p)}$ for the ring of rationals whose denominator is prime to $p$. For rationals $x,y$ and an integer $t$, possibly negative, we write $x\equiv y \bmod p^{t}\mathbb Z_{(p)}$ when $v_p(x-y)\ge t$.
 
 All power series are formal. For $F\in 1+x\mathbb Q[[x]]$ and $\alpha\in\mathbb Q$ put $F^{\alpha}=\exp(\alpha\log F)$. The binomial series identity gives
 
@@ -273,7 +273,7 @@ Consequences.
 - If $c\ge8$ and $c\equiv2 \bmod 3$, take $g=3$. A suitable $p\ge5$ exists unless $c-4$ and $c-3$ are both of the form $2^a3^b$. The only such consecutive pairs are $(1,2)$, $(2,3)$, $(3,4)$ and $(8,9)$ (Rivera, Section 4). The last gives $c=12\not\equiv 2 \bmod 3$.
 - If $c\ge8$, $c\ne10$ and $c\equiv2$ or $3 \bmod 4$, take $g=4$. A suitable $p$ exists unless $c-4$ has no prime factor above $3$ and $c-5$ has none above $5$. By Størmer's theorem the consecutive pairs of $5$-smooth numbers are $(n,n+1)$ with $n\in\lbrace 1,2,3,4,5,8,9,15,24,80\rbrace$ (D. H. Lehmer, Illinois J. Math. 8 (1964); also checked below $10^7$ by `verify.py`). The only resulting $c\ge8$ in these classes is $c=10$.
 
-So, among all $c\le10^7$, the implication "$k$ even and $c(c-1)\mid k$ imply $T_k(c)=0$" holds exactly for $c\in\lbrace 2,\dots,7,9,10\rbrace$. It fails for every $c\ge8$ with $c\equiv 2 \bmod 3$, and for every $c\ge 11$ with $c\equiv2,3 \bmod 4$. For larger $c$ the question remains open only in the classes $c\equiv0,1,4,9 \bmod 12$. This is the open question `SignedRootSufficiencyExactSet` of the truth-mines repository, which proves the two failures $c=8$ and $c=11$.
+So, among all $c\le10^7$, the implication that $k$ even and $c(c-1)\mid k$ imply $T_k(c)=0$ holds exactly for $c\in\lbrace 2,\dots,7,9,10\rbrace$. It fails for every $c\ge8$ with $c\equiv 2 \bmod 3$, and for every $c\ge 11$ with $c\equiv2,3 \bmod 4$. For larger $c$ the question remains open only in the classes $c\equiv0,1,4,9 \bmod 12$. This is the open question `SignedRootSufficiencyExactSet` of the truth-mines repository, which proves the two failures $c=8$ and $c=11$.
 
 **Proposition 6 (the last remark of Rivera's Section 6).** Rivera's Theorem 1.9 concerns $m=2^r$ and the proportion $p^A_m(n)$ of $m$-th powers in the alternating group $A_n$. He remarks that numerically, for $m\in\lbrace 2,4,8\rbrace$ and $2j+1\le21$, the equality $p^A_m(2j)=p^A_m(2j+1)$ fails for every $j>m$. We prove the following. Let $m=2^r$ with $1\le r\le16$. Then $p^A_m(2j)\ne p^A_m(2j+1)$ for every $j>m$.
 
@@ -344,7 +344,7 @@ The output of the second command is in `results.txt`. The program prints one lin
 - Theorem 2 in integer form at all primes $p\le31$ for $k\le3000$ and $c\le60$ (1417421 cases), and in rational form on a sample.
 - Lemmas 1, 2 and 3 as identities of truncated power series up to degree 48, for 40 values of $k$ and $p\in\lbrace 2,3,5,7\rbrace$. This includes the product formula (3). It also checks that the blocks of the non-divisors of $k$ in Kallat's sense are exactly the $qQ_S$, all of depth $e$.
 - Proposition 3 for $k\le3000$; Conjecture 7 in the ranges above.
-- Proposition 5: the construction for $8\le c\le60$ (computing $T_k(c)$), the value at $c=16$, the certificate search, and the two infinite families.
+- Proposition 5: the construction for $8\le c\le60$, computing $T_k(c)$ directly; the value at $c=16$; the certificate search; and the two infinite families.
 - Proposition 6: the differences for $m\in\lbrace 2,4,8\rbrace$ and $2j+1\le61$ from exact series, and the formula for $v_2(D_N)$ for $m\le32$ and $N\le22$. It checks Rivera's Theorem 1.9 by brute force for $n\le8$. It also computes $\omega_i$ for odd $i\le131073$ in $\mathbb Z/2^{64}$ (numpy).
 
 ## 6. Prior work and context
