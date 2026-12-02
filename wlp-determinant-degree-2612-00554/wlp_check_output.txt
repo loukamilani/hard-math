@@ -1,0 +1,5 @@
+Example 2.5, (K,L,a3) = (4,7,2): degree 43 (paper: 43)
+(K,L,a3)=(5,10,5) eps=0: degree 83, conjectured 82; det at t=-K: -1, Theorem 3.1 gives -1
+(K,L,a3)=(5,10,5) eps=1: degree 83, conjectured 82; det at t=-K: 1, Theorem 3.1 gives 1
+(K,L,a3)=(8,15,6) eps=0: degree 193, conjectured 191; det at t=-K: -8, Theorem 3.1 gives -8
+(K,L,a3)=(8,15,6) eps=1: degree 193, conjectured 191; det at t=-K: -8, Theorem 3.1 gives -8

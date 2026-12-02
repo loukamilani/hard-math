@@ -1,0 +1,6 @@
+(K,L,a3)=(4,7,2) i.e. (a1,a2,a3)=(8,11,2), eps=0: |det system (6)| = |det A(t)| at 68 values of t: True; degree from system (6) samples: 43 (conjectured 43)
+(K,L,a3)=(4,7,2) i.e. (a1,a2,a3)=(8,11,2), eps=1: |det system (6)| = |det A(t)| at 68 values of t: True; degree from system (6) samples: 43 (conjectured 43)
+(K,L,a3)=(5,10,5) i.e. (a1,a2,a3)=(10,15,5), eps=0: |det system (6)| = |det A(t)| at 107 values of t: True; degree from system (6) samples: 83 (conjectured 82)
+(K,L,a3)=(5,10,5) i.e. (a1,a2,a3)=(10,15,5), eps=1: |det system (6)| = |det A(t)| at 107 values of t: True; degree from system (6) samples: 83 (conjectured 82)
+(K,L,a3)=(8,15,6) i.e. (a1,a2,a3)=(16,23,6), eps=0: |det system (6)| = |det A(t)| at 216 values of t: True; degree from system (6) samples: 193 (conjectured 191)
+(K,L,a3)=(8,15,6) i.e. (a1,a2,a3)=(16,23,6), eps=1: |det system (6)| = |det A(t)| at 216 values of t: True; degree from system (6) samples: 193 (conjectured 191)

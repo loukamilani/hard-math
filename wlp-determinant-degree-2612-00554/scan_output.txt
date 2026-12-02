@@ -1,0 +1,38 @@
+FAIL (K,L,a3)=(5,10,5): degree eps0=83 eps1=83, conjectured 82
+FAIL (K,L,a3)=(6,12,5): degree eps0=122 eps1=122, conjectured 121
+FAIL (K,L,a3)=(6,12,6): degree eps0=120 eps1=120, conjectured 117
+FAIL (K,L,a3)=(7,13,6): degree eps0=143 eps1=143, conjectured 141
+FAIL (K,L,a3)=(7,14,5): degree eps0=169 eps1=169, conjectured 168
+FAIL (K,L,a3)=(7,14,6): degree eps0=166 eps1=166, conjectured 163
+FAIL (K,L,a3)=(7,14,7): degree eps0=163 eps1=163, conjectured 158
+FAIL (K,L,a3)=(8,14,6): degree eps0=168 eps1=168, conjectured 167
+FAIL (K,L,a3)=(8,15,6): degree eps0=193 eps1=193, conjectured 191
+FAIL (K,L,a3)=(8,15,7): degree eps0=190 eps1=190, conjectured 186
+FAIL (K,L,a3)=(8,16,5): degree eps0=224 eps1=224, conjectured 223
+FAIL (K,L,a3)=(8,16,6): degree eps0=220 eps1=220, conjectured 217
+FAIL (K,L,a3)=(8,16,7): degree eps0=216 eps1=216, conjectured 211
+FAIL (K,L,a3)=(8,16,8): degree eps0=213 eps1=213, conjectured 205
+FAIL (K,L,a3)=(9,16,6): degree eps0=222 eps1=222, conjectured 221
+FAIL (K,L,a3)=(9,16,7): degree eps0=219 eps1=219, conjectured 216
+FAIL (K,L,a3)=(9,17,6): degree eps0=251 eps1=251, conjectured 249
+FAIL (K,L,a3)=(9,17,7): degree eps0=247 eps1=247, conjectured 243
+FAIL (K,L,a3)=(9,17,8): degree eps0=243 eps1=243, conjectured 237
+FAIL (K,L,a3)=(10,17,7): degree eps0=250 eps1=250, conjectured 248
+FAIL (K,L,a3)=(9,18,5): degree eps0=287 eps1=287, conjectured 286
+FAIL (K,L,a3)=(9,18,6): degree eps0=282 eps1=282, conjectured 279
+FAIL (K,L,a3)=(9,18,7): degree eps0=277 eps1=277, conjectured 272
+FAIL (K,L,a3)=(9,18,8): degree eps0=273 eps1=273, conjectured 265
+FAIL (K,L,a3)=(9,18,9): degree eps0=270 eps1=270, conjectured 258
+FAIL (K,L,a3)=(10,18,6): degree eps0=284 eps1=284, conjectured 283
+FAIL (K,L,a3)=(10,18,7): degree eps0=280 eps1=280, conjectured 277
+FAIL (K,L,a3)=(10,18,8): degree eps0=276 eps1=276, conjectured 271
+FAIL (K,L,a3)=(11,18,7): degree eps0=283 eps1=283, conjectured 282
+FAIL (K,L,a3)=(10,19,6): degree eps0=317 eps1=317, conjectured 315
+FAIL (K,L,a3)=(10,19,7): degree eps0=312 eps1=312, conjectured 308
+FAIL (K,L,a3)=(10,19,8): degree eps0=307 eps1=307, conjectured 301
+FAIL (K,L,a3)=(10,19,9): degree eps0=304 eps1=304, conjectured 294
+FAIL (K,L,a3)=(11,19,7): degree eps0=315 eps1=315, conjectured 313
+FAIL (K,L,a3)=(11,19,8): degree eps0=311 eps1=311, conjectured 307
+scan L <= 19: 330 triples satisfying (12); 35 counterexamples; smallest L with a failure: 10; eps=0 and eps=1 degrees agree in 330/330; corrected formula fits 330/330
+outside (12): (K,L,a3)=(1,3,1) eps=0: det identically zero: True
+outside (12): (K,L,a3)=(2,5,1) eps=0: det identically zero: True
