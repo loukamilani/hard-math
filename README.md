@@ -7,3 +7,4 @@ Worked examples, counterexamples, and small computational checks for hard math p
 - [Random sequential adsorption vs. uniform jammed configurations](adsorption-dominance-conjecture/) — the degree-3 dominance conjecture of arXiv:2611.14718 fails first at 15 vertices; exact exhaustive search up to 16 vertices.
 - [Sub-quorum colourings of a graph and its complement](sub-quorum-colourings/) — a short proof of the n + 2 bound of arXiv:2609.25128 (first proved by Derek Blair), the graphs attaining it, and further bounds.
 - [Domination in token graphs of stars](token-graphs-of-stars/) — Conjecture 7.2 of arXiv:2611.11191 is already a theorem of Kalinowski and Leck; a shorter proof, and an independent dominating set for 4-token graphs with the constant 17/27.
+- [Four OEIS conjectures on A386381 and the Euler zigzag numbers](oeis-a386381-zigzag/) — proofs of the A402435 valuation formula, Kurkov's two divisibility conjectures and Luschny's A060818 divisibility.

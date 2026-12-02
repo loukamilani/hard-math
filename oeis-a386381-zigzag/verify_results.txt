@@ -1,0 +1,119 @@
+verify.py  (python 3.13.18)
+ranges: a(n) n<=1500; E(n) n<=6100; quick=False
+
+==============================================================================
+0. The sequences, recomputed from their definitions
+==============================================================================
+       A386363/A386381 up to n = 1500 computed in 5.2 s
+       A000111 up to n = 6100 computed in 100.0 s (E(6100) has 63939 bits)
+[ok] A386363 rows 0..9 agree with the OEIS data (55 terms)
+[ok] A386381(0..20) agrees with the OEIS data
+[ok] A000111(0..21) agrees with the OEIS data
+[ok] A060818(0..34) = 2^(n - s(n)) agrees with the OEIS data
+[ok] A402435 program reproduces the 88 OEIS terms
+[ok] E(n) satisfies cos(x)*EGF = 1 + sin(x) coefficientwise, n <= 1200 (definition e.g.f. sec x + tan x)
+[ok] 2 E(n+1) = sum_k binom(n,k) E(k) E(n-k), 1 <= n < 400 (y' = (1+y^2)/2)
+[ok] A402436 rows 0..8 (from its definition) agree with the OEIS data
+[ok] b386381.txt: all 265 of 265 b-file terms agree
+[ok] b000111.txt: all 486 of 486 b-file terms agree
+[ok] b386363.txt: 11476 of 11476 b-file terms agree
+[ok] b060818.txt: all 201 b-file terms agree
+
+==============================================================================
+1. Lemma 0 (reduction to a Seidel-Entringer triangle; convolution)
+==============================================================================
+[ok] T(m+1,0) = 0 and T(m+2,m+2) = T(m+2,m+1) for 0 <= m <= 148
+[ok] Q(m,j) = T(m+2,j+1)/m! satisfies Q(m,j) = Q(m,j-1) + Q(m-1,m-j), Q(m,0) = a(m+1)/m!, Q(m,m) = a(m+2)/m!  (m <= 148, 11026 relations)
+[ok] boustrophedon theorem: right edge = binomial convolution of the left edge with E (25 random rational left edges, rows <= 45)
+[ok] a(n+2) = sum_j binom(n,j)^2 j! E(j) a(n+1-j) for 0 <= n < 300
+[ok] row sums of A402436: sum_k T(n,k) = A386381(n+1), 1 <= n < 120
+
+==============================================================================
+2. Theorem 2 and Conjecture 1 of A386381
+==============================================================================
+[ok] binom(n,j)(n)_j - binom(r,j)(r)_j = [binom(n,j)+binom(r,j)]*[(n)_j-(r)_j] (0 <= n,r <= 45, j < 50; 105800 cases)
+[ok] binom(n,j)^2 j! == binom(r,j)^2 j! (mod d) for n == r (mod d): d <= 60, n = r + qd, q <= 3, all j <= n (556320 cases)
+[ok] Theorem 2: a(dq+1+s) == a(d+1)^q a(1+s) (mod d), all d <= 749, 0 <= s <= d, indices <= 1500 (1133940 congruences)
+[ok] Conjecture 1: d | a(k) => d | a(k+md), all d <= 300, all k >= 0, k+md <= 1500 (2209 first zeros, 36878 later terms checked)
+[ok] 'In particular': a(k) | a(k + m a(k)) for all k with a(k) <= 1500 (k <= 6; 5460 instances)
+[ok] converse of Conjecture 1 holds for k >= 1 whenever gcd(a(d+1), d) = 1 (120 such d <= 300, indices <= 1500)
+       d <= 300 for which the converse visibly fails in this range (28 values): [2, 4, 5, 8, 10, 16, 20, 25, 32, 35, 40, 50] ...
+       primes p < 1500 with p | a(p+1) (where the converse can fail): [2, 5]
+[ok] converse fails for d = 2, k = 1: a(1) = 1, a(3) = 2
+[ok] a(6) = 640 and 5 | a(n) for all 6 <= n <= 1500 (converse fails for d = 5, k = 1)
+[ok] the multiplicative form fails at k = 0 (d = 2): a(2) = 1 is not == a(3) a(0) = 2 (mod 2)
+
+==============================================================================
+3. Theorem 3, Lemma 3' and Conjecture 2 (zigzag numbers)
+==============================================================================
+[ok] A_n(i), A_n(-i) lie in Z[i][1/2] for n <= 40
+[ok] A_n(c) = sum_r r! S(n,r) c^r ((1+c)/2)^(r+1), n <= 40
+[ok] E(n) = 2 i^(n+1) A_n(-i) and A_n(i) = (-1)^(n+1) A_n(-i), 1 <= n <= 40; constant term -i + 2i A_0(-i) = 1
+[ok] distribution relation: A_n(c) = sum_k binom(n,k) M^k A_k(c^M) sum_{j<M} c^j j^(n-k) (M in 3,5,7,9,15,25,27; n <= 16; 238 cases)
+[ok] A*_n = A_n(c) - p^n A_n(c^p) = sum_k binom(n,k) M^k A_k(c^M) S_(n-k) exactly (8 prime powers M <= 27, n <= 16; 272 cases)
+[ok] explicit formula for (1 - eps p^n) E(n) mod p^e Z[i], odd prime powers <= 300, 0 <= n <= 60 (4331 cases)
+[ok] Theorem 3: (1 - eps p^n')E(n') == chi^m (1 - eps p^n)E(n) (mod p^e), eps = chi^(n+1), chi = (-1)^((p-1)/2): all 455 odd prime powers <= 3000, m = 1 and every n >= 0 with n' <= 6100 (2161303 congruences), plus m = 2,3,5 for n <= 200 (199013)
+[ok] p^e | E(n) <=> p^e | E(n + phi(p^e)) for all those (p^e, n), n >= 1
+[ok] p == 1 (mod 4): p^e | E(m phi(p^e)) for m >= 1 (5364 instances); so the converse of Conjecture 2 fails at k = 0
+       (Theorem 3 block took 51.1 s)
+[ok] Lemma 3': E(2j) odd and v2(E(k)) = k - v2(k+1) for odd k, all indices <= 6100
+[ok] Conjecture 2: d | E(k) => d | E(k + m phi(d)), all 3 <= d <= 500, all k >= 0, indices <= 2400 (625 first zeros, 17141 later terms checked)
+[ok] for odd d the converse holds for k >= 1: d | E(k) <=> d | E(k + m phi(d)) (odd 3 <= d <= 500, indices 1..2400, 50700 residue classes)
+[ok] Conjecture 2 for all 465 prime powers 2 < p^e <= 3000 (p = 2 included), indices <= 6100 (2707 first zeros, 45875 later terms checked)
+[ok] 'In particular': E(k) | E(k + m phi(E(k))) for k = 0..11, k != 3, indices <= 6100 (20736 instances; nontrivial ones exist for k = 4..9)
+[ok] the exception k = 3: E(3) = 2, phi(2) = 1, E(4) = 5 is odd
+[ok] converse fails: 4 | E(5) but not E(3) (phi(4) = 2); 5 | E(4) but not E(0) (phi(5) = 4)
+       (Conjecture 2 block took 43.4 s)
+
+==============================================================================
+4. Theorem A: 2-adic valuation of A386381 (A402435; divisibility by A060818)
+==============================================================================
+[ok] recurrence (S) for 0 <= n < 250
+[ok] collected form a(n+3) = sum_i Omega(n,i) a(n+1-2i), Omega(n,i) integers, 0 <= n < 250
+[ok] explicit formulas for omega_0..omega_3 (N <= 125)
+[ok] omega_i(N) is an integer for all 0 <= i < N <= 125
+[ok] v2(omega_i) >= 2i - 2 - s(i) - max(1, v2(i+1)) for i >= 2 (N <= 125; minimal slack 0)
+[ok] omega_i(N) == 0 (mod 16) for all i >= 4 (N <= 125)
+[ok] the bound equals 0,0,4,5,7,6 for i = 2..7 and is >= 4 for 4 <= i < 5000
+[ok] v2(E(2i+1)) = 2i - v2(i+1), v2(2i E(2i-1)) = 2i - 1, v2((2i)!) = 2i - s(i), i < 400
+[ok] binom(n+32,r) == binom(n,r) (mod 8) for r <= 7, n < 1200; 8 | binom(32,l), 1 <= l <= 7
+[ok] omega_i(N+16) == omega_i(N) (mod 16) for i <= 3, 1 <= N <= 64
+
+       the 16-row table (omega_i from N = r + 16; all values mod 16)
+       N mod 16 | w0 w1 w2 w3 | b(N) b(N-1) b(N-2) b(N-3) | sum | b(N+1)
+              0 |  0 12 15  3 |   15     12     10      9 |   1 |    1
+              1 |  2  0  0  0 |    1     15     12     10 |   2 |    2
+              2 |  4  0  0  0 |    2      1     15     12 |   8 |    8
+              3 | 14  4 15  0 |    8      2      1     15 |   7 |    7
+              4 |  8 12  7  3 |    7      8      2      1 |   9 |    9
+              5 | 10  0 12  0 |    9      7      8      2 |  10 |   10
+              6 | 12  0 12 12 |   10      9      7      8 |  12 |   12
+              7 |  6  4 15  0 |   12     10      9      7 |   7 |    7
+              8 |  0 12  7 11 |    7     12     10      9 |   9 |    9
+              9 |  2  0  0  0 |    9      7     12     10 |   2 |    2
+             10 |  4  0  0  0 |    2      9      7     12 |   8 |    8
+             11 | 14  4  7  0 |    8      2      9      7 |   7 |    7
+             12 |  8 12 15 11 |    7      8      2      9 |   9 |    9
+             13 | 10  0 12  0 |    9      7      8      2 |  10 |   10
+             14 | 12  0 12 12 |   10      9      7      8 |  12 |   12
+             15 |  6  4  7  0 |   12     10      9      7 |  15 |   15
+
+[ok] 16-row table closes: beta(N+1) == sum_{i<=3} omega_i(N) beta(N-i) (mod 16) for every N mod 16
+[ok] base cases B_1..B_4 = 1, 2, 40, 4135 == 1, 2, 8, 7 (mod 16)
+[ok] B_N = a(2N)/4^(N-1) is an integer and == beta(N mod 16) (mod 16), 1 <= N <= 750
+[ok] B_(N+1) = sum_i omega_i(N) B_(N-i), and the 4-term truncation mod 16, 4 <= N <= 125
+       observation (not proved): B_(N+2^k) == B_N (mod 2^k): k=2: True (N <= 746); k=3: True (N <= 742); k=4: True (N <= 734); k=5: True (N <= 718); k=6: True (N <= 686); k=7: True (N <= 622); k=8: True (N <= 494); k=9: True (N <= 238)
+[ok] identity (O) for 0 <= N <= 200
+[ok] in (O): the first term for j = N is (2N)!, every other term has v2 >= 2N - s(N) + 1 (N <= 200, 20301 pairs (N,j))
+[ok] the digit-sum identities and inequalities used in Step 3 (N <= 200)
+[ok] Theorem A: v2(a(2N+1)) = v2((2N)!) = 2N - s(N), all 2N+1 <= 1500
+[ok] Theorem A: v2(a(2N)) = 2N - 2 + rho(N), all 2 <= 2N <= 1500
+[ok] A402435(n) = n + 1 - v2(A386381(n)) for all 0 <= n <= 1500
+[ok] the program of A402435 equals 1 + s(n) (n odd), 3 - rho(n/2) (n even), 1 <= n < 10^5
+[ok] A060818(n) divides 2*A386381(n) for all 0 <= n <= 1500
+[ok] v2(2 a(n)) = n - s(n) exactly when n = 2 or n = 2^k with k >= 3 (n <= 1500): [2, 8, 16, 32, 64, 128, 256, 512, 1024]
+[ok] operator identity (D theta)^2 U = x D theta U + 2(theta+1)U + tan x [(2 theta+3) D theta U - x U] modulo D theta U = y U (sympy 1.14.0)
+
+==============================================================================
+RESULT: all checks passed
+total time 229.1 s
