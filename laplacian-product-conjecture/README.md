@@ -260,7 +260,7 @@ For $i < j$, the pair $w_ {i}w_ {j}$ is an edge exactly when $w_ {i}$ has type D
 
 Look at $w_ {1}, \dots, w_ {2k-1}$, which come before $w_ {n-1}$. Suppose at most $k - 1$ of them have type I. Then each of the at least $k$ vertices of type D among them has $I_ {j} \le k - 1$, so $p \ge k$. Otherwise at most $k - 1$ of them have type D. Then each of the at least $k$ vertices of type I among them has $D_ {j} \le k - 1$, so $q \ge k$. $\square$
 
-`verify_exact.py` checks all $16383$ threshold graphs with $n \le 14$ exactly. For each one it confirms Merris's theorem (the characteristic polynomial equals $\prod_ {i}(x - d^{\ast}_ {i})$) and the inequality for every $k \le 3n/4$.
+`verify_exact.py` checks all $16383$ threshold graphs with $n \le 14$ exactly. For each one it confirms Merris's theorem , namely that the characteristic polynomial equals $`\prod_{i}(x - d^{\ast}_{i})`$, and the inequality for every $k \le 3n/4$.
 
 ## 8. Complete multipartite graphs
 
