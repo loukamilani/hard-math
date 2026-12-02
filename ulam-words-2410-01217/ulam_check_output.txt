@@ -1,0 +1,2 @@
+number of Ulam words of length 1..12: [2, 2, 4, 8, 12, 26, 36, 98, 124, 274, 512, 1018]
+conjecture checked for k = 1..5, a, b >= 1, n <= 140; failures: [] 0

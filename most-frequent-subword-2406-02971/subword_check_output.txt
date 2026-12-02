@@ -1,0 +1,13 @@
+w=0123012301 (n=10): max occ 7 by ['012301']; best short (len <= 5) 6; counterexample: True
+   max occurrences by subword length: [1, 3, 6, 4, 5, 6, 7, 1, 1, 1, 1]
+w=01010001110101 (n=14): max occ 144 by ['01001101']; best short (len <= 7) 136; counterexample: True
+   max occurrences by subword length: [1, 7, 31, 67, 111, 123, 136, 130, 144, 72, 36, 18, 9, 3, 1]
+w=01110101010001 (n=14): max occ 147 by ['01101001']; best short (len <= 7) 144; counterexample: True
+   max occurrences by subword length: [1, 7, 30, 64, 114, 129, 144, 144, 147, 86, 63, 27, 11, 3, 1]
+second method (subsequence DP): occ(0123012301, 012301) = 7 ; occ(01010001110101, 01001101) = 144 ; occ(01010001110101, 010101) = 136
+w=01010001110101 (n=14): max occ 144 by ['01001101']; best short (len <= 7) 136; counterexample: True
+   max occurrences by subword length: [1, 7, 31, 67, 111, 123, 136, 130, 144, 72, 36, 18, 9, 3, 1]
+w=010100000111110101 (n=18): max occ 1600 by ['0100011101']; best short (len <= 9) 1400; counterexample: True
+   max occurrences by subword length: [1, 9, 55, 170, 455, 756, 1225, 1225, 1400, 1400, 1600, 1000, 625, 250, 125, 50, 25, 5, 1]
+w=0101000000011111110101 (n=22): max occ 19600 by ['010000111101']; best short (len <= 11) 17640; counterexample: True
+   max occurrences by subword length: [1, 11, 87, 353, 1314, 3060, 7056, 10584, 15876, 15876, 17640, 17640, 19600, 13720, 9604, 4116, 2058, 882, 441, 147, 49, 7, 1]

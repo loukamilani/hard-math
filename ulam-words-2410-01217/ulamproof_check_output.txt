@@ -1,0 +1,3 @@
+two-run and one-run formulas OK
+lemma OK for k<=10
+count formula OK
