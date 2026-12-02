@@ -1,6 +1,6 @@
 # Checks and short proofs for a list of spectral graph conjectures
 
-Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test to all 1,006,700,565 connected graphs on 11 vertices, and gives short proofs of three items on the list. [Paper](https://arxiv.org/abs/2611.03879)
+Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test to all 1,006,700,565 connected graphs on 11 vertices, and gives short proofs of four items on the list. [Paper](https://arxiv.org/abs/2611.03879)
 
 Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edges. $\lambda_1\geq\lambda_2\geq\dots$ are the adjacency eigenvalues, $\mu_1\geq\mu_2\geq\dots$ the Laplacian eigenvalues, $\mathrm{rk}$ the rank of the adjacency matrix, $\Delta$ the maximum degree, and $R=\sum_{uv\in E}(d_ud_v)^{-1/2}$ the Randić index.
 
@@ -11,7 +11,7 @@ Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edge
 | 1 | $R\geq\lambda_2+1$ | No counterexample with at most 11 vertices |
 | 1a, 1b | $2m\geq\lambda_1^2+(\lambda_2+1)^2$ and $m\geq\lambda_1(\lambda_2+1)$ | No counterexample with at most 11 vertices |
 | 2 | $\lambda_2\leq\mu_1-2$ | False. Exactly one counterexample with at most 11 vertices |
-| 3 | $2R\leq\mathrm{rk}\cdot\lambda_1$ | No counterexample with at most 11 vertices |
+| 3 | $2R\leq\mathrm{rk}\cdot\lambda_1$ | **True.** Proof below |
 | 4 | $\lambda_1\leq R+\mu_2$ | No counterexample with at most 11 vertices |
 | 5 | $\mu_2+\mathrm{rk}\leq 2m$ | **True.** Proof below |
 | 6(i) | $R^2\geq(m+1)/2$ | **True.** Proof below |
@@ -35,11 +35,17 @@ Hence $\lambda_1\leq(s-1)/2$ and $R\geq m/\lambda_1\geq 2m/(s-1)=(s+1)/4$. This 
 
 **Item 6(iv), first half.** $(s+1)/4\geq(2\sqrt m+1)/3$ is equivalent to $3s\geq8\sqrt m+1$. Squaring, this is $72m+9\geq64m+16\sqrt m+1$, that is $8(\sqrt m-1)^2\geq0$.
 
+**Item 3.** Let $N=D^{-1/2}AD^{-1/2}$ be the normalised adjacency matrix, where $D$ is the diagonal matrix of degrees. It has the same rank as the adjacency matrix, and its eigenvalues $\nu_i$ lie between $-1$ and $1$. Therefore
+
+$$\mathrm{rk}\geq\sum_i\nu_i^2=\mathrm{tr}(N^2)=2\sum_{uv\in E}\frac{1}{d_ud_v}.$$
+
+By the Cauchy–Schwarz inequality, $R^2\leq m\sum_{uv\in E}1/(d_ud_v)$, so $\mathrm{rk}\geq2R^2/m$. Finally $m\leq\lambda_1R$, the paper's Theorem 2, gives $2R^2/m\geq2R/\lambda_1$, which is the claim. Equality throughout forces every nonzero $\nu_i$ to be $1$ or $-1$. For a connected graph that means rank 2, so the graph is complete bipartite, and complete bipartite graphs do give equality. `item3_steps.py` checks the three inequalities of this chain separately on every small graph.
+
 **Item 5.** If $m\geq n$, then $\mu_2\leq\mu_1\leq n$ and $\mathrm{rk}\leq n$, so $\mu_2+\mathrm{rk}\leq2n\leq2m$.
 
 Otherwise $G$ is a tree $T$. The rank of a tree is twice its matching number, so $\mathrm{rk}\leq2\lfloor n/2\rfloor$. We claim $\mu_2\leq\lfloor n/2\rfloor+1$ for $n\geq3$. Let $v$ be a centroid of $T$, so every component of $T-v$ has at most $\lfloor n/2\rfloor$ vertices. Delete the row and column of $v$ from the Laplacian of $T$. By Cauchy interlacing, $\mu_2$ is at most the largest eigenvalue of what remains. That matrix is block diagonal with one block per component $C$ of $T-v$, and the block of $C$ is the Laplacian of $C$ with $1$ added on the diagonal at the neighbour $u$ of $v$. This block is in turn the Laplacian of the tree $C^+$, obtained from $C$ by hanging a new leaf on $u$, with the row and column of the new leaf deleted. Its largest eigenvalue is therefore at most $\mu_1(C^+)$, which is at most the number of vertices of $C^+$, that is at most $\lfloor n/2\rfloor+1$.
 
-So $\mu_2+\mathrm{rk}\leq3\lfloor n/2\rfloor+1$, and this is at most $2n-2=2m$ for every odd $n\geq3$ and every even $n\geq6$. The remaining trees are $K_2$ ($0+2=2$), the path on four vertices ($2+4=6$) and the star on four vertices ($1+2\leq6$).
+So $\mu_2+\mathrm{rk}\leq3\lfloor n/2\rfloor+1$, and this is at most $2n-2=2m$ for every odd $n\geq3$ and every even $n\geq6$. The remaining trees are $K_2$ ($0+2=2$), the path on four vertices ($2+4=6$) and the star on four vertices ($1+2\leq6$). A formal proof of this item has also been reported in a public issue tracker (`the-omega-institute/trureturing`, issue 26564), which we have not inspected.
 
 **Two reductions.** These are not proofs of the items, but they say where a counterexample would have to be.
 
@@ -88,6 +94,7 @@ python3 exhaustive_check.py 10 64     # all 11,716,571 connected graphs on 10 ve
 python3 exhaustive_check.py 11 2048   # all graphs on 11 vertices; about an hour on four cores
 python3 rank_vs_randic.py 10 2        # smallest Randic index per rank, up to 10 vertices, 2 processes
 python3 tree_check.py 17              # mu_2 <= ceil(n/2) and item 5 on every tree up to 17 vertices
+python3 item3_steps.py 9              # the three steps of the proof of item 3, up to 9 vertices
 ```
 
 `results_n6_to_10.txt` and `results_n11.txt` are the raw outputs behind the first table. Eigenvalues are computed in double precision; a violation is counted when a margin is below $-10^{-9}$, and an eigenvalue is treated as zero for the rank when its absolute value is below $10^{-7}$. The one violation found has margin $-0.0232$, far from that threshold.
