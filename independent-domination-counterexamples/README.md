@@ -1,8 +1,8 @@
 # Independent domination vs. maximal matching
 
-TxGraffiti Conjecture 3 proposed that $i(G)\leq\mu^*(G)$ for every regular graph of positive degree. Here $i(G)$ is the smallest size of a maximal independent set and $\mu^*(G)$ is the smallest size of a maximal matching. The conjecture already had cubic counterexamples. This note reproduces the blow-up construction documented by Andrew Butz and computes both parameters exactly for one family. [Original conjecture](https://arxiv.org/html/2507.17780v1#S2.SS3) · [Formal Conjectures tracking issue](https://github.com/google-deepmind/formal-conjectures/issues/6737) · [Butz's construction](https://github.com/andrewbutz22-cosmic/cubic-domination-counterexamples)
+TxGraffiti Conjecture 3 proposed that $i(G)\leq\mu^{\ast}(G)$ for every regular graph of positive degree. Here $i(G)$ is the smallest size of a maximal independent set and $\mu^{\ast}(G)$ is the smallest size of a maximal matching. The conjecture already had cubic counterexamples. This note reproduces the blow-up construction documented by Andrew Butz and computes both parameters exactly for one family. [Original conjecture](https://arxiv.org/html/2507.17780v1#S2.SS3) · [Formal Conjectures tracking issue](https://github.com/google-deepmind/formal-conjectures/issues/6737) · [Butz's construction](https://github.com/andrewbutz22-cosmic/cubic-domination-counterexamples)
 
-For every positive integer $t$, the graph $G_t$ below is connected and $3t$-regular with $50t$ vertices. Its parameters are $i(G_t)=16t$ and $\mu^*(G_t)=15t$, so their difference is exactly $t$.
+For every positive integer $t$, the graph $G_t$ below is connected and $3t$-regular with $50t$ vertices. Its parameters are $i(G_t)=16t$ and $\mu^{\ast}(G_t)=15t$, so their difference is exactly $t$.
 
 ## Construction
 
@@ -43,12 +43,12 @@ python3 verify.py --copies 7
 
 Run `python3 verify.py` from this folder to check the base graph and the first three cases. The script uses Python 3.10+ and the standard library. It checks the graph structure, exhausts the search for a smaller independent dominating set in the base graph, and checks the lifted witnesses against the constructed edges. The proofs above turn those checks into exact values.
 
-| Copies | Vertices | Degree | $i(G_t)$ | $\mu^*(G_t)$ | Gap |
+| Copies | Vertices | Degree | $i(G_t)$ | $\mu^{\ast}(G_t)$ | Gap |
 | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | 50 | 3 | 16 | 15 | 1 |
 | 2 | 100 | 6 | 32 | 30 | 2 |
 | 3 | 150 | 9 | 48 | 45 | 3 |
 
-Chakshu Gupta's theorem gives $\gamma(G)\leq\mu^*(G)$ for the ordinary domination number in every regular degree at least seven. In particular, the family above has $\gamma(G_t)\leq\mu^*(G_t)<i(G_t)$ for $t\geq3$. [Gupta's theorem](https://arxiv.org/abs/2608.22498)
+Chakshu Gupta's theorem gives $\gamma(G)\leq\mu^{\ast}(G)$ for the ordinary domination number in every regular degree at least seven. In particular, the family above has $\gamma(G_t)\leq\mu^{\ast}(G_t)<i(G_t)$ for $t\geq3$. [Gupta's theorem](https://arxiv.org/abs/2608.22498)
 
-The note and verifier were prepared with assistance from Claude and Codex.
+The note and verifier were prepared with assistance from Claude and Codex. They have not been peer reviewed.
