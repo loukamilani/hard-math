@@ -508,7 +508,8 @@ $$
 (2N - 2j) + 2 \bigl( s(j-1) + s(N-j) + 2 - s(N) \bigr) + \bigl( 2j - 2 - s(j-1) \bigr) = V + \bigl[ 2 + s(j-1) + 2 s(N-j) - s(N) \bigr] .
 $$
 
-The bracket is at least $1 + s(N-j) \ge 1$, because $s(j-1) + s(N-j) \ge s(N-1) \ge s(N) - 1$ (binary digit sums are subadditive, and $s(N) = s(N-1) + 1 - v(N)$).
+The bracket is at least $1 + s(N-j) \ge 1$, because $s(j-1) + s(N-j) \ge s(N-1) \ge s(N) - 1$.
+Here we used that binary digit sums are subadditive, and that $s(N) = s(N-1) + 1 - v(N)$.
 
 So exactly one term of (O) has valuation $V$ and all others have larger valuation. Hence $v(a(2N+1)) = V$, which is the first part of Theorem A. ∎
 
