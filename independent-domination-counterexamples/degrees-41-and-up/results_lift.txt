@@ -1,0 +1,2 @@
+s=-1: degree 41: pattern with unmatched copies only in clause classes, minimum size 252 (OPTIMAL)
+s=+1: degree 43: pattern with unmatched copies only in clause classes, minimum size 264 (OPTIMAL)

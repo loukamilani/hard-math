@@ -52,3 +52,7 @@ Run `python3 verify.py` from this folder to check the base graph and the first t
 Chakshu Gupta's theorem gives $\gamma(G)\leq\mu^{\ast}(G)$ for the ordinary domination number in every regular degree at least seven. In particular, the family above has $\gamma(G_t)\leq\mu^{\ast}(G_t)<i(G_t)$ for $t\geq3$. [Gupta's theorem](https://arxiv.org/abs/2608.22498)
 
 The note and verifier were prepared with assistance from Claude and Codex. They have not been peer reviewed.
+
+## Degrees not divisible by 3
+
+The blow-up above only reaches degrees divisible by 3. The subfolder [degrees-41-and-up](degrees-41-and-up/) uses a different 60-vertex cubic base graph and weighted blow-ups to give counterexamples in every degree $r\geq 41$, so that the conjecture now fails in every degree from 41 on. Degrees $4,5,7,8,\dots,40$ not divisible by 3 remain open.
