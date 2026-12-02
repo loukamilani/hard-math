@@ -1,0 +1,5 @@
+n=4: 6 connected graphs; max W(L(G)) = 18, attained by ['C~'] ; K_n = C~; unique maximiser is K_n: True
+n=5: 21 connected graphs; max W(L(G)) = 60, attained by ['D~{'] ; K_n = D~{; unique maximiser is K_n: True
+n=6: 112 connected graphs; max W(L(G)) = 150, attained by ['E~~w'] ; K_n = E~~w; unique maximiser is K_n: True
+n=7: 853 connected graphs; max W(L(G)) = 315, attained by ['F~~~w'] ; K_n = F~~~w; unique maximiser is K_n: True
+n=8: 11117 connected graphs; max W(L(G)) = 588, attained by ['G~~~~{'] ; K_n = G~~~~{; unique maximiser is K_n: True

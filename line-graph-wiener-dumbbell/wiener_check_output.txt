@@ -1,0 +1,15 @@
+class formula = BFS on the line graph for all 816 dumbbells with n <= 18: True
+K_n closed form = BFS for n <= 12: True
+n=4: W(L(K_n))=18  best dumbbell W=4 at (a,b,c)=(2, 1, 1)  K_n larger: True
+n=5: W(L(K_n))=60  best dumbbell W=15 at (a,b,c)=(3, 1, 1)  K_n larger: True
+n=10: W(L(K_n))=1620  best dumbbell W=715 at (a,b,c)=(8, 1, 1)  K_n larger: True
+n=50: W(L(K_n))=1440600  best dumbbell W=1224915 at (a,b,c)=(48, 1, 1)  K_n larger: True
+n=100: W(L(K_n))=24012450  best dumbbell W=22153540 at (a,b,c)=(98, 1, 1)  K_n larger: True
+n=150: W(L(K_n))=123215550  best dumbbell W=116785915 at (a,b,c)=(148, 1, 1)  K_n larger: True
+n=160: W(L(K_n))=159775920  best dumbbell W=157868000 at (a,b,c)=(66, 66, 28)  K_n larger: True
+n=161: W(L(K_n))=163833600  best dumbbell W=162703395 at (a,b,c)=(67, 66, 28)  K_n larger: True
+n=162: W(L(K_n))=167968080  best dumbbell W=167678050 at (a,b,c)=(67, 67, 28)  K_n larger: True
+n=163: W(L(K_n))=172180323  best dumbbell W=172736923 at (a,b,c)=(68, 67, 28)  K_n larger: False
+n=164: W(L(K_n))=176471298  best dumbbell W=177939310 at (a,b,c)=(68, 68, 28)  K_n larger: False
+n=170: W(L(K_n))=203925540  best dumbbell W=211839652 at (a,b,c)=(70, 70, 30)  K_n larger: False
+first n where some dumbbell reaches W(L(K_n)): 163
