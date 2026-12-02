@@ -1,0 +1,13 @@
+base n=43 (r=7): pump w=8, x=16, common type found; pumps k=1..3 C6-free with L = floor((2n-8)/3): True
+base n=46 (r=10): pump w=3, x=10, common type found; pumps k=1..3 C6-free with L = floor((2n-8)/3): True
+base n=49 (r=1): pump w=8, x=16, common type found; pumps k=1..3 C6-free with L = floor((2n-8)/3): True
+base n=52 (r=4): pump w=3, x=10, common type found; pumps k=1..3 C6-free with L = floor((2n-8)/3): True
+base n=56 (r=8): pump w=19, x=26, common type found; pumps k=1..3 C6-free with L = floor((2n-8)/3): True
+base n=57 (r=9): pump w=19, x=26, common type found; pumps k=1..3 C6-free with L = floor((2n-8)/3): True
+base n=62 (r=2): pump w=19, x=26, common type found; pumps k=1..3 C6-free with L = floor((2n-8)/3): True
+base n=63 (r=3): pump w=19, x=26, common type found; pumps k=1..3 C6-free with L = floor((2n-8)/3): True
+base n=65 (r=5): pump w=2, x=10, common type found; pumps k=1..3 C6-free with L = floor((2n-8)/3): True
+base n=66 (r=6): pump w=18, x=26, common type found; pumps k=1..3 C6-free with L = floor((2n-8)/3): True
+base n=71 (r=11): pump w=2, x=10, common type found; pumps k=1..3 C6-free with L = floor((2n-8)/3): True
+base n=72 (r=0): pump w=18, x=26, common type found; pumps k=1..3 C6-free with L = floor((2n-8)/3): True
+residues mod 12 covered: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] True

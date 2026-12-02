@@ -1,0 +1,39 @@
+types: 73, states: 505, (state,type) pairs: 36865, C6-free transitions: 16532
+fixpoint reached after 17 sweeps
+n=4: max 3L-2n = 1  -> max leaves 3, edges 6
+n=5: max 3L-2n = 2  -> max leaves 4, edges 8
+n=6: no C6-free Halin graph
+n=7: no C6-free Halin graph
+n=8: no C6-free Halin graph
+n=9: no C6-free Halin graph
+n=10: no C6-free Halin graph
+n=11: no C6-free Halin graph
+n=12: no C6-free Halin graph
+n=13: no C6-free Halin graph
+n=14: no C6-free Halin graph
+n=15: no C6-free Halin graph
+n=16: no C6-free Halin graph
+n=17: no C6-free Halin graph
+n=18: no C6-free Halin graph
+n=19: no C6-free Halin graph
+n=20: no C6-free Halin graph
+n=21: max 3L-2n = -6  -> max leaves 12, edges 32
+n=22: max 3L-2n = -8  -> max leaves 12, edges 33
+n=23: no C6-free Halin graph
+n=24: max 3L-2n = -9  -> max leaves 13, edges 36
+n=25: max 3L-2n = -8  -> max leaves 14, edges 38
+n=26: max 3L-2n = -10  -> max leaves 14, edges 39
+n=27: max 3L-2n = -9  -> max leaves 15, edges 41
+n=28: max 3L-2n = -8  -> max leaves 16, edges 43
+n=29: max 3L-2n = -10  -> max leaves 16, edges 44
+n=30: max 3L-2n = -9  -> max leaves 17, edges 46
+n=31: max 3L-2n = -8  -> max leaves 18, edges 48
+n=32: max 3L-2n = -7  -> max leaves 19, edges 50
+n=33: max 3L-2n = -6  -> max leaves 20, edges 52
+n=34: max 3L-2n = -8  -> max leaves 20, edges 53
+n=35: max 3L-2n = -10  -> max leaves 20, edges 54
+n=36: max 3L-2n = -9  -> max leaves 21, edges 56
+n=37: max 3L-2n = -8  -> max leaves 22, edges 58
+n=38: max 3L-2n = -7  -> max leaves 23, edges 60
+n=39: max 3L-2n = -6  -> max leaves 24, edges 62
+n=40+: max 3L-2n = -8  (bound valid for all n >= 40)

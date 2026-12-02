@@ -1,0 +1,60 @@
+n=4: C6-free Halin graph with 3 leaves, 6 edges
+n=5: C6-free Halin graph with 4 leaves, 8 edges
+n=21: C6-free Halin graph with 12 leaves, 32 edges
+n=22: C6-free Halin graph with 12 leaves, 33 edges
+n=24: C6-free Halin graph with 13 leaves, 36 edges
+n=25: C6-free Halin graph with 14 leaves, 38 edges
+n=26: C6-free Halin graph with 14 leaves, 39 edges
+n=27: C6-free Halin graph with 15 leaves, 41 edges
+n=28: C6-free Halin graph with 16 leaves, 43 edges
+n=29: C6-free Halin graph with 16 leaves, 44 edges
+n=30: C6-free Halin graph with 17 leaves, 46 edges
+n=31: C6-free Halin graph with 18 leaves, 48 edges
+n=32: C6-free Halin graph with 19 leaves, 50 edges
+n=33: C6-free Halin graph with 20 leaves, 52 edges
+n=34: C6-free Halin graph with 20 leaves, 53 edges
+n=35: C6-free Halin graph with 20 leaves, 54 edges
+n=36: C6-free Halin graph with 21 leaves, 56 edges
+n=37: C6-free Halin graph with 22 leaves, 58 edges
+n=38: C6-free Halin graph with 23 leaves, 60 edges
+n=39: C6-free Halin graph with 24 leaves, 62 edges
+n=40: C6-free Halin graph with 24 leaves, 63 edges  = floor((5n-11)/3)
+n=41: C6-free Halin graph with 24 leaves, 64 edges  = floor((5n-11)/3)
+n=42: C6-free Halin graph with 25 leaves, 66 edges  = floor((5n-11)/3)
+n=43: C6-free Halin graph with 26 leaves, 68 edges  = floor((5n-11)/3)
+n=44: C6-free Halin graph with 26 leaves, 69 edges  = floor((5n-11)/3)
+n=45: C6-free Halin graph with 27 leaves, 71 edges  = floor((5n-11)/3)
+n=46: C6-free Halin graph with 28 leaves, 73 edges  = floor((5n-11)/3)
+n=47: C6-free Halin graph with 28 leaves, 74 edges  = floor((5n-11)/3)
+n=48: C6-free Halin graph with 29 leaves, 76 edges  = floor((5n-11)/3)
+n=49: C6-free Halin graph with 30 leaves, 78 edges  = floor((5n-11)/3)
+n=50: C6-free Halin graph with 30 leaves, 79 edges  = floor((5n-11)/3)
+n=51: C6-free Halin graph with 31 leaves, 81 edges  = floor((5n-11)/3)
+n=52: C6-free Halin graph with 32 leaves, 83 edges  = floor((5n-11)/3)
+n=53: C6-free Halin graph with 32 leaves, 84 edges  = floor((5n-11)/3)
+n=54: C6-free Halin graph with 33 leaves, 86 edges  = floor((5n-11)/3)
+n=55: C6-free Halin graph with 34 leaves, 88 edges  = floor((5n-11)/3)
+n=56: C6-free Halin graph with 34 leaves, 89 edges  = floor((5n-11)/3)
+n=57: C6-free Halin graph with 35 leaves, 91 edges  = floor((5n-11)/3)
+n=58: C6-free Halin graph with 36 leaves, 93 edges  = floor((5n-11)/3)
+n=59: C6-free Halin graph with 36 leaves, 94 edges  = floor((5n-11)/3)
+n=60: C6-free Halin graph with 37 leaves, 96 edges  = floor((5n-11)/3)
+n=61: C6-free Halin graph with 38 leaves, 98 edges  = floor((5n-11)/3)
+n=62: C6-free Halin graph with 38 leaves, 99 edges  = floor((5n-11)/3)
+n=63: C6-free Halin graph with 39 leaves, 101 edges  = floor((5n-11)/3)
+n=64: C6-free Halin graph with 40 leaves, 103 edges  = floor((5n-11)/3)
+n=65: C6-free Halin graph with 40 leaves, 104 edges  = floor((5n-11)/3)
+n=66: C6-free Halin graph with 41 leaves, 106 edges  = floor((5n-11)/3)
+n=67: C6-free Halin graph with 42 leaves, 108 edges  = floor((5n-11)/3)
+n=68: C6-free Halin graph with 42 leaves, 109 edges  = floor((5n-11)/3)
+n=69: C6-free Halin graph with 43 leaves, 111 edges  = floor((5n-11)/3)
+n=70: C6-free Halin graph with 44 leaves, 113 edges  = floor((5n-11)/3)
+n=71: C6-free Halin graph with 44 leaves, 114 edges  = floor((5n-11)/3)
+n=72: C6-free Halin graph with 45 leaves, 116 edges  = floor((5n-11)/3)
+family G_1: n=28, leaves=16, edges=43, (5n-11)/3=43.0: OK
+family G_2: n=40, leaves=24, edges=63, (5n-11)/3=63.0: OK
+family G_3: n=52, leaves=32, edges=83, (5n-11)/3=83.0: OK
+family G_4: n=64, leaves=40, edges=103, (5n-11)/3=103.0: OK
+family G_5: n=76, leaves=48, edges=123, (5n-11)/3=123.0: OK
+family G_6: n=88, leaves=56, edges=143, (5n-11)/3=143.0: OK
+ALL OK
