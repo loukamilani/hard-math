@@ -1,6 +1,6 @@
 # Checks and short proofs for a list of spectral graph conjectures
 
-Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test to all 1,006,700,565 connected graphs on 11 vertices, and gives proofs of five items on the list. [Paper](https://arxiv.org/abs/2611.03879)
+Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test to all 1,006,700,565 connected graphs on 11 vertices, and gives proofs of six items on the list. [Paper](https://arxiv.org/abs/2611.03879)
 
 Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edges. $\lambda_1\geq\lambda_2\geq\dots$ are the adjacency eigenvalues, $\mu_1\geq\mu_2\geq\dots$ the Laplacian eigenvalues, $\mathrm{rk}$ the rank of the adjacency matrix, $\Delta$ the maximum degree, and $R=\sum_{uv\in E}(d_ud_v)^{-1/2}$ the Randić index.
 
@@ -12,7 +12,7 @@ Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edge
 | 1a, 1b | $2m\geq\lambda_1^2+(\lambda_2+1)^2$ and $m\geq\lambda_1(\lambda_2+1)$ | No counterexample with at most 11 vertices |
 | 2 | $\lambda_2\leq\mu_1-2$ | False. Exactly one counterexample with at most 11 vertices |
 | 3 | $2R\leq\mathrm{rk}\cdot\lambda_1$ | **True.** Proof below |
-| 4 | $\lambda_1\leq R+\mu_2$ | No counterexample with at most 11 vertices |
+| 4 | $\lambda_1\leq R+\mu_2$ | **True.** Proof below |
 | 5 | $\mu_2+\mathrm{rk}\leq 2m$ | **True.** Proof below |
 | 6(i) | $R^2\geq(m+1)/2$ | **True.** Proof below |
 | 6(ii) | $\mu_2^2\geq4\lambda_2+1$ | **True.** Proof below |
@@ -40,6 +40,12 @@ Hence $\lambda_1\leq(s-1)/2$ and $R\geq m/\lambda_1\geq 2m/(s-1)=(s+1)/4$. This 
 $$\mathrm{rk}\geq\sum_i\nu_i^2=\mathrm{tr}(N^2)=2\sum_{uv\in E}\frac{1}{d_ud_v}.$$
 
 By the Cauchy–Schwarz inequality, $R^2\leq m\sum_{uv\in E}1/(d_ud_v)$, so $\mathrm{rk}\geq2R^2/m$. Finally $m\leq\lambda_1R$, the paper's Theorem 2, gives $2R^2/m\geq2R/\lambda_1$, which is the claim. Equality throughout forces every nonzero $\nu_i$ to be $1$ or $-1$. For a connected graph that means rank 2, so the graph is complete bipartite, and complete bipartite graphs do give equality. `item3_steps.py` checks the three inequalities of this chain separately on every small graph.
+
+**Item 4.** For $n=2$ both sides equal 1. Let $n\geq3$, let $u$ be a vertex of maximum degree $\Delta$, and let $d_2$ be the second largest degree. The adjacency matrix is the sum of the adjacency matrix of the star at $u$, whose largest eigenvalue is $\sqrt\Delta$, and that of $G-u$. By Weyl's inequality,
+
+$$\lambda_1(G)\leq\sqrt\Delta+\lambda_1(G-u).$$
+
+Every vertex of $G-u$ has degree at most $d_2$, so $\lambda_1(G-u)\leq d_2$, and $d_2\leq\mu_2$ by the theorem of Li and Pan on the second largest Laplacian eigenvalue. Finally $\sqrt\Delta\leq\sqrt{n-1}\leq R$ by the Bollobás–Erdős bound. Together, $\lambda_1\leq R+\mu_2$. `item4_steps.py` checks the five inequalities separately on every small graph. This item has also been reported settled in a public issue tracker (`the-omega-institute/trureturing`), which we have not inspected.
 
 **Item 5.** If $m\geq n$, then $\mu_2\leq\mu_1\leq n$ and $\mathrm{rk}\leq n$, so $\mu_2+\mathrm{rk}\leq2n\leq2m$.
 
@@ -106,6 +112,7 @@ python3 exhaustive_check.py 11 2048   # all graphs on 11 vertices; about an hour
 python3 rank_vs_randic.py 10 2        # smallest Randic index per rank, up to 10 vertices, 2 processes
 python3 tree_check.py 17              # mu_2 <= ceil(n/2) and item 5 on every tree up to 17 vertices
 python3 item3_steps.py 9              # the three steps of the proof of item 3, up to 9 vertices
+python3 item4_steps.py 9              # the five inequalities in the proof of item 4, up to 9 vertices
 python3 item6ii_cases.py              # the finite checks in the proof of item 6(ii); needs networkx
 ```
 
