@@ -1,0 +1,63 @@
+==============================================================================
+PART A: all connected cubic graphs with 4 <= n <= 16 (nauty-geng -c -d3 -D3)
+==============================================================================
+columns: graphs = connected cubic graphs of order n; blocks = those with a triangle;
+  tight = iota_1 = n/4; maxcuts = maximum cuts (A2 checked on each); minP3 = max cuts
+  minimising the number of 3-vertex components (A3 run on each); conjM = graphs with a
+  max cut with gamma_t(F) <= n/2; badcut = graphs with a max cut with gamma_t(F) > n/2;
+  propC = diamond reductions; lifts = lifted minimum isolating sets; cov = graphs with
+  blocks and floor((n+w)/4) = floor(n/4); new = graphs with a triangle, an induced claw
+  and an induced C6, and how many of them Theorem A covers
+       n   graphs   blocks    tight  maxcuts    minP3    conjM   badcut    propC    lifts cov/blocks  cov/new
+       4        1        0        1        0        0        0        0        0        0      0/0      0/0
+       6        2        1        0        4        4        2        0        0        0      1/1      0/0
+      w distribution {0: 2}; merges per cut {0: 4}; rotations 0; (p-hat - w) distribution {0: 4}; 0.0s
+       8        5        3        5       11       11        5        0        2        8      3/3      1/1
+      w distribution {0: 4, 1: 1}; merges per cut {0: 11}; rotations 0; (p-hat - w) distribution {0: 11}; 0.0s
+      10       19       13        0       43       41       19        0        3       18     9/13      6/9
+      w distribution {0: 14, 1: 1, 2: 3, 3: 1}; merges per cut {0: 41}; rotations 0; (p-hat - w) distribution {-3: 2, -2: 5, 0: 34}; 0.1s
+      12       85       63       13      251      208       85        0       18      392    62/63    45/45
+      w distribution {0: 60, 1: 9, 2: 13, 3: 2, 4: 1}; merges per cut {0: 202, 1: 6}; rotations 4; (p-hat - w) distribution {-4: 12, -3: 4, -2: 29, -1: 9, 0: 154}; 0.1s
+      14      509      399        0     1591     1294      509        2      104     1671  297/399  256/344
+      max cut with gamma_t(F) > n/2: M?AAD?WcPgL?B_Og? (gamma_t(F) over max cuts: min 6, max 8)
+      max cut with gamma_t(F) > n/2: M?AACGob@QM?E_Og? (gamma_t(F) over max cuts: min 6, max 8)
+      w distribution {0: 354, 1: 53, 2: 81, 3: 16, 4: 5}; merges per cut {0: 1273, 1: 21}; rotations 14; (p-hat - w) distribution {-4: 25, -3: 46, -2: 215, -1: 105, 0: 903}; 1.2s
+      16     4060     3268       12    13879    11313     4060        0      761    10969 3236/3268 2971/2996
+      w distribution {0: 2800, 1: 347, 2: 709, 3: 172, 4: 30, 5: 2}; merges per cut {0: 11196, 1: 108, 2: 9}; rotations 84; (p-hat - w) distribution {-5: 24, -4: 135, -3: 521, -2: 2018, -1: 797, 0: 7818}; 42.1s
+==============================================================================
+PART B: merge lemma LC on every graph B with <= 7 vertices, every non-adjacent
+        pair u,v, H = B + path u-a-b-c-v, every TDS of H* = H - {a,b,c} / (u=v)
+==============================================================================
+LC: 10678 (graph, pair) cases, 338881 lifts of total dominating sets, all valid
+==============================================================================
+PART C: the family G = H with the vertices of X replaced by triangles,
+        H cubic of girth >= 5, X pairwise at distance >= 4 in H
+==============================================================================
+        base H girth  |X|    n  w  tri claw  iC6 iota1   n/4 merged  |D|  |S|
+      Petersen     5    1   12  0    1  yes  yes     3     3      0    6    3
+       Heawood     6    1   16  0    1  yes  yes     3     4      1    7    3
+  dodecahedron     5    1   22  0    1  yes  yes     4     5      0    9    4
+  dodecahedron     5    2   24  0    2  yes  yes     4     6      0   10    5
+        Pappus     6    1   20  0    1  yes  yes     4     5      1    8    4
+        Pappus     6    3   24  0    3  yes   no     5     6      3   10    5
+     Desargues     6    1   22  0    1  yes  yes     4     5      1    9    4
+     Desargues     6    2   24  0    2  yes  yes     4     6      2   10    5
+         McGee     7    1   26  0    1  yes   no     5     6      0   10    5
+         McGee     7    2   28  0    2  yes   no     5     7      0   11    5
+ Tutte-Coxeter     8    1   32  0    1  yes   no     6     8      1   12    6
+ Tutte-Coxeter     8    5   40  0    5  yes   no     8    10      0   17    8
+       GP(7,2)     5    1   16  0    1  yes  yes     3     4      0    6    3
+       GP(9,2)     5    1   20  0    1  yes  yes     4     5      0    9    4
+       GP(9,2)     5    2   22  0    2  yes  yes     4     5      0    9    4
+      GP(10,2)     5    1   22  0    1  yes  yes     4     5      0    9    4
+      GP(10,2)     5    2   24  0    2  yes  yes     4     6      0   10    5
+      GP(11,2)     5    1   24  0    1  yes  yes     4     6      0   10    5
+      GP(11,2)     5    2   26  0    2  yes  yes     5     6      0   11    5
+      GP(12,2)     5    1   26  0    1  yes  yes     5     6      0   10    5
+      GP(12,2)     5    3   30  0    3  yes  yes     6     7      0   12    6
+      GP(13,2)     5    1   28  0    1  yes  yes     5     7      0   12    6
+      GP(13,2)     5    3   32  0    3  yes  yes     6     8      0   14    7
+==============================================================================
+total time 116s; failures: 0
+ALL CHECKS PASSED
+exit 0

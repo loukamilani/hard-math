@@ -1,0 +1,20 @@
+==============================================================================
+PART A: all connected cubic graphs with 18 <= n <= 18 (nauty-geng -c -d3 -D3)
+==============================================================================
+columns: graphs = connected cubic graphs of order n; blocks = those with a triangle;
+  tight = iota_1 = n/4; maxcuts = maximum cuts (A2 checked on each); minP3 = max cuts
+  minimising the number of 3-vertex components (A3 run on each); conjM = graphs with a
+  max cut with gamma_t(F) <= n/2; badcut = graphs with a max cut with gamma_t(F) > n/2;
+  propC = diamond reductions; lifts = lifted minimum isolating sets; cov = graphs with
+  blocks and floor((n+w)/4) = floor(n/4); new = graphs with a triangle, an induced claw
+  and an induced C6, and how many of them Theorem A covers
+       n   graphs   blocks    tight  maxcuts    minP3    conjM   badcut    propC    lifts cov/blocks  cov/new
+      18    41301    33496        0   152459   126245    41301        8     6907   438472 23526/33496 22274/31614
+      max cut with gamma_t(F) > n/2: Q???C@?g?oOaHOK_@oAo??w@?g? (gamma_t(F) over max cuts: min 8, max 10)
+      max cut with gamma_t(F) > n/2: Q???C@?K?WOIk?I_?wAW?Cg@?g? (gamma_t(F) over max cuts: min 8, max 10)
+      max cut with gamma_t(F) > n/2: Q???C@?K?WOIk?GoBOAW?@g@?g? (gamma_t(F) over max cuts: min 8, max 10)
+      w distribution {0: 28304, 1: 3027, 2: 7589, 3: 2010, 4: 339, 5: 30, 6: 2}; merges per cut {0: 125426, 1: 765, 2: 54}; rotations 582; (p-hat - w) distribution {-6: 103, -5: 194, -4: 1495, -3: 6462, -2: 23081, -1: 7829, 0: 87081}; 1089.8s
+==============================================================================
+total time 1090s; failures: 0
+ALL CHECKS PASSED
+exit 0
