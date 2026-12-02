@@ -1,6 +1,6 @@
 # Checks and short proofs for a list of spectral graph conjectures
 
-Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test of items 1 to 5, 6(ii) and 6(iii) to all 1,006,700,565 connected graphs on 11 vertices, gives short self-contained proofs of six items on the list, and derives three more from a theorem announced in 2026. Several items were also taken up by others within days of the paper; the section on prior work says which. [Paper](https://arxiv.org/abs/2611.03879)
+Tristan Cazenave's paper *Lemmas and Conjectures in Spectral Graph Theory* ends with a list of "the most interesting unrefuted conjectures", machine-generated and tested by the author on all connected graphs with at most 9 vertices. This note pushes the exhaustive test of items 1 to 5, 6(ii) and 6(iii) to all 1,006,700,565 connected graphs on 11 vertices, gives short self-contained proofs of six items on the list and a computer-assisted proof of a seventh, and derives three more from a theorem announced in 2026. Several items were also taken up by others within days of the paper; the section on prior work says which. [Paper](https://arxiv.org/abs/2611.03879)
 
 Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edges. $\lambda_1\geq\lambda_2\geq\dots$ are the adjacency eigenvalues, $\mu_1\geq\mu_2\geq\dots$ the Laplacian eigenvalues, $\mathrm{rk}$ the rank of the adjacency matrix, $\Delta$ the maximum degree, and $R=\sum_{uv\in E}(d_ud_v)^{-1/2}$ the Randić index.
 
@@ -16,9 +16,9 @@ Throughout, $G$ is a connected simple graph with $n\geq 2$ vertices and $m$ edge
 | 5 | $\mu_2+\mathrm{rk}\leq 2m$ | **True.** Proof below. An outline was posted earlier by others |
 | 6(i) | $R^2\geq(m+1)/2$ | **True.** Proof below |
 | 6(ii) | $\mu_2^2\geq4\lambda_2+1$ | **True.** Proof below |
-| 6(iii) | $\mu_1^2\geq4\lambda_2+8$ | No counterexample with at most 16 vertices |
+| 6(iii) | $\mu_1^2\geq4\lambda_2+8$ | Open. No counterexample with at most 30 vertices; partial results below |
 | 6(iv), first half | $R\geq\tfrac23\sqrt m+\tfrac13$ | **True.** Proof below |
-| 6(iv), second half | $R\geq\tfrac32\sqrt{\mathrm{rk}}+1-\tfrac32\sqrt2$ | No counterexample with at most 10 vertices, none found by search up to 26 |
+| 6(iv), second half | $R\geq\tfrac32\sqrt{\mathrm{rk}}+1-\tfrac32\sqrt2$ | **True.** Computer-assisted proof below |
 | 7 | $R\geq\mathrm{rad}+\sqrt2-\tfrac32$ | Not examined. This is the Caporossi–Hansen conjecture |
 
 ## Proofs
@@ -85,11 +85,49 @@ For $n=2$ the claim reads $0\geq-3$. Let $n\geq3$, so $\mu_2\geq1$ because $G$ c
 
 Equality holds for stars.
 
-**A reduction for item 6(iii).** This is not a proof, but it says where a counterexample would have to be. The item holds whenever $\Delta\geq4$, because $\mu_1\geq\Delta+1$ (Grone and Merris) and $\lambda_2\leq\Delta$, and $(\Delta+1)^2\geq4\Delta+8$ once $\Delta\geq4$.
+**Item 6(iv), second half.** Write $b(r)=\tfrac32\sqrt r+1-\tfrac32\sqrt2$, so the claim is $R\geq b(\mathrm{rk})$. For $K_2$ it is an equality. The proof has a human part, a lower bound for $R$ in terms of the rank, and two computer parts: the exhaustive run over graphs with at most 10 vertices reported under "Exhaustive data", and a few thousand evaluations of an explicit formula.
+
+*A lower bound from the rank.* Let $G$ be connected with $n\geq3$ vertices and rank $r$, and put $N=n-1$. Define
+
+$$\varphi(N)=\min_{x,y}\Bigl[\frac1{\sqrt{xy}}+\frac{x-1}{2\sqrt{xN}}+\frac{y-1}{2\sqrt{yN}}\Bigr],\qquad c(N)=\min_{2\leq t\leq N}\Bigl[\frac1t+\frac{t-2}{2\sqrt{tN}}\Bigr],$$
+
+where the first minimum is over integers $1\leq x,y\leq N$ other than $x=y=1$. Then there is an integer $a$ with $0\leq a\leq r/2$ and $r-2a\notin\{1,2\}$ such that
+
+$$R\geq a\,\varphi(N)+(r-2a)\,c(N)+\frac{n-r}{2\sqrt N}.$$
+
+To see this, recall that a symmetric matrix of rank $r$ has a nonsingular principal submatrix of order $r$. So there is a set $W$ of $r$ vertices whose induced subgraph has nonzero determinant. Some term of that determinant is nonzero, which gives a permutation $\sigma$ of $W$ with $v$ adjacent to $\sigma(v)$ for every $v$. Its cycles of length two are edges and its longer cycles are cycles of $G$, so $W$ is covered by vertex-disjoint edges and cycles of $G$. Let $a$ be the number of edges in this cover; the cycles cover the other $r-2a$ vertices, and that number is 0 or at least 3.
+
+Now share $R$ among the vertices: $R=\sum_vs_v$ with $s_v=\tfrac12\sum_{u\sim v}(d_ud_v)^{-1/2}$. Every degree is at most $N$.
+
+- A vertex $v$ outside $W$ has $s_v\geq\tfrac12\sqrt{d_v/N}\geq1/(2\sqrt N)$.
+- For an edge $uv$ of the cover, with degrees $x$ and $y$, the edge itself contributes $1/\sqrt{xy}$ to $s_u+s_v$ and each of the other $x-1$ and $y-1$ edges contributes at least $1/(2\sqrt{xN})$ or $1/(2\sqrt{yN})$. Since $n\geq3$, not both degrees are 1. So $s_u+s_v\geq\varphi(N)$.
+- For a cycle $v_1,\dots,v_k$ of the cover, with degrees $x_i\geq2$, the same count gives $\sum_is_{v_i}\geq\sum_i(x_ix_{i+1})^{-1/2}+\sum_i(x_i-2)/(2\sqrt{x_iN})$. Let $t$ be the geometric mean of the $x_i$. The first sum is at least $k/t$ by the inequality of arithmetic and geometric means. The function $x\mapsto(x-2)/\sqrt x$ is convex in $\log x$ for $x\geq2$, so the second sum is at least $k(t-2)/(2\sqrt{tN})$. Together, $\sum_is_{v_i}\geq k\,c(N)$.
+
+Adding up gives the bound.
+
+*Finishing.* Suppose $R<b(r)$. By Bollobás–Erdős, $\sqrt N\leq R$, so $N<b(r)^2$.
+
+- If $r\leq8$, then $N<b(8)^2<9.75$, so $G$ has at most 10 vertices and is covered by the exhaustive run.
+- If $9\leq r\leq295$, graphs with at most 10 vertices are again covered by the exhaustive run. For $n\geq11$, `rank_bound_scan.py` evaluates the right side of the bound for every pair $(r,n)$ with $n\geq r$ and $n-1<b(r)^2$, and for the extreme admissible values of $a$ (the bound is linear in $a$). In all 43,984 cases it is at least $b(r)$; the smallest slack is $0.014$, at $r=n=12$. Two features matter in the tightest cases: for $r=n=10$ the formula alone falls short by $0.03$ and the exhaustive run is needed, and for $r=n=11$ it is the parity condition on $a$ that saves the bound, because an odd number of vertices cannot be covered by edges alone.
+- If $r\geq296$, a closed form suffices. Splitting off the negative terms and applying the inequality of arithmetic and geometric means to the rest gives $\varphi(N)\geq3(4N)^{-1/3}-N^{-1/2}$ and $c(N)\geq3(16N)^{-1/3}-(2N)^{-1/2}$. Both $\varphi(N)/2$ and $c(N)$ are therefore at least $\psi(N)=\tfrac32(4N)^{-1/3}-\tfrac12N^{-1/2}$, which is decreasing in $N$. Write $b=b(r)$, so that $r>\tfrac49b^2$. Then
+
+$$R\geq r\,\psi(N)\geq r\,\psi(b^2)>\tfrac49b^2\,\psi(b^2)=\tfrac23\,4^{-1/3}\,b^{4/3}-\tfrac29\,b,$$
+
+  and the right side is at least $b$ once $b\geq4\,(11/6)^3\approx24.65$, which holds for $r\geq296$. This contradicts $R<b$.
+
+`rank_bound_selftest.py` checks the lower bound itself on every connected graph with at most 10 vertices, and confirms that the floating-point rank is unambiguous there: eigenvalues counted as zero are below $10^{-13}$ and the smallest one counted as nonzero is above $0.005$. The idea of sharing the Randić index among the edges of a matching comes from a paper of Akbari, Ghasemi Nezhad, Ghazizadeh, Haslegrave and Tohidi on the Randić index and the matching number; using a cover by edges and cycles of a nonsingular induced subgraph instead of a matching is what makes the bound strong enough here.
+
+**Partial results for item 6(iii).** This item is still open. What follows says where a counterexample would have to be. The item holds whenever $\Delta\geq4$, because $\mu_1\geq\Delta+1$ (Grone and Merris) and $\lambda_2\leq\Delta$, and $(\Delta+1)^2\geq4\Delta+8$ once $\Delta\geq4$.
 
 Paths and cycles satisfy it too. For an even cycle $\mu_1=4$ and $\lambda_2<2$. For an odd cycle, with $c=\cos(\pi/n)$, we have $\mu_1=2+2c$ and $4\lambda_2+8=16c^2$, and $2+2c\geq4c$. For the path, $\mu_1=2+2\cos(\pi/n)$ and $\lambda_2=2\cos\frac{2\pi}{n+1}$, and the claim reduces to $\sqrt2\,\sin\frac{\pi}{2n+2}\geq\sin\frac{\pi}{2n}$. That is an equality for $n=2$, and for $n\geq3$ it holds because $\sin(tx)\leq t\sin x$ for $t\geq1$ and $(n+1)/n\leq\sqrt2$.
 
-So a counterexample would have maximum degree exactly 3. It would also need $\lambda_2>2$, since $\mu_1\geq4$ when $\Delta=3$. `subcubic.py` runs over every connected graph with maximum degree at most 3 and up to 16 vertices (4,101,318 graphs of order 16) and finds none: among those with $\lambda_2>2$ the smallest value of $\mu_1^2-4\lambda_2-8$ has decreased at every order checked and is $+1.03$ at 16 vertices. Together with the reduction, the item holds for every connected graph with at most 16 vertices.
+So a counterexample would have maximum degree exactly 3. It would need $\lambda_2>2$, since $\mu_1\geq4$ when $\Delta=3$, and it would need $\mu_1^2<20$, since $\lambda_2<\lambda_1\leq3$. Three more facts narrow it down.
+
+1. *If $\lambda_2\geq2$ and $G$ has a bipartite subgraph $B$ with $\lambda_1(B)\geq\lambda_2(G)$, the item holds.* Indeed $\mu_1(G)\geq\mu_1(B)$. For a bipartite graph the Laplacian $D-A$ and the matrix $D+A$ are conjugate by a diagonal matrix of signs, so $\mu_1(B)$ is the largest eigenvalue of $D+A$. With $x$ the unit Perron vector of $B$ we get $x^{\mathsf T}Dx=\sum_{ij\in E}(x_i^2+x_j^2)\geq\sum_{ij\in E}2x_ix_j=\lambda_1(B)$, so $\mu_1(B)\geq2\lambda_1(B)$. Hence $\mu_1^2\geq4\lambda_2^2\geq4\lambda_2+8$, the last step because $(\lambda_2-2)(\lambda_2+1)\geq0$.
+2. *Let $x$ be an eigenvector for $\lambda_2$, and let $P$ and $Q$ be the sets of vertices where $x$ is positive and negative. Every connected component $C$ of the subgraphs induced on $P$ and on $Q$ has $\lambda_1(C)\geq\lambda_2$.* For a vertex $i$ of $P$, dropping the nonpositive terms gives $\lambda_2x_i=\sum_{j\sim i}x_j\leq\sum_{j\sim i,\,j\in P}x_j$. So the adjacency matrix of $C$ maps the positive vector $x_C$ to a vector that is at least $\lambda_2x_C$ in every entry, and the Collatz–Wielandt bound gives $\lambda_1(C)\geq\lambda_2$. Both $P$ and $Q$ are nonempty because $x$ is orthogonal to the Perron vector.
+3. By the first two facts, in a counterexample every such component is non-bipartite. So a counterexample contains two vertex-disjoint odd cycles. *Each has length 3 or 5.* Otherwise let $Z_1$ have length at least 7, and take a shortest path from $Z_1$ to the other cycle $Z_2$, starting at $u$ on $Z_1$. Three vertices of $Z_1$ on each side of $u$, and three vertices along the path continued around $Z_2$, form a spider with three legs of length three. Its largest Laplacian eigenvalue is $4.4812>\sqrt{20}$.
+
+`subcubic_small_mu1.py` uses the condition $\mu_1^2<20$ to go much further than brute force. The connected graphs with maximum degree at most 3 and $\mu_1<\sqrt{20}$ form a class that is closed under deleting a vertex that leaves the graph connected, so the class can be generated one vertex at a time. It is small: 26,789 graphs with between 3 and 30 vertices. Every one of them satisfies the item, so **the item holds for every connected graph with at most 30 vertices** (for maximum degree 3 by this run, otherwise by the reduction). The smallest value of $\mu_1^2-4\lambda_2-8$ among graphs of maximum degree 3 is $1.00004$ at 30 vertices. It is attained by two triangles joined by a long path, a family along which $\lambda_2\to\sqrt5$ and $\mu_1\to2+\sqrt5$, so the value tends to exactly 1 and the margin does not close. Up to 30 vertices, every graph in the class that is not settled by the first fact consists of two odd cycles of length 3 or 5 joined by a path, with single pendant vertices attached along the way. Proving that this description holds for all orders, and bounding $\lambda_2$ on that family, would finish the item. The earlier brute-force script `subcubic.py` checks the same statement on all graphs of maximum degree at most 3 up to 16 vertices, as an independent confirmation.
 
 ## Exhaustive data
 
@@ -108,7 +146,7 @@ The zeros are equality cases: complete bipartite graphs for item 3 and stars for
 
 **The counterexample to item 2.** Among all connected graphs with at most 11 vertices, exactly one violates $\lambda_2\leq\mu_1-2$: graph6 string ``J?`CQGoiAg?``, which is two copies of $K_4$ minus an edge joined by a path with three inner vertices, the path being attached at a vertex of degree 2 in each copy. It has $\lambda_2\approx2.6412$ and $\mu_1\approx4.6180$. The counterexample is not ours: it was published by Sulaymon Sadullo in November 2026, together with the fact that the inequality fails for every order from 11 on (see prior work). What the exhaustive run adds is that it is the smallest counterexample and the only one of its order. Lengthening the path keeps the violation: for 3 to 40 inner vertices the gap $\mu_1-2-\lambda_2$ stays negative and decreases towards about $-0.077$.
 
-**Item 6(iv), second half.** `rank_vs_randic.py` records the smallest Randić index for each rank over all connected graphs with at most 10 vertices.
+**Data for item 6(iv), second half.** `rank_vs_randic.py` records the smallest Randić index for each rank over all connected graphs with at most 10 vertices. This is the exhaustive run the proof above relies on.
 
 | Rank | Smallest $R$ | Bound $\tfrac32\sqrt{\mathrm{rk}}+1-\tfrac32\sqrt2$ | Margin |
 | ---: | ---: | ---: | ---: |
@@ -122,11 +160,9 @@ The zeros are equality cases: complete bipartite graphs for item 3 and stars for
 | 9 | 3.9659 | 3.3787 | +0.5872 |
 | 10 | 4.2190 | 3.6221 | +0.5969 |
 
-The tightest cases are the triangle (rank 3) and the triangle with a pendant vertex (rank 4). Within this range the smallest Randić index grows roughly linearly with the rank while the bound grows like its square root, so the margin widens; nothing is proved beyond 10 vertices.
+The tightest cases are the triangle (rank 3) and the triangle with a pendant vertex (rank 4). Within this range the smallest Randić index grows roughly linearly with the rank while the bound grows like its square root, so the margin widens.
 
-Since $R\geq\sqrt{n-1}$, a graph of rank $r$ can only fail if $n\leq(\tfrac32\sqrt r+1-\tfrac32\sqrt2)^2+1$. For $r\leq8$ that means at most 10 vertices, so the item holds for every connected graph of rank at most 8.
-
-`anneal_rank_randic.py` is a heuristic search for larger counterexamples. Simulated annealing over connected graphs on 11, 12, 14, 16, 20 and 26 vertices found no violation; the smallest margins it reached were $+0.80$, $+0.87$, $+1.15$, $+1.45$, $+2.08$ and $+3.33$. Annealing does not find true minima, so these figures are upper bounds on the smallest margin at each order, not evidence of what the minimum is.
+`anneal_rank_randic.py` is a heuristic search for larger counterexamples, run before the proof was found. Simulated annealing over connected graphs on 11, 12, 14, 16, 20 and 26 vertices found no violation; the smallest margins it reached were $+0.80$, $+0.87$, $+1.15$, $+1.45$, $+2.08$ and $+3.33$. Annealing does not find true minima, so these figures are upper bounds on the smallest margin at each order, not evidence of what the minimum is.
 
 ## Reproduce
 
@@ -142,6 +178,9 @@ python3 item3_steps.py 9              # the three steps of the proof of item 3, 
 python3 item4_steps.py 9              # the five inequalities in the proof of item 4, up to 9 vertices
 python3 item6ii_cases.py              # the finite checks in the proof of item 6(ii); needs networkx
 python3 subcubic.py 16 4              # item 6(iii) on all graphs of maximum degree 3 up to 16 vertices, 4 processes
+python3 subcubic_small_mu1.py 30      # item 6(iii) on all graphs of maximum degree 3 up to 30 vertices; needs nauty-labelg
+python3 rank_bound_scan.py 295        # the arithmetic in the proof of item 6(iv), second half
+python3 rank_bound_selftest.py 10     # the lower bound of that proof on every graph up to 10 vertices
 python3 anneal_rank_randic.py 11 12 14 16 20 26   # heuristic search for item 6(iv), second half
 ```
 
@@ -156,10 +195,11 @@ The paper appeared in early November 2026 and several items were taken up in pub
 - **Item 4.** Proved earlier in the issue tracker of `the-omega-institute/trureturing` (issue 26532, opened 4 November 2026 and closed 13 November citing a Lean formalisation). Its outline uses the same three ingredients in a slightly different form.
 - **Item 5.** A proof outline by reduction to trees was posted in the same tracker (issue 26564, 4 November 2026). The issue was still open when we read it.
 - **Items 6(i) and 6(iv), first half.** Issue 29416 of the same tracker records these two as covered and lists 6(ii), 6(iii) and the second half of 6(iv) as unresolved.
-- **Items 1, 1a, 1b and 6(ii).** We found no earlier proof. Issue 26398 of the same tracker took up item 1 and was closed without a result. This describes our search, not the literature.
+- **Items 1, 1a, 1b, 6(ii) and 6(iv), second half.** We found no earlier proof. Issue 26398 of the same tracker took up item 1 and was closed without a result. This describes our search, not the literature.
 
 ## References
 
+- S. Akbari, S. Ghasemi Nezhad, R. Ghazizadeh, J. Haslegrave, E. Tohidi, Lower bounds for the Randić index in terms of matching number, preprint arXiv:2402.12884 (2024).
 - G. Arizmendi, O. Arizmendi, Energy of a graph and Randić index, Linear Algebra Appl. 609 (2021) 332–338.
 - B. Bollobás, P. Erdős, Graphs of extremal weights, Ars Combin. 50 (1998) 225–233. ($R\geq\sqrt{n-1}$.)
 - D. Cvetković, I. Gutman, The algebraic multiplicity of the number zero in the spectrum of a bipartite graph, Mat. Vesnik 9 (1972) 141–150. (Rank of a tree.)
@@ -171,4 +211,4 @@ The paper appeared in early November 2026 and several items were taken up in pub
 
 ## Status
 
-Nothing here has been peer reviewed. The proofs are short enough to check by hand, and an independent read-through found no failing step. Only the proof of item 6(ii) and the derivation of items 1, 1a and 1b appear to be new, and even that rests on a search that may have missed something. The note and scripts were prepared with assistance from Claude.
+Nothing here has been peer reviewed. The proofs are short enough to check by hand. Only the proofs of item 6(ii) and of the second half of item 6(iv), and the derivation of items 1, 1a and 1b, appear to be new, and even that rests on a search that may have missed something. The proof of the second half of item 6(iv) depends on two computations, the exhaustive run to 10 vertices and the arithmetic scan, both of which the scripts here reproduce. That proof and the partial results for item 6(iii) are the newest part of the note and are provisional: they have not yet had an independent read-through, and the 30-vertex run for item 6(iii) is being repeated with the script in this folder. The note and scripts were prepared with assistance from Claude.
