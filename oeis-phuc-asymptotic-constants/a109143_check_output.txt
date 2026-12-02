@@ -1,0 +1,12 @@
+F(3/2) = (1.0615150343191076587 - 0.78981107673990745846j)  (imag part sign is the branch; real part is what matters)
+d = 68.19260413393045934404330784607087369263282700413974819476110898111337114683835732619
+d - printed = 3.8357e-74
+c = 0.241679782171000058724170446760823529819630243406508395073992160578068
+c - printed = 6.7959e-68
+t(1/2 + i y0) = -81.0   |t + 81| = 4.34e-118
+E6 theta from eta form matches A004007 b-file for n <= 541
+cube root of Theta_E6 equals A109143 b-file for n = 0.. 540
+n=10: a(n)/asymptotic = 1.02028434586,  n*(ratio-1) = 0.20284346
+n=100: a(n)/asymptotic = 1.00198537305,  n*(ratio-1) = 0.1985373
+n=300: a(n)/asymptotic = 1.00066068255,  n*(ratio-1) = 0.19820476
+n=540: a(n)/asymptotic = 1.00036690866,  n*(ratio-1) = 0.19813067

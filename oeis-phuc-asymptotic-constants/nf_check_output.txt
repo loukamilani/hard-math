@@ -1,0 +1,29 @@
+A198951: K irreducible, gcd linear, exact identity HOLDS; d=3.2340760206097024516 s=2.05371661843659 (s>1: True) c=0.628698195442375728462243507796
+   printed c matches to 25 digits: True;  diff=7.7964e-27
+A216490: K irreducible, gcd linear, exact identity HOLDS; d=4.9527745920834960085 s=1.67470889010644 (s>1: True) c=0.347210976093475529522355051245
+   printed c matches to 40 digits: True;  diff=6.8325e-43
+A198953: K irreducible, gcd linear, exact identity HOLDS; d=10.525538277661131309 s=1.62287901240921 (s>1: True) c=0.532137685960465681226667897041
+   printed c matches to 40 digits: True;  diff=6.2529e-42
+A218250: K irreducible, gcd linear, exact identity HOLDS; d=3.3619630612962692976 s=3.59867755968746 (s>1: True) c=2.22746024288539253119880852553
+   printed c matches to 36 digits: True;  diff=8.8558e-38
+A218251: K irreducible, gcd linear, exact identity HOLDS; d=4.2142983943967634048 s=3.82363179949014 (s>1: True) c=2.16425388387062834946649684168
+   printed c matches to 12 digits: True;  diff=6.2835e-13
+A200074: K irreducible, gcd linear, exact identity HOLDS; d=4.7705399854050970807 s=2.0132992019065 (s>1: True) c=0.612892860188927397373455569337
+   printed c matches to 24 digits: True;  diff=-4.3066e-25
+A200725: K irreducible, gcd linear, exact identity HOLDS; d=7.1535029565057178869 s=1.52931255919506 (s>1: True) c=0.263007837918854113893696710066
+   printed c matches to 26 digits: True;  diff=6.6314e-29
+A200028: K irreducible, gcd linear, exact identity HOLDS; d=7.9182299149434628733 s=1.54097751286329 (s>1: True) c=0.283739249400026380987636184459
+   printed c matches to 9 digits: True;  diff=4.0003e-10
+A200029: K irreducible, gcd linear, exact identity HOLDS; d=7.4064363169229999429 s=1.52494984557992 (s>1: True) c=0.268208461330470914429962064049
+   printed c matches to 27 digits: True;  diff=4.934e-29
+   Phuc's polynomial in u = r^2 has 1 positive real root(s)
+A199874: K irreducible, gcd linear, exact identity HOLDS; d=5.2824562298433614975 s=1.84334378476131 (s>1: True) c=0.495590103779067221183289280904
+   printed c matches to 23 digits: True;  diff=-7.191e-25
+   Phuc's polynomial in u = r^2 has 1 positive real root(s)
+A200075: K irreducible, gcd linear, exact identity HOLDS; d=5.8982893008451361139 s=1.67343589918758 (s>1: True) c=0.656947859044624009263362998791
+   printed c matches to 42 digits: True;  diff=5.0562e-44
+A198888: K irreducible, gcd linear, exact identity HOLDS; d=3.6863678780476436335 s=1.78480519891731 (s>1: True) c=0.733619164257269359158792403046
+   printed c matches to 41 digits: True;  diff=6.1931e-41
+A212383: K irreducible, gcd linear, exact identity HOLDS; d=2.9170204497552985321 s=1.89073453322259 (s>1: True) c=0.415028509255451481644332572689
+   printed c matches to 24 digits: True;  diff=5.7269e-25
+ALL OK
