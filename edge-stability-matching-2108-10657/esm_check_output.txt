@@ -1,0 +1,9 @@
+vertices 12 edges 15 max degree 3 graph6 KhEGPG@?G?q@ planar False
+chi'(G) = 3
+es(G) = 4; number of minimum mitigating sets: 9
+some minimum mitigating set is a matching: False
+example minimum mitigating set: (('a2', 't'), ('t', 'b2'), ('a1', 'b3'), ('a3', 'b1'))  matching: False
+smallest mitigating matching has size 5
+path of length 1 at p: n=13, chi'=3, es=4, some minimum mitigating set is a matching: False
+path of length 2 at p: n=14, chi'=3, es=4, some minimum mitigating set is a matching: False
+path of length 3 at p: n=15, chi'=3, es=4, some minimum mitigating set is a matching: False
