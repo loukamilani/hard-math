@@ -121,21 +121,21 @@ $$R\geq r\,\psi(N)\geq r\,\psi(b^2)>\tfrac49b^2\,\psi(b^2)=\tfrac23\,4^{-1/3}\,b
 
 *Reductions.* The item holds whenever $\Delta\geq4$, because $\mu_1\geq\Delta+1$ (Grone and Merris) and $\lambda_2\leq\Delta$, and $(\Delta+1)^2\geq4\Delta+8$ once $\Delta\geq4$.
 
-Paths and cycles satisfy it too. For an even cycle $\mu_1=4$ and $\lambda_2<2$. For an odd cycle, with $c=\cos(\pi/n)$, we have $\mu_1=2+2c$ and $4\lambda_2+8=16c^2$, and $2+2c\geq4c$. For the path, $\mu_1=2+2\cos(\pi/n)$ and $\lambda_2=2\cos\frac{2\pi}{n+1}$, and the claim reduces to $\sqrt2\,\sin\frac{\pi}{2n+2}\geq\sin\frac{\pi}{2n}$. That is an equality for $n=2$, and for $n\geq3$ it holds because $\sin(tx)\leq t\sin x$ for $t\geq1$ and $(n+1)/n\leq\sqrt2$.
+Paths and cycles satisfy it too. For an even cycle $\mu_1=4$ and $\lambda_2<2$. For an odd cycle, with $c=\cos(\pi/n)$, we have $\mu_1=2+2c$ and $4\lambda_2+8=16c^2$, and $2+2c\geq4c$. For the path, $\mu_1=2+2\cos(\pi/n)$ and $\lambda_2=2\cos\frac{2\pi}{n+1}$, and the claim reduces to $\sqrt2\,\sin\frac{\pi}{2n+2}\geq\sin\frac{\pi}{2n}$. That is an equality for $n=2$, and for $n\geq3$ it holds because $\sin(tx)\leq t\sin x$ whenever $t\geq1$ and $0<tx\leq\pi$, and $(n+1)/n\leq\sqrt2$.
 
 So let $\Delta=3$. Then $\lambda_2<\lambda_1\leq3$, so the item holds if $\mu_1^2\geq20$. Graphs with at most 9 vertices are covered by the exhaustive run. What remains is the case
 
 $$\Delta=3,\qquad\mu_1<\sqrt{20},\qquad n\geq10.$$
 
-*The list.* Let $\mathcal C$ be the set of connected graphs on 10 vertices with maximum degree at most 3 and $\mu_1<\sqrt{20}$. Deleting vertices or edges does not increase $\mu_1$, so every connected induced subgraph of $G$ on 10 vertices belongs to $\mathcal C$. The list is short: of the 1,733 connected graphs on 10 vertices with maximum degree at most 3, only 23 have $\mu_1<\sqrt{20}$.
+*The list.* Let $\mathcal C$ be the set of connected graphs on 10 vertices with maximum degree at most 3 and $\mu_1<\sqrt{20}$. Deleting vertices or edges does not increase $\mu_1$: deleting an edge subtracts a positive semidefinite matrix from the Laplacian, and deleting a vertex amounts to deleting its edges and then dropping an isolated vertex, which only removes a zero eigenvalue. So every connected induced subgraph of $G$ on 10 vertices belongs to $\mathcal C$. The list is short: of the 1,733 connected graphs on 10 vertices with maximum degree at most 3, only 23 have $\mu_1<\sqrt{20}$.
 
-Call the *type* of a vertex its degree together with the sorted list of the degrees of its neighbours. `item6iii_local.py` builds $\mathcal C$ and checks three facts, the last two in exact rational arithmetic.
+Call the *type* of a vertex its degree together with the sorted list of the degrees of its neighbours. `item6iii_local.py` builds $\mathcal C$ and checks three facts, the last two in exact rational arithmetic. It also certifies in exact arithmetic that each of the 1,710 graphs it leaves out has $\mu_1\geq\sqrt{20}$, so no member of $\mathcal C$ is missed.
 
 - (A) Every graph in $\mathcal C$ has radius at least 4.
-- (B) Every graph in $\mathcal C$ with a vertex of degree 3 has $\mu_1^2\geq17.9$. The smallest value of $\mu_1$ is $4.2357$, against $\sqrt{17.9}=4.2308$.
+- (B) Every graph in $\mathcal C$ with a vertex of degree 3 has $\mu_1^2\geq17.9$. The smallest certified lower bound for $\mu_1$ is $4.2357$, against $\sqrt{17.9}=4.2308$.
 - (C) There are positive weights $f(t)$, one for each of the 14 types $t$ that occur, such that every vertex $v$ of every graph in $\mathcal C$ satisfies $\sum_{u\sim v}f(\mathrm{type}(u))\leq\tfrac{99}{40}\,f(\mathrm{type}(v))$. The weights are listed in the script; 36 different local pictures occur, and the largest ratio is $1304/527\approx2.4744$.
 
-*Step 1: a ball of radius 3 has at most 9 vertices.* Suppose the ball around $v$ has at least 10. Take the first 10 vertices in breadth-first order from $v$. Each of them has its breadth-first parent among them, so they induce a connected subgraph in which every vertex is within distance 3 of $v$. That subgraph is in $\mathcal C$ and has radius at most 3, contradicting (A).
+*Step 1: a ball of radius 3 has at most 9 vertices.* Suppose the ball around $v$ has at least 10. Take the first 10 vertices in breadth-first order from $v$. Breadth-first order lists vertices by distance from $v$, so all 10 lie in the ball. Each of them has its breadth-first parent among them, so they induce a connected subgraph in which every vertex is within distance 3 of $v$. That subgraph is in $\mathcal C$ and has radius at most 3, contradicting (A).
 
 *Step 2: a bound on the spectral radius.* We show $\lambda_1\leq99/40$. Fix a vertex $v$. By Step 1 the ball of radius 3 around $v$ has at most 9 vertices, and since $G$ is connected with at least 10 vertices we can add neighbouring vertices one at a time to get a set $S$ of exactly 10 vertices that contains the ball and induces a connected subgraph $H$. Then $H$ is in $\mathcal C$. Every vertex within distance 2 of $v$ has all its neighbours in $S$, so it has the same degree in $H$ as in $G$. Therefore $v$ and each of its neighbours have the same type in $H$ as in $G$. Put $w_v=f(\mathrm{type}(v))$, with types taken in $G$. Applying (C) to $v$ in $H$ gives $\sum_{u\sim v}w_u\leq\tfrac{99}{40}w_v$. This holds at every vertex, so $Aw\leq\tfrac{99}{40}w$ entrywise with $w$ positive, and pairing with the Perron vector gives $\lambda_1\leq99/40$.
 
@@ -145,7 +145,7 @@ Call the *type* of a vertex its degree together with the sorted list of the degr
 
 $$\mu_1^2\geq17.9=4\cdot\tfrac{99}{40}+8\geq4\lambda_1+8\geq4\lambda_2+8.$$
 
-So in this range the stronger inequality with $\lambda_1$ in place of $\lambda_2$ holds. The margin cannot be improved much: for two triangles joined by a long path, $\lambda_2\to\sqrt5$ and $\mu_1\to2+\sqrt5$, so $\mu_1^2-4\lambda_2-8\to1$.
+So when $\Delta=3$, $\mu_1<\sqrt{20}$ and $n\geq10$, the stronger inequality with $\lambda_1$ in place of $\lambda_2$ holds. It fails for smaller graphs such as $K_4$. In this range the constant 8 cannot be raised above 9: for two triangles joined by a path attached at one vertex of each, the difference $\mu_1^2-4\lambda_2-8$ is $1.000002$ with 30 inner vertices and decreases towards 1 as the path grows, consistent with $\lambda_2\to\sqrt5$ and $\mu_1\to2+\sqrt5$. The bound $17.9$ in (B) is correspondingly close to the apparent infimum $9+4\sqrt5\approx17.94$.
 
 *Cross-checks.* `subcubic_small_mu1.py` generates every connected graph with maximum degree at most 3 and $\mu_1<\sqrt{20}$ one vertex at a time, which is possible because the class is closed under deleting a vertex that leaves the graph connected. `subcubic.py` checks the item by brute force on all graphs of maximum degree at most 3 up to 16 vertices. Neither is needed for the proof; both agree with it.
 
@@ -198,7 +198,7 @@ python3 item3_steps.py 9              # the three steps of the proof of item 3, 
 python3 item4_steps.py 9              # the five inequalities in the proof of item 4, up to 9 vertices
 python3 item6ii_cases.py              # the finite checks in the proof of item 6(ii); needs networkx
 python3 subcubic.py 16 4              # item 6(iii) on all graphs of maximum degree 3 up to 16 vertices, 4 processes
-python3 item6iii_local.py             # the three checks in the proof of item 6(iii); needs networkx
+python3 item6iii_local.py             # the three checks in the proof of item 6(iii); needs networkx; output in results_item6iii_local.txt
 python3 subcubic_small_mu1.py 30      # cross-check of item 6(iii) up to 30 vertices; needs nauty-labelg
 python3 rank_bound_scan.py 295        # the arithmetic in the proof of item 6(iv), second half
 python3 rank_bound_selftest.py 10     # the lower bound of that proof on every graph up to 10 vertices
@@ -232,4 +232,4 @@ The paper appeared in early November 2026 and several items were taken up in pub
 
 ## Status
 
-Nothing here has been peer reviewed. The proofs are short enough to check by hand. The proofs other than that of item 6(iii) have each had one independent read-through, which found no failing step and reproduced the computations up to 8 or 9 vertices; the proof of item 6(iii) is the newest and its three finite checks have been run with two independently written programs. Only the proofs of items 6(ii), 6(iii) and the second half of 6(iv), and the derivation of items 1, 1a and 1b, appear to be new, and even that rests on a search that may have missed something. The proofs of item 6(iii) and of the second half of item 6(iv) depend on computations that the scripts here reproduce: the exhaustive runs to 9 and 10 vertices, the arithmetic scan, and the checks on the 23 graphs. The note and scripts were prepared with assistance from Claude.
+Nothing here has been peer reviewed. The proofs are short enough to check by hand. Each proof has had one independent read-through, which found no failing step and reproduced the computations up to 8 or 9 vertices; the three finite checks behind item 6(iii) were reproduced by three independently written programs. Only the proofs of items 6(ii), 6(iii) and the second half of 6(iv), and the derivation of items 1, 1a and 1b, appear to be new, and even that rests on a search that may have missed something. The proofs of item 6(iii) and of the second half of item 6(iv) depend on computations that the scripts here reproduce: the exhaustive runs to 9 and 10 vertices, the arithmetic scan, and the checks on the 23 graphs. The note and scripts were prepared with assistance from Claude.

@@ -1,7 +1,8 @@
 """The finite checks behind the proof of item 6(iii),  mu_1^2 >= 4*lambda_2 + 8.
 
 Let C10 be the set of connected graphs on 10 vertices with maximum degree <= 3 and mu_1 < sqrt(20).
-(The list is built with a tolerance that can only make it larger, which is the safe direction.)
+(The list is built in floating point with a tolerance that can only make it larger, and every graph left
+out is certified in exact arithmetic to have mu_1^2 >= 20, so no member of C10 is missed.)
 The proof in the README needs three facts about C10:
   (A) every graph in C10 has radius at least 4;
   (B) every graph in C10 with a vertex of degree 3 has mu_1^2 >= 179/10;
@@ -21,14 +22,16 @@ F = {(1, (2,)): Fr(1), (1, (3,)): Fr(1),
      (3, (1, 3, 3)): Fr(493, 200), (3, (2, 2, 2)): Fr(959, 500), (3, (2, 2, 3)): Fr(81, 40),
      (3, (2, 3, 3)): Fr(2633, 1000)}
 def c10():
-    out = []
+    """Returns the number of candidate graphs, the kept list, and whether every discarded graph is certified outside C10."""
+    out = []; certified = True
     p = subprocess.run(["nauty-geng", "-q", "-c", "-D3", "10"], capture_output=True)
     lines = p.stdout.split()
     for g6 in lines:
         G = nx.from_graph6_bytes(g6)
         L = nx.laplacian_matrix(G).toarray().astype(float)
         if np.linalg.eigvalsh(L)[-1] < 20 ** 0.5 + 1e-7: out.append((g6.decode(), G))
-    return len(lines), out
+        elif mu1_lower(G) ** 2 < 20: certified = False      # exact: a discarded graph must have mu_1^2 >= 20
+    return len(lines), out, certified
 def vtype(G, v): return (G.degree(v), tuple(sorted(G.degree(u) for u in G[v])))
 def mu1_lower(G):
     """An exact rational lower bound for mu_1: the Rayleigh quotient of a rational vector."""
@@ -37,8 +40,9 @@ def mu1_lower(G):
     num = sum((xr[nodes.index(u)] - xr[nodes.index(v)]) ** 2 for u, v in G.edges())
     return num / sum(t * t for t in xr)
 if __name__ == "__main__":
-    total, graphs = c10()
+    total, graphs, certified = c10()
     print(f"connected graphs on 10 vertices with maximum degree <= 3: {total}; with mu_1 < sqrt(20): {len(graphs)}")
+    print(f"every one of the {total - len(graphs)} discarded graphs has a rational Rayleigh quotient q with q^2 >= 20 ->", "ok" if certified else "FAIL")
     okA = all(nx.radius(G) >= 4 for _, G in graphs)
     print("(A) smallest radius:", min(nx.radius(G) for _, G in graphs), "->", "ok" if okA else "FAIL")
     okB = True; worstB = None
@@ -57,4 +61,4 @@ if __name__ == "__main__":
             if ratio > worstC[0]: worstC = (ratio, (tv, tus))
             if ratio > ELL: okC = False
     print(f"(C) {len(configs)} local configurations; largest ratio {worstC[0]} = {float(worstC[0]):.5f} at {worstC[1]}; 99/40 = {float(ELL)} ->", "ok" if okC else "FAIL")
-    print("ALL CHECKS PASS" if okA and okB and okC else "SOME CHECK FAILED")
+    print("ALL CHECKS PASS" if okA and okB and okC and certified else "SOME CHECK FAILED")

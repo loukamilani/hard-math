@@ -1,0 +1,6 @@
+connected graphs on 10 vertices with maximum degree <= 3: 1733; with mu_1 < sqrt(20): 23
+every one of the 1710 discarded graphs has a rational Rayleigh quotient q with q^2 >= 20 -> ok
+(A) smallest radius: 4 -> ok
+(B) smallest certified mu_1: 4.235660 at I??ED@OJ?; sqrt(17.9) = 4.230839 -> ok
+(C) 36 local configurations; largest ratio 1304/527 = 2.47438 at ((2, (2, 3)), ((2, (2, 2)), (3, (2, 3, 3)))); 99/40 = 2.475 -> ok
+ALL CHECKS PASS
