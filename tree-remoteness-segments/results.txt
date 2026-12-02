@@ -1,0 +1,112 @@
+verify.py  python 3.13.18  networkx 3.7  full
+==============================================================================
+PART 0. The worked example in Section 4 of the paper (it reports 79 < 85 for D = (10,1,1,1,1))
+  D=(10,1^4)  max transmissions: {10,1,1,1,1}: 99; {1,1} -10- {1,1}: 92; {10,1} -1- {1,1}: 101
+  D=(9,1^4)  max transmissions: {9,1,1,1,1}: 85; {1,1} -9- {1,1}: 79; {9,1} -1- {1,1}: 87
+==============================================================================
+PART 1. D* = (622,399,47,13,13,1,1,1)
+  n = 1098
+  three-branch tree T* = {13,13} -622- {47} -399- {1,1,1}
+  max transmission of T*: leaves 569439, all vertices 569439, networkx 569439 (claimed 569439)
+  trees with <= 2 branch vertices (star + all double stars): 114
+  minimum max transmission among them: 569540 (claimed 569540), attained by {13,13} -622- {399,47,1,1,1}
+  gap in max transmission: 101
+  -- exhaustive: all skeletons with 8 edges and all length assignments
+  series-reduced skeletons with 8 edges: 5
+  labelled (skeleton, assignment) pairs: 16800
+  minimum max transmission by number of branch vertices h: {1: 570316, 2: 569540, 3: 569439}
+  global minimum 569439; minimising pairs 1; isomorphism classes 1; equal to T*: True
+  (35s)
+==============================================================================
+PART 2. Table of further examples: three-branch tree vs all trees with <= 2 branch vertices
+  k   n     D                              three-branch tree                               T        <=2   gap  note
+  8   580   (336,193,27,10^2,1^3)          {10,10} -336- {27} -193- {1,1,1}           157045     157046     1  study8677 (n=580)
+  9   269   (163,67,14,10^2,1^4)           {10,10} -163- {14} -67- {1,1,1,1}           32589      32590     1  
+  9   347   (200,93,23,13^2,1^4)           {13,13} -200- {23} -93- {1,1,1,1}           53635      53662    27  
+  10  173   (72,43,32,7^3,1^4)             {7,7,7} -72- {32} -43- {1,1,1,1}            11248      11249     1  
+  11  136   (56,27,23,8^3,1^5)             {8,8,8} -56- {23} -27- {1,1,1,1,1}           6622       6623     1  
+  12  126   (52,21,19,9^3,1^6)             {9,9,9} -52- {19} -21- {1,1,1,1,1,1}         5526       5528     2  
+  13  125   (50,21,10^2,9^3,1^6)           {9,9,9} -50- {10,10} -21- {1,1,1,1,1,1}       5268       5270     2  study8677 (n=125)
+  14  139   (61,19,17,11^3,1^8)            {11,11,11} -61- {17} -19- {1,1,1,1,1,1,1,1}       6699       6704     5  
+  15  147   (65,19,17,12^3,1^9)            {12,12,12} -65- {17} -19- {1,1,1,1,1,1,1,1,1}       7458       7459     1  
+  16  157   (71,19,17,13^3,1^10)           {13,13,13} -71- {17} -19- {1,1,1,1,1,1,1,1,1,1}       8519       8520     1  
+  17  169   (77,20,18,14^3,1^11)           {14,14,14} -77- {18} -20- {1,1,1,1,1,1,1,1,1,1,1}       9864       9870     6  
+  13  507   (315,116,25,21^2,1^8)          {21,21} -315- {25} -116- {1,1,1,1,1,1,1,1}     115399     115501   102  s66lem (n=507)
+  8   8918  (5111,3694,79,15^2,1^3)        {15,15} -5111- {79} -3694- {1,1,1}       39336710   39337833  1123  s66lem (n=8918)
+  10  211   (127,42,12^3,1^5)              {12,12} -127- {12} -42- {1,1,1,1,1}         19373      19374     1  study8677 (n=211)
+  8   3042  (1832,1084,74,24^2,1^3)        {24,24} -1832- {74} -1084- {1,1,1}        4479588    4479800   212  tangle-network (n=3042), tree not stated there; ours
+  9   759   (467,253,11,8^3,1^3)           {8,8} -467- {11,8} -253- {1,1,1}           276821     276823     2  tangle-network (n=759), tree not stated there; ours
+==============================================================================
+PART 3. Theorem B family D(lam,m) = lam*(622,399,47,13,13,1,1,1) + (1^m)
+  T' = {13lam,13lam} -622lam- {47lam,1^m} -399lam- {lam,lam,lam}
+  m=0 k= 8 lam= 1 n=  1098  T'=      569439  min(<=2)=      569540  diff=     101  counterexample   [lam >= 7m: theorem applies]
+  m=0 k= 8 lam= 2 n=  2195  T'=     2276659  min(<=2)=     2277063  diff=     404  counterexample   [lam >= 7m: theorem applies]
+  m=0 k= 8 lam= 3 n=  3292  T'=     5121660  min(<=2)=     5122569  diff=     909  counterexample   [lam >= 7m: theorem applies]
+  m=0: T' beats every tree with <=2 branch vertices for lam in [1, 2, 3]
+  m=1 k= 9 lam= 1 n=  1099  T'=      570069  min(<=2)=      569548  diff=    -521  not beaten by T'
+  m=1 k= 9 lam= 2 n=  2196  T'=     2277906  min(<=2)=     2277090  diff=    -816  not beaten by T'
+  m=1 k= 9 lam= 3 n=  3293  T'=     5123512  min(<=2)=     5122627  diff=    -885  not beaten by T'
+  m=1 k= 9 lam= 4 n=  4390  T'=     9106887  min(<=2)=     9106159  diff=    -728  not beaten by T'
+  m=1 k= 9 lam= 5 n=  5487  T'=    14228031  min(<=2)=    14227686  diff=    -345  not beaten by T'
+  m=1 k= 9 lam= 6 n=  6584  T'=    20486944  min(<=2)=    20487208  diff=     264  counterexample
+  m=1 k= 9 lam= 7 n=  7681  T'=    27883626  min(<=2)=    27884725  diff=    1099  counterexample   [lam >= 7m: theorem applies]
+  m=1 k= 9 lam= 8 n=  8778  T'=    36418077  min(<=2)=    36420237  diff=    2160  counterexample   [lam >= 7m: theorem applies]
+  m=1: T' beats every tree with <=2 branch vertices for lam in [6, 7, 8]
+  m=2 k=10 lam= 5 n=  5488  T'=    14231207  min(<=2)=    14227692  diff=   -3515  not beaten by T'
+  m=2 k=10 lam= 6 n=  6585  T'=    20490755  min(<=2)=    20487215  diff=   -3540  not beaten by T'
+  m=2 k=10 lam= 7 n=  7682  T'=    27888072  min(<=2)=    27884733  diff=   -3339  not beaten by T'
+  m=2 k=10 lam= 8 n=  8779  T'=    36423158  min(<=2)=    36420246  diff=   -2912  not beaten by T'
+  m=2 k=10 lam= 9 n=  9876  T'=    46096013  min(<=2)=    46093754  diff=   -2259  not beaten by T'
+  m=2 k=10 lam=10 n= 10973  T'=    56906637  min(<=2)=    56905257  diff=   -1380  not beaten by T'
+  m=2 k=10 lam=11 n= 12070  T'=    68855030  min(<=2)=    68854755  diff=    -275  not beaten by T'
+  m=2 k=10 lam=12 n= 13167  T'=    81941192  min(<=2)=    81942248  diff=    1056  counterexample
+  m=2 k=10 lam=13 n= 14264  T'=    96165123  min(<=2)=    96167736  diff=    2613  counterexample
+  m=2 k=10 lam=14 n= 15361  T'=   111526823  min(<=2)=   111531219  diff=    4396  counterexample   [lam >= 7m: theorem applies]
+  m=2: T' beats every tree with <=2 branch vertices for lam in [12, 13, 14]
+  m=3 k=11 lam=10 n= 10974  T'=    56912988  min(<=2)=    56905268  diff=   -7720  not beaten by T'
+  m=3 k=11 lam=11 n= 12071  T'=    68862016  min(<=2)=    68854767  diff=   -7249  not beaten by T'
+  m=3 k=11 lam=12 n= 13168  T'=    81948813  min(<=2)=    81942261  diff=   -6552  not beaten by T'
+  m=3 k=11 lam=13 n= 14265  T'=    96173379  min(<=2)=    96167750  diff=   -5629  not beaten by T'
+  m=3 k=11 lam=14 n= 15362  T'=   111535714  min(<=2)=   111531234  diff=   -4480  not beaten by T'
+  m=3 k=11 lam=15 n= 16459  T'=   128035818  min(<=2)=   128032713  diff=   -3105  not beaten by T'
+  m=3 k=11 lam=16 n= 17556  T'=   145673691  min(<=2)=   145672187  diff=   -1504  not beaten by T'
+  m=3 k=11 lam=17 n= 18653  T'=   164449333  min(<=2)=   164449656  diff=     323  counterexample
+  m=3 k=11 lam=18 n= 19750  T'=   184362744  min(<=2)=   184365120  diff=    2376  counterexample
+  m=3 k=11 lam=19 n= 20847  T'=   205413924  min(<=2)=   205418579  diff=    4655  counterexample
+  m=3 k=11 lam=20 n= 21944  T'=   227602873  min(<=2)=   227610033  diff=    7160  counterexample
+  m=3 k=11 lam=21 n= 23041  T'=   250929591  min(<=2)=   250939482  diff=    9891  counterexample   [lam >= 7m: theorem applies]
+  m=3: T' beats every tree with <=2 branch vertices for lam in [17, 18, 19, 20, 21]
+==============================================================================
+PART 4. Theorem C: k = 7 segments, every three-branch tree loses to a tree with <= 2 branch vertices
+  all 3417 multisets of 7 positive integers with sum <= 30: min(h=3) > min(h<=2) in every case; smallest gap 2 at D=(7, 3, 1, 1, 1, 1, 1)  (22s)
+  150 random 7-segment sequences (entries up to 900): no failure; smallest gap 3 at D=(900, 120, 15, 3, 2, 1, 1)  (34s)
+==============================================================================
+PART 5. Lemma 1, Lemma 2 (and paper's Lemma 4.1, Obs. 2.7, k >= 2h+1, Theorem C) on all trees with <= 14 vertices
+  trees with a branch vertex: 5433
+  Obs. 2.7 (outpost is a leaf) and k >= 2h+1 checked on all of them; own BFS = networkx BFS at every vertex
+  Lemma 1(a) instances 15493, Lemma 1(b) instances 36144
+  Lemma 2 identities and iff-criterion on 10060 internal segments (9970 starrings lower rho); corollary instances 10249; paper's Lemma 4.1 instances 8295
+  trees with k = 7, h = 3 among them: 408 (Theorem C is checked in part 4)
+  (4s)
+==============================================================================
+PART 6. All trees with <= 19 vertices: is any remoteness minimiser of its segment sequence a tree with >= 3 branch vertices?
+  n= 4:       1 trees,     1 segment sequences,    0 with a tree having >= 3 branch vertices; none has such a minimiser
+  n= 5:       2 trees,     2 segment sequences,    0 with a tree having >= 3 branch vertices; none has such a minimiser
+  n= 6:       5 trees,     4 segment sequences,    0 with a tree having >= 3 branch vertices; none has such a minimiser
+  n= 7:      10 trees,     7 segment sequences,    0 with a tree having >= 3 branch vertices; none has such a minimiser
+  n= 8:      22 trees,    11 segment sequences,    1 with a tree having >= 3 branch vertices; none has such a minimiser
+  n= 9:      46 trees,    17 segment sequences,    2 with a tree having >= 3 branch vertices; none has such a minimiser
+  n=10:     105 trees,    25 segment sequences,    4 with a tree having >= 3 branch vertices; none has such a minimiser
+  n=11:     234 trees,    36 segment sequences,    7 with a tree having >= 3 branch vertices; none has such a minimiser
+  n=12:     550 trees,    50 segment sequences,   12 with a tree having >= 3 branch vertices; none has such a minimiser
+  n=13:    1300 trees,    70 segment sequences,   19 with a tree having >= 3 branch vertices; none has such a minimiser
+  n=14:    3158 trees,    94 segment sequences,   30 with a tree having >= 3 branch vertices; none has such a minimiser
+  n=15:    7740 trees,   127 segment sequences,   45 with a tree having >= 3 branch vertices; none has such a minimiser
+  n=16:   19319 trees,   168 segment sequences,   66 with a tree having >= 3 branch vertices; none has such a minimiser
+  n=17:   48628 trees,   222 segment sequences,   95 with a tree having >= 3 branch vertices; none has such a minimiser
+  n=18:  123866 trees,   288 segment sequences,  134 with a tree having >= 3 branch vertices; none has such a minimiser
+  n=19:  317954 trees,   375 segment sequences,  186 with a tree having >= 3 branch vertices; none has such a minimiser
+  (72s)
+==============================================================================
+FAILURES: 0
+total time 546s
