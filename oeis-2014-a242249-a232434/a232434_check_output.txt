@@ -1,0 +1,6 @@
+limit of reversed rows of A232433 (first terms): [1, 2, 6, 14, 32, 68, 142, 276, 542, 1022, 1876, 3394, 6066, 10628, 18412, 31344]
+OEIS DATA prefix agrees with the limit row: True
+f independent of the choice of maximising box for all partitions of D < 22 : True
+sum_{lambda |- D} f(lambda) for D = 0.. 21 : [1, 2, 6, 14, 32, 68, 142, 276, 542, 1022, 1876, 3394, 6066, 10628, 18412, 31344, 52868, 88370, 146180, 239310, 388370, 624688]
+a(D+1) = sum_{lambda |- D} f(lambda) for D = 0.. 21 : True
+(the conjecture read literally, a(D) = sum over lambda |- D, with a(1) = 1 first term: False )
