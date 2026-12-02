@@ -1,0 +1,1546 @@
+id,old_status,enonce,lemmas_used,integrality_used,transcendental_encoding
+624,open,λ2 ≤ (1 + Randić),sqen_1,no,no
+632,open,λ2 ≤ (2 + Randić),sqen_1,no,no
+643,open,λ2 ≤ (Randić - 1),sqen_1,no,no
+3581,open,λ2 ≤ (rank(A) + Randić),rank_range sqen_1,no,no
+3593,open,λ2 ≤ (Randić ^ rank(A)),R_pos rank_range sqen_1,no,yes
+3595,open,λ2 ≤ (Randić + sqrt(2)),sqen_1,no,no
+3599,open,λ2 ≤ (Randić ^ sqrt(2)),R_pos sqen_1,no,yes
+3684,open,λ2 ≤ sqrt((Randić ^ 2)),R_pos complete_char dia_n hong l2_sign randic_n sqen_1,no,no
+20075,open,λ2 ≤ (1 + (1 + Randić)),sqen_1,no,no
+20079,open,λ2 ≤ (1 - (1 - Randić)),sqen_1,no,no
+20083,open,λ2 ≤ (1 / (1 / Randić)),R_pos sqen_1,no,no
+20099,open,λ2 ≤ (1 + (2 + Randić)),sqen_1,no,no
+20103,open,λ2 ≤ (1 - (2 - Randić)),sqen_1,no,no
+20132,open,λ2 ≤ (1 + (Randić - 1)),sqen_1,no,no
+20135,open,λ2 ≤ (1 + (Randić - 2)),sqen_1,no,no
+20210,open,λ2 ≤ (2 + (1 + Randić)),sqen_1,no,no
+20216,open,λ2 ≤ (2 - (1 - Randić)),sqen_1,no,no
+20250,open,λ2 ≤ (2 + (2 + Randić)),sqen_1,no,no
+20256,open,λ2 ≤ (2 - (2 - Randić)),sqen_1,no,no
+20268,open,λ2 ≤ (2 / (2 / Randić)),R_pos sqen_1,no,no
+20305,open,λ2 ≤ (2 + (Randić - 1)),sqen_1,no,no
+20310,open,λ2 ≤ (2 + (Randić - 2)),sqen_1,no,no
+20317,open,λ2 ≤ (2 * (Randić / 2)),sqen_1,no,no
+20319,open,λ2 ≤ (2 ^ (Randić / 2)),sqen_1,no,yes
+20507,open,λ2 ≤ (Randić + (1 + 2)),sqen_1,no,no
+20512,open,λ2 ≤ (Randić + (1 - 2)),sqen_1,no,no
+20513,open,λ2 ≤ (Randić - (1 - 2)),sqen_1,no,no
+20516,open,λ2 ≤ (Randić + (1 / 2)),sqen_1,no,no
+20517,open,λ2 ≤ (Randić - (1 / 2)),sqen_1,no,no
+20519,open,λ2 ≤ (Randić + (2 + 2)),sqen_1,no,no
+20539,open,λ2 ≤ (Randić + sqrt(rank(A))),rank_range sqen_1,no,no
+20541,open,λ2 ≤ (Randić * sqrt(rank(A))),R_pos complete_char l1_deg l2_sign m_bounds mu2_deg powers_l2 randic_n rank_range rk_m_R sqen_1 sqen_hong2,no,no
+20544,open,λ2 ≤ (Randić + log(rank(A))),rank_range sqen_1,no,yes
+20549,open,λ2 ≤ (Randić + sqrt(Randić)),R_pos sqen_1,no,no
+20554,open,λ2 ≤ (Randić + log(Randić)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+20558,open,λ2 ≤ (Randić ^ log(Randić)),R_pos powers_l2 randic_n sqen_1,no,yes
+20560,open,λ2 ≤ (Randić + sqrt(sqrt(2))),sqen_1,no,no
+20565,open,λ2 ≤ (Randić + log(sqrt(2))),sqen_1,no,yes
+20566,open,λ2 ≤ (Randić - log(sqrt(2))),sqen_1,no,yes
+20568,open,λ2 ≤ (Randić / log(sqrt(2))),R_pos sqen_1,no,yes
+20732,open,λ2 ≤ ((1 + Randić) - 1),sqen_1,no,no
+20733,open,λ2 ≤ ((1 + Randić) - 2),sqen_1,no,no
+20764,open,λ2 ≤ ((2 + Randić) - 1),sqen_1,no,no
+20765,open,λ2 ≤ ((2 + Randić) - 2),sqen_1,no,no
+20774,open,λ2 ≤ ((2 * Randić) / 2),sqen_1,no,no
+20782,open,λ2 ≤ ((2 ^ Randić) / 2),R_pos sqen_1,no,yes
+20819,open,λ2 ≤ ((Randić / 2) ^ 2),R_pos complete_char l2_sign m_bounds m_pos mined_19 mined_9 randic_n sqen_1,no,no
+81800,open,Randić ≤ ((2 * Randić) - λ2),sqen_1,no,no
+81878,open,Randić ≤ ((2 ^ Randić) - λ2),R_pos sqen_1,no,yes
+117699,open,λ2 ≤ (1 + (rank(A) + Randić)),rank_range sqen_1,no,no
+117741,open,λ2 ≤ (1 + (Randić + sqrt(2))),sqen_1,no,no
+117744,open,λ2 ≤ (1 + (Randić - sqrt(2))),sqen_1,no,no
+117753,open,λ2 ≤ (1 + (Randić ^ sqrt(2))),R_pos sqen_1,no,yes
+117763,open,λ2 ≤ (1 - (log(1) - Randić)),sqen_1,no,yes
+117778,open,λ2 ≤ (1 - (sqrt(2) - Randić)),sqen_1,no,no
+117948,open,λ2 ≤ (1 + sqrt((2 ^ Randić))),R_pos sqen_1,no,yes
+118008,open,λ2 ≤ (1 + sqrt((Randić ^ 2))),sqen_1,no,no
+118360,open,λ2 ≤ (2 ^ (2 * sqrt(Randić))),R_pos sqen_1,no,yes
+118368,open,λ2 ≤ (2 * (2 ^ sqrt(Randić))),R_pos sqen_1,no,yes
+118370,open,λ2 ≤ (2 ^ (2 ^ sqrt(Randić))),R_pos sqen_1,no,yes
+118385,open,λ2 ≤ (2 ^ (2 * log(Randić))),R_pos sqen_1,no,yes
+118426,open,λ2 ≤ (2 + (rank(A) + Randić)),rank_range sqen_1,no,no
+118496,open,λ2 ≤ (2 + (Randić + sqrt(2))),sqen_1,no,no
+118501,open,λ2 ≤ (2 + (Randić - sqrt(2))),sqen_1,no,no
+118513,open,λ2 ≤ (2 * (Randić / sqrt(2))),R_pos sqen_1,no,no
+118516,open,λ2 ≤ (2 + (Randić ^ sqrt(2))),R_pos sqen_1,no,yes
+118532,open,λ2 ≤ (2 - (log(1) - Randić)),sqen_1,no,yes
+118557,open,λ2 ≤ (2 - (sqrt(2) - Randić)),sqen_1,no,no
+118564,open,λ2 ≤ (2 / (sqrt(2) / Randić)),R_pos sqen_1,no,no
+118848,open,λ2 ≤ (2 * log((2 ^ Randić))),R_pos sqen_1,no,yes
+118941,open,λ2 ≤ (2 + sqrt((Randić ^ 2))),powers_l2 randic_n sqen_1,no,no
+119168,open,λ2 ≤ max_v[(Randić + temp(v))],complete_char deg_range dia_n l1_sqrtD l2_sign mined_15 mu2_deg n_ge_2 rad1_char sqen_1,no,no
+119358,open,λ2 ≤ (rank(A) + (1 + Randić)),rank_range sqen_1,no,no
+119364,open,λ2 ≤ (rank(A) - (1 - Randić)),rank_range sqen_1,no,no
+119371,open,λ2 ≤ (rank(A) / (1 / Randić)),R_pos rank_range sqen_1,no,no
+119411,open,λ2 ≤ (rank(A) + (2 + Randić)),rank_range sqen_1,no,no
+119417,open,λ2 ≤ (rank(A) - (2 - Randić)),rank_range sqen_1,no,no
+119429,open,λ2 ≤ (rank(A) / (2 / Randić)),R_pos rank_range sqen_1,no,no
+119491,open,λ2 ≤ (rank(A) + (Randić - 1)),rank_range sqen_1,no,no
+119496,open,λ2 ≤ (rank(A) + (Randić - 2)),rank_range sqen_1,no,no
+119505,open,λ2 ≤ (rank(A) ^ (Randić / 2)),mined_2 rank_range sqen_1,no,yes
+119644,open,λ2 ≤ (Randić + (1 + rank(A))),rank_range sqen_1,no,no
+119650,open,λ2 ≤ (Randić - (1 - rank(A))),rank_range sqen_1,no,no
+119654,open,λ2 ≤ (Randić + (1 / rank(A))),rank_range sqen_1,no,no
+119655,open,λ2 ≤ (Randić - (1 / rank(A))),rank_range sqen_1,no,no
+119669,open,λ2 ≤ (Randić + (1 / Randić)),R_pos sqen_1,no,no
+119670,open,λ2 ≤ (Randić - (1 / Randić)),R_pos l1_sqrtD mined_15 sqen_1,no,no
+119674,open,λ2 ≤ (Randić + (1 + sqrt(2))),sqen_1,no,no
+119679,open,λ2 ≤ (Randić + (1 - sqrt(2))),sqen_1,no,no
+119680,open,λ2 ≤ (Randić - (1 - sqrt(2))),sqen_1,no,no
+119684,open,λ2 ≤ (Randić + (1 / sqrt(2))),sqen_1,no,no
+119685,open,λ2 ≤ (Randić - (1 / sqrt(2))),sqen_1,no,no
+119687,open,λ2 ≤ (Randić + (2 + rank(A))),rank_range sqen_1,no,no
+119693,open,λ2 ≤ (Randić - (2 - rank(A))),rank_range sqen_1,no,no
+119697,open,λ2 ≤ (Randić + (2 * rank(A))),rank_range sqen_1,no,no
+119701,open,λ2 ≤ (Randić ^ (2 * rank(A))),R_pos rank_range sqen_1,no,yes
+119702,open,λ2 ≤ (Randić + (2 / rank(A))),rank_range sqen_1,no,no
+119703,open,λ2 ≤ (Randić - (2 / rank(A))),rank_range sqen_1,no,no
+119707,open,λ2 ≤ (Randić + (2 ^ rank(A))),sqen_1,no,yes
+119727,open,λ2 ≤ (Randić + (2 / Randić)),R_pos sqen_1,no,no
+119728,open,λ2 ≤ (Randić - (2 / Randić)),R_pos complete_char l1_sqrtD l2_sign m_bounds mined_15 mined_9 randic_n sqen_1,no,no
+119737,open,λ2 ≤ (Randić + (2 + sqrt(2))),sqen_1,no,no
+119742,open,λ2 ≤ (Randić + (2 - sqrt(2))),sqen_1,no,no
+119743,open,λ2 ≤ (Randić - (2 - sqrt(2))),sqen_1,no,no
+119747,open,λ2 ≤ (Randić + (2 * sqrt(2))),sqen_1,no,no
+119751,open,λ2 ≤ (Randić ^ (2 * sqrt(2))),R_pos sqen_1,no,yes
+119752,open,λ2 ≤ (Randić + (2 / sqrt(2))),sqen_1,no,no
+119754,open,λ2 ≤ (Randić * (2 / sqrt(2))),R_pos sqen_1,no,no
+119756,open,λ2 ≤ (Randić ^ (2 / sqrt(2))),R_pos sqen_1,no,yes
+119757,open,λ2 ≤ (Randić + (2 ^ sqrt(2))),sqen_1,no,yes
+119761,open,λ2 ≤ (Randić ^ (2 ^ sqrt(2))),R_pos sqen_1,no,yes
+119772,open,λ2 ≤ (Randić + (rank(A) - 1)),rank_range sqen_1,no,no
+119776,open,λ2 ≤ (Randić ^ (rank(A) - 1)),R_pos rank_range sqen_1,no,yes
+119777,open,λ2 ≤ (Randić + (rank(A) - 2)),rank_range sqen_1,no,no
+119782,open,λ2 ≤ (Randić + (rank(A) / 2)),rank_range sqen_1,no,no
+119786,open,λ2 ≤ (Randić ^ (rank(A) / 2)),R_pos mined_2 rank_range sqen_1,no,yes
+119787,open,λ2 ≤ (Randić + (rank(A) ^ 2)),sqen_1,no,no
+119813,open,λ2 ≤ (Randić - (log(1) - 2)),sqen_1,no,yes
+119817,open,λ2 ≤ (Randić + (sqrt(2) - 1)),sqen_1,no,no
+119818,open,λ2 ≤ (Randić - (sqrt(2) - 1)),sqen_1,no,no
+119822,open,λ2 ≤ (Randić + (sqrt(2) - 2)),sqen_1,no,no
+119823,open,λ2 ≤ (Randić - (sqrt(2) - 2)),sqen_1,no,no
+119827,open,λ2 ≤ (Randić + (sqrt(2) / 2)),sqen_1,no,no
+119828,open,λ2 ≤ (Randić - (sqrt(2) / 2)),sqen_1,no,no
+119830,open,λ2 ≤ (Randić + (sqrt(2) ^ 2)),sqen_1,no,no
+119834,open,λ2 ≤ (Randić ^ (sqrt(2) ^ 2)),R_pos sqen_1,no,yes
+119849,open,λ2 ≤ (Randić ^ μ2),R_pos mined_1 sqen_1,no,yes
+119850,open,λ2 ≤ (Randić + sqrt((1 + 2))),sqen_1,no,no
+119854,open,λ2 ≤ (Randić ^ sqrt((1 + 2))),R_pos sqen_1,no,yes
+119855,open,λ2 ≤ (Randić + log((1 + 2))),sqen_1,no,yes
+119857,open,λ2 ≤ (Randić * log((1 + 2))),R_pos sqen_1,no,yes
+119859,open,λ2 ≤ (Randić ^ log((1 + 2))),R_pos sqen_1,no,yes
+119860,open,λ2 ≤ (Randić + sqrt(rank(L))),n_ge_2 sqen_1,no,no
+119865,open,λ2 ≤ (Randić + log(rank(L))),n_ge_2 sqen_1,no,yes
+119867,open,λ2 ≤ (Randić * log(rank(L))),R_pos n_ge_2 powers_l2 sqen_1,no,yes
+119870,open,λ2 ≤ (Randić + sqrt(λ1)),l1_sqrtD sqen_1,no,no
+119875,open,λ2 ≤ (Randić + log(λ1)),l1_sqrtD sqen_1,no,yes
+119890,open,λ2 ≤ (Randić + sqrt(sqrt(rank(A)))),rank_range sqen_1,no,no
+119892,open,λ2 ≤ (Randić * sqrt(sqrt(rank(A)))),R_pos rank_range sqen_1,no,no
+119894,open,λ2 ≤ (Randić ^ sqrt(sqrt(rank(A)))),R_pos rank_range sqen_1,no,yes
+119895,open,λ2 ≤ (Randić + log(sqrt(rank(A)))),rank_range sqen_1,no,yes
+119900,open,λ2 ≤ (Randić + sqrt(log(rank(A)))),rank_range sqen_1,no,yes
+119910,open,λ2 ≤ (Randić + sqrt(sqrt(Randić))),R_pos sqen_1,no,no
+119915,open,λ2 ≤ (Randić + log(sqrt(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+119920,open,λ2 ≤ (Randić + sqrt(log(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+119922,open,λ2 ≤ (Randić * sqrt(log(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+119924,open,λ2 ≤ (Randić ^ sqrt(log(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+119930,open,λ2 ≤ (Randić + sqrt(sqrt(sqrt(2)))),sqen_1,no,no
+119932,open,λ2 ≤ (Randić * sqrt(sqrt(sqrt(2)))),R_pos sqen_1,no,no
+119935,open,λ2 ≤ (Randić + log(sqrt(sqrt(2)))),sqen_1,no,yes
+119936,open,λ2 ≤ (Randić - log(sqrt(sqrt(2)))),sqen_1,no,yes
+119941,open,λ2 ≤ (Randić - log(log(sqrt(2)))),sqen_1,no,yes
+119953,open,λ2 ≤ (log(1) - (1 - Randić)),sqen_1,no,yes
+120046,open,λ2 ≤ (sqrt(2) + (1 + Randić)),sqen_1,no,no
+120052,open,λ2 ≤ (sqrt(2) - (1 - Randić)),sqen_1,no,no
+120086,open,λ2 ≤ (sqrt(2) + (2 + Randić)),sqen_1,no,no
+120092,open,λ2 ≤ (sqrt(2) - (2 - Randić)),sqen_1,no,no
+120141,open,λ2 ≤ (sqrt(2) + (Randić - 1)),sqen_1,no,no
+120146,open,λ2 ≤ (sqrt(2) + (Randić - 2)),sqen_1,no,no
+120275,open,λ2 ≤ ((1 + 2) ^ sqrt(Randić)),R_pos sqen_1,no,yes
+120280,open,λ2 ≤ ((1 + 2) ^ log(Randić)),R_pos sqen_1,no,yes
+120375,open,λ2 ≤ ((2 + 2) ^ sqrt(Randić)),R_pos sqen_1,no,yes
+120380,open,λ2 ≤ ((2 + 2) ^ log(Randić)),R_pos sqen_1,no,yes
+120651,open,λ2 ≤ (sqrt(Randić) * sqrt(Randić)),R_pos sqen_1,no,no
+120652,open,λ2 ≤ (sqrt(Randić) ^ sqrt(Randić)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+120788,open,λ2 ≤ ((1 + Randić) - sqrt(2)),sqen_1,no,no
+120790,open,λ2 ≤ ((1 + Randić) ^ sqrt(2)),R_pos sqen_1,no,yes
+120874,open,λ2 ≤ ((2 + Randić) ^ rank(A)),R_pos rank_range sqen_1,no,yes
+120878,open,λ2 ≤ ((2 + Randić) - sqrt(2)),sqen_1,no,no
+120880,open,λ2 ≤ ((2 + Randić) ^ sqrt(2)),R_pos sqen_1,no,yes
+120893,open,λ2 ≤ ((2 * Randić) - Randić),sqen_1,no,no
+120897,open,λ2 ≤ ((2 * Randić) / sqrt(2)),R_pos sqen_1,no,no
+121032,open,λ2 ≤ ((Randić ^ 2) / Randić),R_pos sqen_1,no,no
+121201,open,λ2 ≤ (sqrt(sqrt(Randić)) ^ Randić),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+121313,open,λ2 ≤ ((1 + sqrt(Randić)) ^ 2),R_pos sqen_1,no,no
+121437,open,λ2 ≤ ((2 + sqrt(Randić)) ^ 2),R_pos sqen_1,no,no
+121498,open,λ2 ≤ ((rank(A) + Randić) - 1),rank_range sqen_1,no,no
+121499,open,λ2 ≤ ((rank(A) + Randić) - 2),rank_range sqen_1,no,no
+121508,open,λ2 ≤ ((rank(A) * Randić) / 2),R_pos rank_range sqen_1,no,no
+121554,open,λ2 ≤ ((Randić + sqrt(2)) - 1),sqen_1,no,no
+121555,open,λ2 ≤ ((Randić + sqrt(2)) - 2),sqen_1,no,no
+121570,open,λ2 ≤ ((Randić ^ sqrt(2)) - 1),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+121860,open,λ2 ≤ (sqrt((Randić ^ 2)) - 1),dia_n l2_sign randic_n sqen_1,no,no
+122125,open,λ2 ≤ sqrt((1 + (Randić ^ 2))),R_pos n_ge_2 randic_n sqen_1,no,no
+122351,open,λ2 ≤ sqrt((2 ^ (2 + Randić))),R_pos sqen_1,no,yes
+122372,open,λ2 ≤ log((2 ^ (2 * Randić))),R_pos sqen_1,no,yes
+122483,open,λ2 ≤ sqrt((2 + (Randić ^ 2))),m_pos mined_17 mu2_deg randic_n sqen_1,no,no
+122919,open,λ2 ≤ sqrt((Randić ^ λ2)),R_pos sqen_1,no,yes
+123091,open,λ2 ≤ sqrt(((1 + 2) ^ Randić)),R_pos sqen_1,no,yes
+123092,open,λ2 ≤ log(((1 + 2) ^ Randić)),R_pos sqen_1,no,yes
+123127,open,λ2 ≤ sqrt(((2 + 2) ^ Randić)),R_pos mined_9 sqen_1,no,yes
+123128,open,λ2 ≤ log(((2 + 2) ^ Randić)),R_pos sqen_1,no,yes
+123144,open,λ2 ≤ log((rank(L) ^ Randić)),R_pos n_ge_2 powers_l2 randic_n sqen_1,no,yes
+123313,open,λ2 ≤ sqrt(((1 + Randić) ^ 2)),deg_range l1_sqrtD m_pos mined_13 mined_15 mined_17 mu1_deg mu1_l1sq sqen_1,no,no
+123321,open,λ2 ≤ sqrt(((1 - Randić) ^ 2)),R_pos mined_1 mu2_deg randic_n sqen_1,no,no
+123377,open,λ2 ≤ sqrt(((2 + Randić) ^ 2)),R_pos deg_range l1_sqrtD mined_15 randic_n sqen_1,no,no
+123465,open,λ2 ≤ sqrt(((Randić - 1) ^ 2)),R_pos hong l1_deg lap_trace m_bounds m_pos mined_13 mu1_l1sq randic_n sqen_1,no,no
+123483,open,λ2 ≤ sqrt(((Randić ^ 2) - 1)),complete_char deg_range hong l1_deg l2_sign m_bounds mined_15 mined_17 mu2_deg randic_n sqen_1,no,no
+195589,open,rank(A) ≤ (rank(A) + (Randić - λ2)),sqen_1,no,no
+195591,open,rank(A) ≤ (rank(A) * (Randić - λ2)),rank_range sqen_1,no,no
+196342,open,rank(A) ≤ (rank(A) - (λ2 - Randić)),sqen_1,no,no
+202309,open,rank(A) ≤ (Randić + (rank(A) - λ2)),sqen_1,no,no
+203362,open,rank(A) ≤ (Randić - (λ2 - rank(A))),sqen_1,no,no
+246540,open,rank(A) ≤ ((rank(A) + Randić) - λ2),sqen_1,no,no
+446792,open,Randić ≤ (Randić + (Randić - λ2)),sqen_1,no,no
+446794,open,Randić ≤ (Randić * (Randić - λ2)),R_pos sqen_1,no,no
+446796,open,Randić ≤ (Randić ^ (Randić - λ2)),R_pos l1_sqrtD l2_sign mined_15 sqen_1,no,yes
+447545,open,Randić ≤ (Randić - (λ2 - Randić)),sqen_1,no,no
+698258,open,λ2 ≤ (1 + (1 + (1 + Randić))),sqen_1,no,no
+698262,open,λ2 ≤ (1 - (1 - (1 + Randić))),sqen_1,no,no
+698266,open,λ2 ≤ (1 / (1 / (1 + Randić))),R_pos sqen_1,no,no
+698268,open,λ2 ≤ (1 - (1 + (1 - Randić))),sqen_1,no,no
+698270,open,λ2 ≤ (1 + (1 - (1 - Randić))),sqen_1,no,no
+698282,open,λ2 ≤ (1 + (1 / (1 / Randić))),R_pos sqen_1,no,no
+698330,open,λ2 ≤ (1 + (1 + (2 + Randić))),sqen_1,no,no
+698334,open,λ2 ≤ (1 - (1 - (2 + Randić))),sqen_1,no,no
+698338,open,λ2 ≤ (1 / (1 / (2 + Randić))),R_pos sqen_1,no,no
+698342,open,λ2 ≤ (1 + (1 - (2 - Randić))),sqen_1,no,no
+698429,open,λ2 ≤ (1 + (1 + (Randić - 1))),sqen_1,no,no
+698433,open,λ2 ≤ (1 - (1 - (Randić - 1))),sqen_1,no,no
+698438,open,λ2 ≤ (1 + (1 + (Randić - 2))),sqen_1,no,no
+698663,open,λ2 ≤ (1 + (2 + (1 + Randić))),sqen_1,no,no
+698667,open,λ2 ≤ (1 - (2 - (1 + Randić))),sqen_1,no,no
+698681,open,λ2 ≤ (1 + (2 - (1 - Randić))),sqen_1,no,no
+698783,open,λ2 ≤ (1 + (2 + (2 + Randić))),sqen_1,no,no
+698787,open,λ2 ≤ (1 - (2 - (2 + Randić))),sqen_1,no,no
+698801,open,λ2 ≤ (1 + (2 - (2 - Randić))),sqen_1,no,no
+698824,open,λ2 ≤ (1 / (2 / (2 * Randić))),R_pos sqen_1,no,no
+698837,open,λ2 ≤ (1 + (2 / (2 / Randić))),R_pos sqen_1,no,no
+698854,open,λ2 ≤ (1 / (2 / (2 ^ Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+698948,open,λ2 ≤ (1 + (2 + (Randić - 1))),sqen_1,no,no
+698963,open,λ2 ≤ (1 + (2 + (Randić - 2))),sqen_1,no,no
+698984,open,λ2 ≤ (1 + (2 * (Randić / 2))),sqen_1,no,no
+698990,open,λ2 ≤ (1 + (2 ^ (Randić / 2))),sqen_1,no,yes
+699554,open,λ2 ≤ (1 + (Randić + (1 + 2))),sqen_1,no,no
+699569,open,λ2 ≤ (1 + (Randić + (1 - 2))),sqen_1,no,no
+699572,open,λ2 ≤ (1 + (Randić - (1 - 2))),sqen_1,no,no
+699576,open,λ2 ≤ (1 - (Randić * (1 - 2))),sqen_1,no,no
+699580,open,λ2 ≤ (1 / (Randić ^ (1 - 2))),R_pos sqen_1,no,no
+699581,open,λ2 ≤ (1 + (Randić + (1 / 2))),sqen_1,no,no
+699584,open,λ2 ≤ (1 + (Randić - (1 / 2))),sqen_1,no,no
+699590,open,λ2 ≤ (1 + (Randić + (2 + 2))),sqen_1,no,no
+699650,open,λ2 ≤ (1 + (Randić + sqrt(rank(A)))),rank_range sqen_1,no,no
+699662,open,λ2 ≤ (1 + (Randić ^ sqrt(rank(A)))),R_pos rank_range sqen_1,no,yes
+699665,open,λ2 ≤ (1 + (Randić + log(rank(A)))),rank_range sqen_1,no,yes
+699680,open,λ2 ≤ (1 + (Randić + sqrt(Randić))),R_pos sqen_1,no,no
+699695,open,λ2 ≤ (1 + (Randić + log(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+699713,open,λ2 ≤ (1 + (Randić + sqrt(sqrt(2)))),sqen_1,no,no
+699716,open,λ2 ≤ (1 + (Randić - sqrt(sqrt(2)))),sqen_1,no,no
+699719,open,λ2 ≤ (1 + (Randić * sqrt(sqrt(2)))),R_pos sqen_1,no,no
+699725,open,λ2 ≤ (1 + (Randić ^ sqrt(sqrt(2)))),R_pos sqen_1,no,yes
+699728,open,λ2 ≤ (1 + (Randić + log(sqrt(2)))),sqen_1,no,yes
+699731,open,λ2 ≤ (1 + (Randić - log(sqrt(2)))),sqen_1,no,yes
+699918,open,λ2 ≤ (1 - ((1 - 2) - Randić)),sqen_1,no,no
+699936,open,λ2 ≤ (1 - ((1 / 2) - Randić)),sqen_1,no,no
+700167,open,λ2 ≤ (1 - (sqrt(sqrt(2)) - Randić)),sqen_1,no,no
+700185,open,λ2 ≤ (1 - (log(sqrt(2)) - Randić)),sqen_1,no,yes
+700189,open,λ2 ≤ (1 / (log(sqrt(2)) / Randić)),R_pos sqen_1,no,yes
+700229,open,λ2 ≤ (1 + ((1 + Randić) - 1)),sqen_1,no,no
+700232,open,λ2 ≤ (1 + ((1 + Randić) - 2)),sqen_1,no,no
+700242,open,λ2 ≤ (1 - ((1 - Randić) - 1)),sqen_1,no,no
+700245,open,λ2 ≤ (1 - ((1 - Randić) - 2)),sqen_1,no,no
+700325,open,λ2 ≤ (1 + ((2 + Randić) - 1)),sqen_1,no,no
+700328,open,λ2 ≤ (1 + ((2 + Randić) - 2)),sqen_1,no,no
+700338,open,λ2 ≤ (1 - ((2 - Randić) - 1)),sqen_1,no,no
+700341,open,λ2 ≤ (1 - ((2 - Randić) - 2)),sqen_1,no,no
+700355,open,λ2 ≤ (1 + ((2 * Randić) / 2)),sqen_1,no,no
+700369,open,λ2 ≤ (1 / ((2 / Randić) / 2)),R_pos sqen_1,no,no
+700372,open,λ2 ≤ (1 / ((2 / Randić) ^ 2)),R_pos mined_9 sqen_1,no,no
+700379,open,λ2 ≤ (1 + ((2 ^ Randić) / 2)),R_pos sqen_1,no,yes
+700457,open,λ2 ≤ (1 + ((Randić - 1) - 1)),sqen_1,no,no
+701924,open,λ2 ≤ (2 + (1 + (1 + Randić))),sqen_1,no,no
+701930,open,λ2 ≤ (2 - (1 - (1 + Randić))),sqen_1,no,no
+701940,open,λ2 ≤ (2 - (1 + (1 - Randić))),sqen_1,no,no
+701944,open,λ2 ≤ (2 + (1 - (1 - Randić))),sqen_1,no,no
+701964,open,λ2 ≤ (2 + (1 / (1 / Randić))),R_pos sqen_1,no,no
+702044,open,λ2 ≤ (2 + (1 + (2 + Randić))),sqen_1,no,no
+702050,open,λ2 ≤ (2 - (1 - (2 + Randić))),sqen_1,no,no
+702060,open,λ2 ≤ (2 - (1 + (2 - Randić))),sqen_1,no,no
+702064,open,λ2 ≤ (2 + (1 - (2 - Randić))),sqen_1,no,no
+702101,open,λ2 ≤ (2 * (1 / (2 / Randić))),R_pos sqen_1,no,no
+702103,open,λ2 ≤ (2 ^ (1 / (2 / Randić))),R_pos sqen_1,no,yes
+702209,open,λ2 ≤ (2 + (1 + (Randić - 1))),sqen_1,no,no
+702215,open,λ2 ≤ (2 - (1 - (Randić - 1))),sqen_1,no,no
+702224,open,λ2 ≤ (2 + (1 + (Randić - 2))),sqen_1,no,no
+702230,open,λ2 ≤ (2 - (1 - (Randić - 2))),sqen_1,no,no
+702241,open,λ2 ≤ (2 * (1 + (Randić / 2))),sqen_1,no,no
+702243,open,λ2 ≤ (2 ^ (1 + (Randić / 2))),sqen_1,no,yes
+702252,open,λ2 ≤ (2 / (1 / (Randić / 2))),l1_sqrtD mined_15 sqen_1,no,no
+702599,open,λ2 ≤ (2 + (2 + (1 + Randić))),sqen_1,no,no
+702605,open,λ2 ≤ (2 - (2 - (1 + Randić))),sqen_1,no,no
+702617,open,λ2 ≤ (2 / (2 / (1 + Randić))),R_pos sqen_1,no,no
+702625,open,λ2 ≤ (2 - (2 + (1 - Randić))),sqen_1,no,no
+702629,open,λ2 ≤ (2 + (2 - (1 - Randić))),sqen_1,no,no
+702647,open,λ2 ≤ (2 / (2 ^ (1 - Randić))),sqen_1,no,yes
+702662,open,λ2 ≤ (2 / (2 * (1 / Randić))),R_pos sqen_1,no,no
+702799,open,λ2 ≤ (2 + (2 + (2 + Randić))),sqen_1,no,no
+702805,open,λ2 ≤ (2 - (2 - (2 + Randić))),sqen_1,no,no
+702817,open,λ2 ≤ (2 / (2 / (2 + Randić))),R_pos sqen_1,no,no
+702829,open,λ2 ≤ (2 + (2 - (2 - Randić))),sqen_1,no,no
+702847,open,λ2 ≤ (2 / (2 ^ (2 - Randić))),sqen_1,no,yes
+702889,open,λ2 ≤ (2 + (2 / (2 / Randić))),R_pos sqen_1,no,no
+703074,open,λ2 ≤ (2 + (2 + (Randić - 1))),sqen_1,no,no
+703080,open,λ2 ≤ (2 - (2 - (Randić - 1))),sqen_1,no,no
+703099,open,λ2 ≤ (2 + (2 + (Randić - 2))),sqen_1,no,no
+703126,open,λ2 ≤ (2 * (2 + (Randić / 2))),sqen_1,no,no
+703134,open,λ2 ≤ (2 + (2 * (Randić / 2))),sqen_1,no,no
+703144,open,λ2 ≤ (2 + (2 ^ (Randić / 2))),sqen_1,no,yes
+703993,open,λ2 ≤ (2 ^ (rank(A) * sqrt(Randić))),R_pos rank_range sqen_1,no,yes
+704084,open,λ2 ≤ (2 + (Randić + (1 + 2))),sqen_1,no,no
+704089,open,λ2 ≤ (2 + (Randić - (1 + 2))),sqen_1,no,no
+704109,open,λ2 ≤ (2 + (Randić + (1 - 2))),sqen_1,no,no
+704114,open,λ2 ≤ (2 + (Randić - (1 - 2))),sqen_1,no,no
+704120,open,λ2 ≤ (2 - (Randić * (1 - 2))),sqen_1,no,no
+704129,open,λ2 ≤ (2 + (Randić + (1 / 2))),sqen_1,no,no
+704134,open,λ2 ≤ (2 + (Randić - (1 / 2))),sqen_1,no,no
+704144,open,λ2 ≤ (2 + (Randić + (2 + 2))),sqen_1,no,no
+704244,open,λ2 ≤ (2 + (Randić + sqrt(rank(A)))),rank_range sqen_1,no,no
+704264,open,λ2 ≤ (2 + (Randić ^ sqrt(rank(A)))),R_pos rank_range sqen_1,no,yes
+704269,open,λ2 ≤ (2 + (Randić + log(rank(A)))),rank_range sqen_1,no,yes
+704294,open,λ2 ≤ (2 + (Randić + sqrt(Randić))),R_pos sqen_1,no,no
+704319,open,λ2 ≤ (2 + (Randić + log(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+704326,open,λ2 ≤ (2 * (Randić - log(Randić))),R_pos sqen_1,no,yes
+704341,open,λ2 ≤ (2 * (Randić ^ log(Randić))),R_pos sqen_1,no,yes
+704349,open,λ2 ≤ (2 + (Randić + sqrt(sqrt(2)))),sqen_1,no,no
+704354,open,λ2 ≤ (2 + (Randić - sqrt(sqrt(2)))),sqen_1,no,no
+704359,open,λ2 ≤ (2 + (Randić * sqrt(sqrt(2)))),R_pos sqen_1,no,no
+704369,open,λ2 ≤ (2 + (Randić ^ sqrt(sqrt(2)))),R_pos sqen_1,no,yes
+704374,open,λ2 ≤ (2 + (Randić + log(sqrt(2)))),sqen_1,no,yes
+704379,open,λ2 ≤ (2 + (Randić - log(sqrt(2)))),sqen_1,no,yes
+704660,open,λ2 ≤ (2 - ((1 + 2) - Randić)),sqen_1,no,no
+704690,open,λ2 ≤ (2 - ((1 - 2) - Randić)),sqen_1,no,no
+704720,open,λ2 ≤ (2 - ((1 / 2) - Randić)),sqen_1,no,no
+704732,open,λ2 ≤ (2 / ((1 / 2) ^ Randić)),sqen_1,no,yes
+705009,open,λ2 ≤ (2 + (sqrt(Randić) ^ rank(A))),R_pos l1_sqrtD mined_15 mined_2 rank_range sqen_1,no,yes
+705043,open,λ2 ≤ (2 ^ (sqrt(Randić) ^ sqrt(2))),R_pos sqen_1,no,yes
+705105,open,λ2 ≤ (2 - (sqrt(sqrt(2)) - Randić)),sqen_1,no,no
+705112,open,λ2 ≤ (2 / (sqrt(sqrt(2)) / Randić)),R_pos sqen_1,no,no
+705135,open,λ2 ≤ (2 - (log(sqrt(2)) - Randić)),sqen_1,no,yes
+705209,open,λ2 ≤ (2 + ((1 + Randić) - 1)),sqen_1,no,no
+705214,open,λ2 ≤ (2 + ((1 + Randić) - 2)),sqen_1,no,no
+705221,open,λ2 ≤ (2 * ((1 + Randić) / 2)),sqen_1,no,no
+705223,open,λ2 ≤ (2 ^ ((1 + Randić) / 2)),sqen_1,no,yes
+705230,open,λ2 ≤ (2 - ((1 - Randić) - 1)),sqen_1,no,no
+705235,open,λ2 ≤ (2 - ((1 - Randić) - 2)),sqen_1,no,no
+705369,open,λ2 ≤ (2 + ((2 + Randić) - 1)),sqen_1,no,no
+705374,open,λ2 ≤ (2 + ((2 + Randić) - 2)),sqen_1,no,no
+705381,open,λ2 ≤ (2 * ((2 + Randić) / 2)),sqen_1,no,no
+705383,open,λ2 ≤ (2 ^ ((2 + Randić) / 2)),sqen_1,no,yes
+705390,open,λ2 ≤ (2 - ((2 - Randić) - 1)),sqen_1,no,no
+705395,open,λ2 ≤ (2 - ((2 - Randić) - 2)),sqen_1,no,no
+705419,open,λ2 ≤ (2 + ((2 * Randić) / 2)),sqen_1,no,no
+705459,open,λ2 ≤ (2 + ((2 ^ Randić) / 2)),R_pos sqen_1,no,yes
+705589,open,λ2 ≤ (2 + ((Randić - 1) - 1)),sqen_1,no,no
+705594,open,λ2 ≤ (2 + ((Randić - 1) - 2)),sqen_1,no,no
+705601,open,λ2 ≤ (2 * ((Randić - 1) / 2)),sqen_1,no,no
+705609,open,λ2 ≤ (2 + ((Randić - 2) - 1)),sqen_1,no,no
+706689,open,λ2 ≤ (2 + sqrt((Randić ^ rank(A)))),R_pos rank_range sqen_1,no,yes
+708235,open,λ2 ≤ max_v[(Randić + sqrt(deg(v)))],deg_range sqen_1,no,no
+708240,open,λ2 ≤ max_v[(Randić + log(deg(v)))],deg_range sqen_1,no,yes
+708245,open,λ2 ≤ max_v[(Randić + sqrt(temp(v)))],complete_char deg_range mu2_deg n_ge_2 rad1_char rad_n sqen_1,no,no
+709070,open,"λ2 ≤ max_uv∈E[(Randić + w(u,v))]",sqen_1,no,no
+709071,open,"λ2 ≤ max_uv∈E[(Randić - w(u,v))]",deg_range sqen_1,no,no
+709769,open,λ2 ≤ (rank(A) + (rank(A) + Randić)),rank_range sqen_1,no,no
+709775,open,λ2 ≤ (rank(A) - (rank(A) - Randić)),sqen_1,no,no
+709787,open,λ2 ≤ (rank(A) / (rank(A) / Randić)),R_pos rank_range sqen_1,no,no
+709819,open,λ2 ≤ (rank(A) + (Randić - rank(A))),sqen_1,no,no
+709826,open,λ2 ≤ (rank(A) * (Randić / rank(A))),rank_range sqen_1,no,no
+709829,open,λ2 ≤ (rank(A) + (Randić ^ rank(A))),R_pos rank_range sqen_1,no,yes
+709839,open,λ2 ≤ (rank(A) + (Randić + sqrt(2))),rank_range sqen_1,no,no
+709844,open,λ2 ≤ (rank(A) + (Randić - sqrt(2))),rank_range sqen_1,no,no
+709849,open,λ2 ≤ (rank(A) + (Randić * sqrt(2))),R_pos rank_range sqen_1,no,no
+709859,open,λ2 ≤ (rank(A) + (Randić ^ sqrt(2))),R_pos rank_range sqen_1,no,yes
+709861,open,λ2 ≤ (rank(A) * (Randić ^ sqrt(2))),R_pos rank_range sqen_1,no,yes
+709875,open,λ2 ≤ (rank(A) - (log(1) - Randić)),rank_range sqen_1,no,yes
+709905,open,λ2 ≤ (rank(A) - (sqrt(2) - Randić)),rank_range sqen_1,no,no
+709912,open,λ2 ≤ (rank(A) / (sqrt(2) / Randić)),R_pos rank_range sqen_1,no,no
+709916,open,λ2 ≤ (rank(A) * (sqrt(2) ^ Randić)),R_pos rank_range sqen_1,no,yes
+710377,open,λ2 ≤ (rank(A) + sqrt((Randić ^ 2))),mined_2 sqen_1,no,no
+710604,open,λ2 ≤ (Randić + (1 / (1 + 2))),sqen_1,no,no
+710605,open,λ2 ≤ (Randić - (1 / (1 + 2))),sqen_1,no,no
+710607,open,λ2 ≤ (Randić + (1 + (1 / 2))),sqen_1,no,no
+710612,open,λ2 ≤ (Randić + (1 + (2 + 2))),sqen_1,no,no
+710618,open,λ2 ≤ (Randić - (1 - (2 + 2))),sqen_1,no,no
+710622,open,λ2 ≤ (Randić + (1 / (2 + 2))),sqen_1,no,no
+710623,open,λ2 ≤ (Randić - (1 / (2 + 2))),sqen_1,no,no
+710635,open,λ2 ≤ (Randić + (1 / rank(L))),complete_char deg_range l1_deg l2_sign m_pos mined_15 mu2_deg n_ge_2 sqen_1,no,no
+710636,open,λ2 ≤ (Randić - (1 / rank(L))),l1_sqrtD mined_1 mined_15 mu2_deg n_ge_2 sqen_1,no,no
+710650,open,λ2 ≤ (Randić + (1 / λ1)),l1_sqrtD sqen_1,no,no
+710651,open,λ2 ≤ (Randić - (1 / λ1)),l1_sqrtD sqen_1,no,no
+710670,open,λ2 ≤ (Randić + (1 + sqrt(rank(A)))),rank_range sqen_1,no,no
+710674,open,λ2 ≤ (Randić ^ (1 + sqrt(rank(A)))),R_pos rank_range sqen_1,no,yes
+710676,open,λ2 ≤ (Randić - (1 - sqrt(rank(A)))),rank_range sqen_1,no,no
+710680,open,λ2 ≤ (Randić + (1 / sqrt(rank(A)))),rank_range sqen_1,no,no
+710681,open,λ2 ≤ (Randić - (1 / sqrt(rank(A)))),rank_range sqen_1,no,no
+710683,open,λ2 ≤ (Randić / (1 / sqrt(rank(A)))),R_pos rank_range sqen_1,no,no
+710685,open,λ2 ≤ (Randić + (1 + log(rank(A)))),rank_range sqen_1,no,yes
+710687,open,λ2 ≤ (Randić * (1 + log(rank(A)))),R_pos rank_range sqen_1,no,yes
+710689,open,λ2 ≤ (Randić ^ (1 + log(rank(A)))),R_pos rank_range sqen_1,no,yes
+710691,open,λ2 ≤ (Randić - (1 - log(rank(A)))),rank_range sqen_1,no,yes
+710695,open,λ2 ≤ (Randić + (1 / log(rank(A)))),rank_range sqen_1,no,yes
+710700,open,λ2 ≤ (Randić + (1 + sqrt(Randić))),R_pos sqen_1,no,no
+710706,open,λ2 ≤ (Randić - (1 - sqrt(Randić))),R_pos sqen_1,no,no
+710710,open,λ2 ≤ (Randić + (1 / sqrt(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,no
+710711,open,λ2 ≤ (Randić - (1 / sqrt(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,no
+710715,open,λ2 ≤ (Randić + (1 + log(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+710721,open,λ2 ≤ (Randić - (1 - log(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+710730,open,λ2 ≤ (Randić + (1 + sqrt(sqrt(2)))),sqen_1,no,no
+710735,open,λ2 ≤ (Randić + (1 - sqrt(sqrt(2)))),sqen_1,no,no
+710736,open,λ2 ≤ (Randić - (1 - sqrt(sqrt(2)))),sqen_1,no,no
+710740,open,λ2 ≤ (Randić + (1 / sqrt(sqrt(2)))),sqen_1,no,no
+710741,open,λ2 ≤ (Randić - (1 / sqrt(sqrt(2)))),sqen_1,no,no
+710743,open,λ2 ≤ (Randić + (1 - log(sqrt(2)))),sqen_1,no,yes
+710744,open,λ2 ≤ (Randić - (1 - log(sqrt(2)))),sqen_1,no,yes
+710746,open,λ2 ≤ (Randić + (1 / log(sqrt(2)))),sqen_1,no,yes
+710748,open,λ2 ≤ (Randić ^ (1 / log(sqrt(2)))),R_pos sqen_1,no,yes
+710749,open,λ2 ≤ (Randić + (2 * (1 + 2))),sqen_1,no,no
+710754,open,λ2 ≤ (Randić + (2 / (1 + 2))),sqen_1,no,no
+710755,open,λ2 ≤ (Randić - (2 / (1 + 2))),sqen_1,no,no
+710757,open,λ2 ≤ (Randić + (2 ^ (1 + 2))),sqen_1,no,no
+710762,open,λ2 ≤ (Randić + (2 + (1 / 2))),sqen_1,no,no
+710767,open,λ2 ≤ (Randić + (2 ^ (2 + 2))),sqen_1,no,no
+710787,open,λ2 ≤ (Randić + (2 / rank(L))),mu2_deg n_ge_2 sqen_1,no,no
+710788,open,λ2 ≤ (Randić - (2 / rank(L))),complete_char deg_range l1_sqrtD l2_sign mined_15 mu2_deg n_ge_2 sqen_1,no,no
+710812,open,λ2 ≤ (Randić + (2 / λ1)),l1_sqrtD sqen_1,no,no
+710847,open,λ2 ≤ (Randić + (2 + sqrt(rank(A)))),rank_range sqen_1,no,no
+710857,open,λ2 ≤ (Randić + (2 * sqrt(rank(A)))),rank_range sqen_1,no,no
+710861,open,λ2 ≤ (Randić ^ (2 * sqrt(rank(A)))),R_pos rank_range sqen_1,no,yes
+710862,open,λ2 ≤ (Randić + (2 / sqrt(rank(A)))),rank_range sqen_1,no,no
+710867,open,λ2 ≤ (Randić + (2 ^ sqrt(rank(A)))),rank_range sqen_1,no,yes
+710869,open,λ2 ≤ (Randić * (2 ^ sqrt(rank(A)))),R_pos rank_range sqen_1,no,yes
+710872,open,λ2 ≤ (Randić + (2 + log(rank(A)))),rank_range sqen_1,no,yes
+710882,open,λ2 ≤ (Randić + (2 * log(rank(A)))),rank_range sqen_1,no,yes
+710886,open,λ2 ≤ (Randić ^ (2 * log(rank(A)))),R_pos rank_range sqen_1,no,yes
+710887,open,λ2 ≤ (Randić + (2 / log(rank(A)))),rank_range sqen_1,no,yes
+710892,open,λ2 ≤ (Randić + (2 ^ log(rank(A)))),rank_range sqen_1,no,yes
+710894,open,λ2 ≤ (Randić * (2 ^ log(rank(A)))),R_pos rank_range sqen_1,no,yes
+710896,open,λ2 ≤ (Randić ^ (2 ^ log(rank(A)))),R_pos rank_range sqen_1,no,yes
+710897,open,λ2 ≤ (Randić + (2 + sqrt(Randić))),R_pos sqen_1,no,no
+710907,open,λ2 ≤ (Randić + (2 * sqrt(Randić))),R_pos sqen_1,no,no
+710912,open,λ2 ≤ (Randić + (2 / sqrt(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,no
+710915,open,λ2 ≤ (Randić / (2 / sqrt(Randić))),R_pos complete_char l1_sqrtD l2_sign m_bounds mined_15 randic_n sqen_1,no,no
+710917,open,λ2 ≤ (Randić + (2 ^ sqrt(Randić))),R_pos sqen_1,no,yes
+710922,open,λ2 ≤ (Randić + (2 + log(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+710932,open,λ2 ≤ (Randić + (2 * log(Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+710942,open,λ2 ≤ (Randić + (2 ^ log(Randić))),R_pos sqen_1,no,yes
+710946,open,λ2 ≤ (Randić ^ (2 ^ log(Randić))),R_pos sqen_1,no,yes
+710947,open,λ2 ≤ (Randić + (2 + sqrt(sqrt(2)))),sqen_1,no,no
+710952,open,λ2 ≤ (Randić + (2 - sqrt(sqrt(2)))),sqen_1,no,no
+710953,open,λ2 ≤ (Randić - (2 - sqrt(sqrt(2)))),sqen_1,no,no
+710957,open,λ2 ≤ (Randić + (2 * sqrt(sqrt(2)))),sqen_1,no,no
+710961,open,λ2 ≤ (Randić ^ (2 * sqrt(sqrt(2)))),R_pos sqen_1,no,yes
+710962,open,λ2 ≤ (Randić + (2 / sqrt(sqrt(2)))),sqen_1,no,no
+710964,open,λ2 ≤ (Randić * (2 / sqrt(sqrt(2)))),R_pos sqen_1,no,no
+710967,open,λ2 ≤ (Randić + (2 ^ sqrt(sqrt(2)))),sqen_1,no,yes
+710969,open,λ2 ≤ (Randić * (2 ^ sqrt(sqrt(2)))),R_pos sqen_1,no,yes
+710971,open,λ2 ≤ (Randić ^ (2 ^ sqrt(sqrt(2)))),R_pos sqen_1,no,yes
+710972,open,λ2 ≤ (Randić + (2 * log(sqrt(2)))),sqen_1,no,yes
+710973,open,λ2 ≤ (Randić - (2 * log(sqrt(2)))),sqen_1,no,yes
+710975,open,λ2 ≤ (Randić / (2 * log(sqrt(2)))),R_pos sqen_1,no,yes
+710977,open,λ2 ≤ (Randić + (2 / log(sqrt(2)))),sqen_1,no,yes
+710979,open,λ2 ≤ (Randić * (2 / log(sqrt(2)))),R_pos sqen_1,no,yes
+710981,open,λ2 ≤ (Randić ^ (2 / log(sqrt(2)))),R_pos sqen_1,no,yes
+711007,open,λ2 ≤ (Randić + (rank(A) ^ rank(A))),rank_range sqen_1,no,yes
+711009,open,λ2 ≤ (Randić * (rank(A) ^ rank(A))),R_pos rank_range sqen_1,no,yes
+711027,open,λ2 ≤ (Randić + (rank(A) / Randić)),R_pos rank_range sqen_1,no,no
+711037,open,λ2 ≤ (Randić + (rank(A) + sqrt(2))),rank_range sqen_1,no,no
+711042,open,λ2 ≤ (Randić + (rank(A) - sqrt(2))),rank_range sqen_1,no,no
+711047,open,λ2 ≤ (Randić + (rank(A) * sqrt(2))),rank_range sqen_1,no,no
+711052,open,λ2 ≤ (Randić + (rank(A) / sqrt(2))),rank_range sqen_1,no,no
+711057,open,λ2 ≤ (Randić + (rank(A) ^ sqrt(2))),rank_range sqen_1,no,yes
+711067,open,λ2 ≤ (Randić + (Randić / rank(A))),R_pos rank_range sqen_1,no,no
+711102,open,λ2 ≤ (Randić + (Randić ^ sqrt(2))),R_pos sqen_1,no,yes
+711108,open,λ2 ≤ (Randić - (log(1) - rank(A))),rank_range sqen_1,no,yes
+711112,open,λ2 ≤ (Randić + (log(1) ^ rank(A))),rank_range sqen_1,no,yes
+711113,open,λ2 ≤ (Randić - (log(1) ^ rank(A))),rank_range sqen_1,no,yes
+711122,open,λ2 ≤ (Randić + (log(1) ^ Randić)),R_pos sqen_1,no,yes
+711123,open,λ2 ≤ (Randić - (log(1) ^ Randić)),R_pos sqen_1,no,yes
+711128,open,λ2 ≤ (Randić - (log(1) - sqrt(2))),sqen_1,no,yes
+711133,open,λ2 ≤ (Randić - (sqrt(2) - rank(A))),rank_range sqen_1,no,no
+711137,open,λ2 ≤ (Randić + (sqrt(2) / rank(A))),rank_range sqen_1,no,no
+711138,open,λ2 ≤ (Randić - (sqrt(2) / rank(A))),rank_range sqen_1,no,no
+711140,open,λ2 ≤ (Randić / (sqrt(2) / rank(A))),R_pos rank_range sqen_1,no,no
+711142,open,λ2 ≤ (Randić + (sqrt(2) ^ rank(A))),sqen_1,no,yes
+711144,open,λ2 ≤ (Randić * (sqrt(2) ^ rank(A))),R_pos rank_range sqen_1,no,yes
+711152,open,λ2 ≤ (Randić + (sqrt(2) / Randić)),R_pos sqen_1,no,no
+711153,open,λ2 ≤ (Randić - (sqrt(2) / Randić)),R_pos R_sqrt8m complete_char dia_n l2_sign m_bounds mined_15 mined_6 mu1_deg n_ge_2 rad1_char rad_n randic_n sqen_1,no,no
+711157,open,λ2 ≤ (Randić + (sqrt(2) ^ Randić)),sqen_1,no,yes
+711162,open,λ2 ≤ (Randić + (sqrt(2) ^ sqrt(2))),sqen_1,no,yes
+711167,open,λ2 ≤ (Randić + ((1 + 2) ^ 2)),sqen_1,no,no
+711172,open,λ2 ≤ (Randić + ((1 - 2) / 2)),sqen_1,no,no
+711173,open,λ2 ≤ (Randić - ((1 - 2) / 2)),sqen_1,no,no
+711176,open,λ2 ≤ (Randić - ((1 / 2) - 2)),sqen_1,no,no
+711202,open,λ2 ≤ (Randić * (λ1 - 1)),R_pos complete_char deg_range l1_deg l1_sqrtD l2_sign m_bounds m_pos mined_15 mined_19 mu2_deg randic_n sqen_1,no,no
+711240,open,λ2 ≤ (Randić + (sqrt(rank(A)) - 1)),rank_range sqen_1,no,no
+711250,open,λ2 ≤ (Randić + (sqrt(rank(A)) / 2)),rank_range sqen_1,no,no
+711255,open,λ2 ≤ (Randić + (log(rank(A)) - 1)),rank_range sqen_1,no,yes
+711265,open,λ2 ≤ (Randić + (log(rank(A)) ^ 2)),rank_range sqen_1,no,yes
+711270,open,λ2 ≤ (Randić + (sqrt(Randić) - 1)),R_pos sqen_1,no,no
+711274,open,λ2 ≤ (Randić ^ (sqrt(Randić) - 1)),R_pos sqen_1,no,yes
+711275,open,λ2 ≤ (Randić + (sqrt(Randić) - 2)),R_pos l1_sqrtD l2_sign mined_15 sqen_1,no,no
+711280,open,λ2 ≤ (Randić + (sqrt(Randić) / 2)),R_pos sqen_1,no,no
+711285,open,λ2 ≤ (Randić + (log(Randić) - 1)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+711295,open,λ2 ≤ (Randić + (log(Randić) ^ 2)),R_pos sqen_1,no,yes
+711300,open,λ2 ≤ (Randić + (sqrt(sqrt(2)) - 1)),sqen_1,no,no
+711301,open,λ2 ≤ (Randić - (sqrt(sqrt(2)) - 1)),sqen_1,no,no
+711305,open,λ2 ≤ (Randić + (sqrt(sqrt(2)) - 2)),sqen_1,no,no
+711306,open,λ2 ≤ (Randić - (sqrt(sqrt(2)) - 2)),sqen_1,no,no
+711310,open,λ2 ≤ (Randić + (sqrt(sqrt(2)) / 2)),sqen_1,no,no
+711311,open,λ2 ≤ (Randić - (sqrt(sqrt(2)) / 2)),sqen_1,no,no
+711313,open,λ2 ≤ (Randić + (log(sqrt(2)) - 1)),sqen_1,no,yes
+711314,open,λ2 ≤ (Randić - (log(sqrt(2)) - 1)),sqen_1,no,yes
+711318,open,λ2 ≤ (Randić + (log(sqrt(2)) / 2)),sqen_1,no,yes
+711319,open,λ2 ≤ (Randić - (log(sqrt(2)) / 2)),sqen_1,no,yes
+711321,open,λ2 ≤ (Randić + (log(sqrt(2)) ^ 2)),sqen_1,no,yes
+711322,open,λ2 ≤ (Randić - (log(sqrt(2)) ^ 2)),sqen_1,no,yes
+711324,open,λ2 ≤ (Randić / (log(sqrt(2)) ^ 2)),R_pos l2_sign sqen_1,no,yes
+711326,open,λ2 ≤ (Randić + sqrt((1 + rank(A)))),rank_range sqen_1,no,no
+711328,open,λ2 ≤ (Randić * sqrt((1 + rank(A)))),mined_2 rank_range sqen_1,no,no
+711330,open,λ2 ≤ (Randić ^ sqrt((1 + rank(A)))),R_pos rank_range sqen_1,no,yes
+711331,open,λ2 ≤ (Randić + log((1 + rank(A)))),rank_range sqen_1,no,yes
+711346,open,λ2 ≤ (Randić + sqrt((1 / rank(A)))),rank_range sqen_1,no,no
+711349,open,λ2 ≤ (Randić / sqrt((1 / rank(A)))),R_sqrt8m dia_n hong l1_deg l2_sign m_pos mined_15 mined_2 mu1_deg mu1_l1sq randic_n rank_l1 rank_range sqen_1,no,no
+711352,open,λ2 ≤ (Randić - log((1 / rank(A)))),rank_range sqen_1,no,yes
+711356,open,λ2 ≤ (Randić + sqrt((1 + Randić))),R_pos sqen_1,no,no
+711361,open,λ2 ≤ (Randić + log((1 + Randić))),R_pos sqen_1,no,yes
+711363,open,λ2 ≤ (Randić * log((1 + Randić))),R_pos sqen_1,no,yes
+711376,open,λ2 ≤ (Randić + sqrt((1 / Randić))),R_pos sqen_1,no,no
+711377,open,λ2 ≤ (Randić - sqrt((1 / Randić))),R_pos l2_sign mined_15 n_ge_2 sqen_1,no,no
+711382,open,λ2 ≤ (Randić - log((1 / Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+711386,open,λ2 ≤ (Randić + sqrt((1 + sqrt(2)))),sqen_1,no,no
+711390,open,λ2 ≤ (Randić ^ sqrt((1 + sqrt(2)))),R_pos sqen_1,no,yes
+711391,open,λ2 ≤ (Randić + log((1 + sqrt(2)))),sqen_1,no,yes
+711392,open,λ2 ≤ (Randić - log((1 + sqrt(2)))),sqen_1,no,yes
+711394,open,λ2 ≤ (Randić / log((1 + sqrt(2)))),deg_range l2_sign mined_15 mu1_deg sqen_1,no,yes
+711396,open,λ2 ≤ (Randić + sqrt((1 / sqrt(2)))),sqen_1,no,no
+711397,open,λ2 ≤ (Randić - sqrt((1 / sqrt(2)))),sqen_1,no,no
+711400,open,λ2 ≤ (Randić + log((1 / sqrt(2)))),sqen_1,no,yes
+711401,open,λ2 ≤ (Randić - log((1 / sqrt(2)))),sqen_1,no,yes
+711405,open,λ2 ≤ (Randić + sqrt((2 + rank(A)))),rank_range sqen_1,no,no
+711409,open,λ2 ≤ (Randić ^ sqrt((2 + rank(A)))),R_pos rank_range sqen_1,no,yes
+711410,open,λ2 ≤ (Randić + log((2 + rank(A)))),rank_range sqen_1,no,yes
+711414,open,λ2 ≤ (Randić ^ log((2 + rank(A)))),R_pos m_pos mined_17 mined_2 mined_6 rank_range rk_m_R sqen_1,no,yes
+711425,open,λ2 ≤ (Randić + sqrt((2 * rank(A)))),rank_range sqen_1,no,no
+711429,open,λ2 ≤ (Randić ^ sqrt((2 * rank(A)))),R_pos rank_range sqen_1,no,yes
+711430,open,λ2 ≤ (Randić + log((2 * rank(A)))),rank_range sqen_1,no,yes
+711434,open,λ2 ≤ (Randić ^ log((2 * rank(A)))),R_pos l1_deg m_bounds mined_2 randic_n rank_l1 rank_range sqen_1,no,yes
+711435,open,λ2 ≤ (Randić + sqrt((2 / rank(A)))),rank_range sqen_1,no,no
+711436,open,λ2 ≤ (Randić - sqrt((2 / rank(A)))),rank_range sqen_1,no,no
+711438,open,λ2 ≤ (Randić / sqrt((2 / rank(A)))),R_pos rank_range sqen_1,no,no
+711441,open,λ2 ≤ (Randić - log((2 / rank(A)))),rank_range sqen_1,no,yes
+711445,open,λ2 ≤ (Randić + sqrt((2 ^ rank(A)))),sqen_1,no,yes
+711447,open,λ2 ≤ (Randić * sqrt((2 ^ rank(A)))),R_pos rank_range sqen_1,no,yes
+711450,open,λ2 ≤ (Randić + log((2 ^ rank(A)))),rank_range sqen_1,no,yes
+711452,open,λ2 ≤ (Randić * log((2 ^ rank(A)))),R_pos rank_range sqen_1,no,yes
+711454,open,λ2 ≤ (Randić ^ log((2 ^ rank(A)))),R_pos rank_range sqen_1,no,yes
+711455,open,λ2 ≤ (Randić + sqrt((2 + Randić))),R_pos sqen_1,no,no
+711460,open,λ2 ≤ (Randić + log((2 + Randić))),R_pos sqen_1,no,yes
+711464,open,λ2 ≤ (Randić ^ log((2 + Randić))),R_pos sqen_1,no,yes
+711475,open,λ2 ≤ (Randić + sqrt((2 * Randić))),R_pos sqen_1,no,no
+711480,open,λ2 ≤ (Randić + log((2 * Randić))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+711484,open,λ2 ≤ (Randić ^ log((2 * Randić))),R_pos sqen_1,no,yes
+711485,open,λ2 ≤ (Randić + sqrt((2 / Randić))),R_pos sqen_1,no,no
+711486,open,λ2 ≤ (Randić - sqrt((2 / Randić))),R_pos complete_char hong l1_sqrtD lap_trace m_bounds mined_13 mined_9 mu1_deg mu2_deg n_ge_2 rad1_char rad_n randic_m randic_n sqen_1,no,no
+711491,open,λ2 ≤ (Randić - log((2 / Randić))),R_pos dia_n l2_sign mined_15 n_ge_2 randic_n sqen_1,no,yes
+711495,open,λ2 ≤ (Randić + sqrt((2 ^ Randić))),sqen_1,no,yes
+711500,open,λ2 ≤ (Randić + log((2 ^ Randić))),R_pos sqen_1,no,yes
+711505,open,λ2 ≤ (Randić + sqrt((2 + sqrt(2)))),sqen_1,no,no
+711509,open,λ2 ≤ (Randić ^ sqrt((2 + sqrt(2)))),R_pos sqen_1,no,yes
+711510,open,λ2 ≤ (Randić + log((2 + sqrt(2)))),sqen_1,no,yes
+711512,open,λ2 ≤ (Randić * log((2 + sqrt(2)))),R_pos sqen_1,no,yes
+711514,open,λ2 ≤ (Randić ^ log((2 + sqrt(2)))),R_pos sqen_1,no,yes
+711515,open,λ2 ≤ (Randić + sqrt((2 - sqrt(2)))),sqen_1,no,no
+711516,open,λ2 ≤ (Randić - sqrt((2 - sqrt(2)))),sqen_1,no,no
+711520,open,λ2 ≤ (Randić + log((2 - sqrt(2)))),sqen_1,no,yes
+711521,open,λ2 ≤ (Randić - log((2 - sqrt(2)))),sqen_1,no,yes
+711525,open,λ2 ≤ (Randić + sqrt((2 ^ sqrt(2)))),sqen_1,no,yes
+711529,open,λ2 ≤ (Randić ^ sqrt((2 ^ sqrt(2)))),R_pos sqen_1,no,yes
+711550,open,λ2 ≤ (Randić + sqrt((rank(A) - 1))),rank_range sqen_1,no,no
+711552,open,λ2 ≤ (Randić * sqrt((rank(A) - 1))),R_pos rank_range sqen_1,no,no
+711554,open,λ2 ≤ (Randić ^ sqrt((rank(A) - 1))),R_pos rank_range sqen_1,no,yes
+711555,open,λ2 ≤ (Randić + log((rank(A) - 1))),rank_range sqen_1,no,yes
+711560,open,λ2 ≤ (Randić + sqrt((rank(A) - 2))),rank_range sqen_1,no,no
+711570,open,λ2 ≤ (Randić + sqrt((rank(A) / 2))),rank_range sqen_1,no,no
+711572,open,λ2 ≤ (Randić * sqrt((rank(A) / 2))),R_pos l2_sign rank_dia rank_range sqen_1,no,no
+711574,open,λ2 ≤ (Randić ^ sqrt((rank(A) / 2))),R_pos l1_sqrtD mined_15 rank_range sqen_1,no,yes
+711575,open,λ2 ≤ (Randić + log((rank(A) / 2))),rank_range sqen_1,no,yes
+711580,open,λ2 ≤ (Randić + sqrt((rank(A) ^ 2))),sqen_1,no,no
+711584,open,λ2 ≤ (Randić ^ sqrt((rank(A) ^ 2))),R_pos rank_range sqen_1,no,yes
+711585,open,λ2 ≤ (Randić + log((rank(A) ^ 2))),rank_range sqen_1,no,yes
+711590,open,λ2 ≤ (Randić + sqrt((Randić - 1))),l1_sqrtD mined_15 sqen_1,no,no
+711594,open,λ2 ≤ (Randić ^ sqrt((Randić - 1))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+711610,open,λ2 ≤ (Randić + sqrt((Randić / 2))),l1_sqrtD mined_15 sqen_1,no,no
+711612,open,λ2 ≤ (Randić * sqrt((Randić / 2))),l1_sqrtD mined_15 sqen_1,no,no
+711614,open,λ2 ≤ (Randić ^ sqrt((Randić / 2))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+711615,open,λ2 ≤ (Randić + log((Randić / 2))),l1_sqrtD mined_15 sqen_1,no,yes
+711625,open,λ2 ≤ (Randić + log((Randić ^ 2))),R_pos deg_range lap_trace mined_17 mu1_deg mu_nonneg sqen_1,no,yes
+711630,open,λ2 ≤ (Randić + sqrt((sqrt(2) - 1))),sqen_1,no,no
+711631,open,λ2 ≤ (Randić - sqrt((sqrt(2) - 1))),sqen_1,no,no
+711635,open,λ2 ≤ (Randić + log((sqrt(2) - 1))),sqen_1,no,yes
+711636,open,λ2 ≤ (Randić - log((sqrt(2) - 1))),sqen_1,no,yes
+711645,open,λ2 ≤ (Randić + log(tr(L))),m_pos sqen_1,no,yes
+711647,open,λ2 ≤ (Randić * log(tr(L))),R_pos complete_char dia_n hong l1_deg l2_sign m_bounds m_pos mined_17 powers_l2 randic_n sqen_hong2,no,yes
+711650,open,λ2 ≤ (Randić + sqrt(μ1)),deg_range mu1_deg sqen_1,no,no
+711655,open,λ2 ≤ (Randić + log(μ1)),deg_range mu1_deg sqen_1,no,yes
+711657,open,λ2 ≤ (Randić * log(μ1)),R_pos complete_char deg_range l2_sign lap_trace m_bounds m_pos mined_13 mined_17 mined_19 mu1_deg mu2_deg rad1_char randic_m randic_n sqen_1,no,yes
+711659,open,λ2 ≤ (Randić ^ log(μ1)),R_pos deg_range l1_sqrtD mined_13 mined_15 mu1_deg sqen_1,no,yes
+711660,open,λ2 ≤ (Randić + sqrt(μ2)),mu_nonneg sqen_1,no,no
+711664,open,λ2 ≤ (Randić ^ sqrt(μ2)),R_pos mined_1 mu_nonneg sqen_1,no,yes
+711670,open,λ2 ≤ (Randić + sqrt(sqrt((1 + 2)))),sqen_1,no,no
+711674,open,λ2 ≤ (Randić ^ sqrt(sqrt((1 + 2)))),R_pos sqen_1,no,yes
+711675,open,λ2 ≤ (Randić + log(sqrt((1 + 2)))),sqen_1,no,yes
+711676,open,λ2 ≤ (Randić - log(sqrt((1 + 2)))),sqen_1,no,yes
+711678,open,λ2 ≤ (Randić / log(sqrt((1 + 2)))),deg_range l2_sign mined_15 sqen_1,no,yes
+711680,open,λ2 ≤ (Randić + sqrt(log((1 + 2)))),sqen_1,no,yes
+711682,open,λ2 ≤ (Randić * sqrt(log((1 + 2)))),R_pos sqen_1,no,yes
+711684,open,λ2 ≤ (Randić ^ sqrt(log((1 + 2)))),R_pos sqen_1,no,yes
+711685,open,λ2 ≤ (Randić + log(log((1 + 2)))),sqen_1,no,yes
+711686,open,λ2 ≤ (Randić - log(log((1 + 2)))),sqen_1,no,yes
+711688,open,λ2 ≤ (Randić / log(log((1 + 2)))),R_pos sqen_1,no,yes
+711690,open,λ2 ≤ (Randić + sqrt(sqrt(rank(L)))),n_ge_2 sqen_1,no,no
+711695,open,λ2 ≤ (Randić + log(sqrt(rank(L)))),n_ge_2 sqen_1,no,yes
+711700,open,λ2 ≤ (Randić + sqrt(log(rank(L)))),n_ge_2 sqen_1,no,yes
+711702,open,λ2 ≤ (Randić * sqrt(log(rank(L)))),R_pos n_ge_2 powers_l2 randic_n sqen_1,no,yes
+711704,open,λ2 ≤ (Randić ^ sqrt(log(rank(L)))),R_pos n_ge_2 powers_l2 sqen_1,no,yes
+711710,open,λ2 ≤ (Randić + sqrt(sqrt(λ1))),l1_sqrtD sqen_1,no,no
+711714,open,λ2 ≤ (Randić ^ sqrt(sqrt(λ1))),R_pos l1_l2_strict l1_sqrtD sqen_1,no,yes
+711715,open,λ2 ≤ (Randić + log(sqrt(λ1))),l1_sqrtD sqen_1,no,yes
+711720,open,λ2 ≤ (Randić + sqrt(log(λ1))),l1_sqrtD sqen_1,no,yes
+711750,open,λ2 ≤ (Randić + sqrt(sqrt(sqrt(rank(A))))),rank_range sqen_1,no,no
+711754,open,λ2 ≤ (Randić ^ sqrt(sqrt(sqrt(rank(A))))),R_pos rank_range sqen_1,no,yes
+711755,open,λ2 ≤ (Randić + log(sqrt(sqrt(rank(A))))),rank_range sqen_1,no,yes
+711760,open,λ2 ≤ (Randić + sqrt(log(sqrt(rank(A))))),rank_range sqen_1,no,yes
+711770,open,λ2 ≤ (Randić + sqrt(sqrt(log(rank(A))))),rank_range sqen_1,no,yes
+711775,open,λ2 ≤ (Randić + log(sqrt(log(rank(A))))),rank_range sqen_1,no,yes
+711790,open,λ2 ≤ (Randić + sqrt(sqrt(sqrt(Randić)))),R_pos sqen_1,no,no
+711794,open,λ2 ≤ (Randić ^ sqrt(sqrt(sqrt(Randić)))),R_pos sqen_1,no,yes
+711795,open,λ2 ≤ (Randić + log(sqrt(sqrt(Randić)))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+711800,open,λ2 ≤ (Randić + sqrt(log(sqrt(Randić)))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+711802,open,λ2 ≤ (Randić * sqrt(log(sqrt(Randić)))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+711810,open,λ2 ≤ (Randić + sqrt(sqrt(log(Randić)))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+711812,open,λ2 ≤ (Randić * sqrt(sqrt(log(Randić)))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+711830,open,λ2 ≤ (Randić + sqrt(sqrt(sqrt(sqrt(2))))),sqen_1,no,no
+711832,open,λ2 ≤ (Randić * sqrt(sqrt(sqrt(sqrt(2))))),R_pos sqen_1,no,no
+711835,open,λ2 ≤ (Randić + log(sqrt(sqrt(sqrt(2))))),sqen_1,no,yes
+711836,open,λ2 ≤ (Randić - log(sqrt(sqrt(sqrt(2))))),sqen_1,no,yes
+711840,open,λ2 ≤ (Randić + sqrt(log(sqrt(sqrt(2))))),sqen_1,no,yes
+711841,open,λ2 ≤ (Randić - sqrt(log(sqrt(sqrt(2))))),sqen_1,no,yes
+711845,open,λ2 ≤ (Randić - log(log(sqrt(sqrt(2))))),sqen_1,no,yes
+712013,open,λ2 ≤ (log(1) - (log(1) - Randić)),sqen_1,no,yes
+712559,open,λ2 ≤ (sqrt(2) + (rank(A) + Randić)),rank_range sqen_1,no,no
+712561,open,λ2 ≤ (sqrt(2) * (rank(A) + Randić)),R_pos rank_range sqen_1,no,no
+712621,open,λ2 ≤ (sqrt(2) * (Randić ^ rank(A))),R_pos rank_range sqen_1,no,yes
+712629,open,λ2 ≤ (sqrt(2) + (Randić + sqrt(2))),sqen_1,no,no
+712634,open,λ2 ≤ (sqrt(2) + (Randić - sqrt(2))),sqen_1,no,no
+712646,open,λ2 ≤ (sqrt(2) * (Randić / sqrt(2))),sqen_1,no,no
+712649,open,λ2 ≤ (sqrt(2) + (Randić ^ sqrt(2))),R_pos sqen_1,no,yes
+712665,open,λ2 ≤ (sqrt(2) - (log(1) - Randić)),sqen_1,no,yes
+712690,open,λ2 ≤ (sqrt(2) - (sqrt(2) - Randić)),sqen_1,no,no
+712697,open,λ2 ≤ (sqrt(2) / (sqrt(2) / Randić)),R_pos sqen_1,no,no
+712699,open,λ2 ≤ (sqrt(2) + (sqrt(2) ^ Randić)),R_pos sqen_1,no,yes
+713074,open,λ2 ≤ (sqrt(2) + sqrt((Randić ^ 2))),randic_n sqen_1,no,no
+713269,open,λ2 ≤ ((1 + 2) + (1 + Randić)),sqen_1,no,no
+713275,open,λ2 ≤ ((1 + 2) - (1 - Randić)),sqen_1,no,no
+713309,open,λ2 ≤ ((1 + 2) + (2 + Randić)),sqen_1,no,no
+713315,open,λ2 ≤ ((1 + 2) - (2 - Randić)),sqen_1,no,no
+713364,open,λ2 ≤ ((1 + 2) + (Randić - 1)),sqen_1,no,no
+713369,open,λ2 ≤ ((1 + 2) + (Randić - 2)),sqen_1,no,no
+713378,open,λ2 ≤ ((1 + 2) ^ (Randić / 2)),sqen_1,no,yes
+713484,open,λ2 ≤ ((1 - 2) + (1 + Randić)),sqen_1,no,no
+713491,open,λ2 ≤ ((1 - 2) * (1 - Randić)),sqen_1,no,no
+713524,open,λ2 ≤ ((1 - 2) + (2 + Randić)),sqen_1,no,no
+713698,open,λ2 ≤ ((1 / 2) + (1 + Randić)),sqen_1,no,no
+713704,open,λ2 ≤ ((1 / 2) - (1 - Randić)),sqen_1,no,no
+713706,open,λ2 ≤ ((1 / 2) ^ (1 - Randić)),sqen_1,no,yes
+713735,open,λ2 ≤ ((1 / 2) + (2 + Randić)),sqen_1,no,no
+713783,open,λ2 ≤ ((1 / 2) + (Randić - 1)),sqen_1,no,no
+713890,open,λ2 ≤ ((2 + 2) + (1 + Randić)),sqen_1,no,no
+713896,open,λ2 ≤ ((2 + 2) - (1 - Randić)),sqen_1,no,no
+713930,open,λ2 ≤ ((2 + 2) + (2 + Randić)),sqen_1,no,no
+713936,open,λ2 ≤ ((2 + 2) - (2 - Randić)),sqen_1,no,no
+713985,open,λ2 ≤ ((2 + 2) + (Randić - 1)),sqen_1,no,no
+713990,open,λ2 ≤ ((2 + 2) + (Randić - 2)),sqen_1,no,no
+714363,open,λ2 ≤ (rank(L) * log(sqrt(Randić))),R_pos l1_sqrtD mined_15 mined_9 randic_n sqen_1,no,yes
+715008,open,λ2 ≤ (sqrt(rank(A)) + (1 + Randić)),rank_range sqen_1,no,no
+715012,open,λ2 ≤ (sqrt(rank(A)) ^ (1 + Randić)),R_pos rank_range sqen_1,no,yes
+715014,open,λ2 ≤ (sqrt(rank(A)) - (1 - Randić)),rank_range sqen_1,no,no
+715021,open,λ2 ≤ (sqrt(rank(A)) / (1 / Randić)),R_pos complete_char dia_n hong l1_deg l2_sign lap_trace m_bounds mined_13 mined_17 mined_6 mined_9 mu1_l1sq randic_n rank_l1 rank_range sqen_hong2,no,no
+715061,open,λ2 ≤ (sqrt(rank(A)) + (2 + Randić)),rank_range sqen_1,no,no
+715141,open,λ2 ≤ (sqrt(rank(A)) + (Randić - 1)),rank_range sqen_1,no,no
+715309,open,λ2 ≤ (log(rank(A)) + (1 + Randić)),rank_range sqen_1,no,yes
+715315,open,λ2 ≤ (log(rank(A)) - (1 - Randić)),rank_range sqen_1,no,yes
+715364,open,λ2 ≤ (log(rank(A)) + (2 + Randić)),rank_range sqen_1,no,yes
+715376,open,λ2 ≤ (log(rank(A)) * (2 * Randić)),R_pos rank_range sqen_1,no,yes
+715444,open,λ2 ≤ (log(rank(A)) + (Randić - 1)),rank_range sqen_1,no,yes
+715603,open,λ2 ≤ (sqrt(Randić) ^ (1 + rank(A))),R_pos l1_sqrtD mined_15 rank_range sqen_1,no,yes
+715614,open,λ2 ≤ (sqrt(Randić) + (1 + Randić)),R_pos sqen_1,no,no
+715620,open,λ2 ≤ (sqrt(Randić) - (1 - Randić)),R_pos sqen_1,no,no
+715633,open,λ2 ≤ (sqrt(Randić) ^ (1 + sqrt(2))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+715646,open,λ2 ≤ (sqrt(Randić) ^ (2 + rank(A))),R_pos l1_sqrtD mined_15 rank_range sqen_1,no,yes
+715656,open,λ2 ≤ (sqrt(Randić) ^ (2 * rank(A))),R_pos l1_sqrtD mined_15 rank_range sqen_1,no,yes
+715667,open,λ2 ≤ (sqrt(Randić) + (2 + Randić)),R_pos sqen_1,no,no
+715696,open,λ2 ≤ (sqrt(Randić) ^ (2 + sqrt(2))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+715706,open,λ2 ≤ (sqrt(Randić) ^ (2 * sqrt(2))),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+715747,open,λ2 ≤ (sqrt(Randić) + (Randić - 1)),R_pos sqen_1,no,no
+715751,open,λ2 ≤ (sqrt(Randić) ^ (Randić - 1)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+715759,open,λ2 ≤ (sqrt(Randić) * (Randić / 2)),R_pos l1_sqrtD mined_15 sqen_1,no,no
+715761,open,λ2 ≤ (sqrt(Randić) ^ (Randić / 2)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+715789,open,λ2 ≤ (sqrt(Randić) ^ (sqrt(2) ^ 2)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+715827,open,λ2 ≤ (sqrt(Randić) * sqrt(λ1)),R_pos l1_l2_strict l1_sqrtD sqen_1,no,no
+715915,open,λ2 ≤ (log(Randić) + (1 + Randić)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+715921,open,λ2 ≤ (log(Randić) - (1 - Randić)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+715928,open,λ2 ≤ (log(Randić) / (1 / Randić)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+715970,open,λ2 ≤ (log(Randić) + (2 + Randić)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+716050,open,λ2 ≤ (log(Randić) + (Randić - 1)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+716220,open,λ2 ≤ (sqrt(sqrt(2)) + (1 + Randić)),sqen_1,no,no
+716222,open,λ2 ≤ (sqrt(sqrt(2)) * (1 + Randić)),R_pos sqen_1,no,no
+716226,open,λ2 ≤ (sqrt(sqrt(2)) - (1 - Randić)),sqen_1,no,no
+716233,open,λ2 ≤ (sqrt(sqrt(2)) / (1 / Randić)),R_pos sqen_1,no,no
+716260,open,λ2 ≤ (sqrt(sqrt(2)) + (2 + Randić)),sqen_1,no,no
+716262,open,λ2 ≤ (sqrt(sqrt(2)) * (2 + Randić)),R_pos sqen_1,no,no
+716266,open,λ2 ≤ (sqrt(sqrt(2)) - (2 - Randić)),sqen_1,no,no
+716315,open,λ2 ≤ (sqrt(sqrt(2)) + (Randić - 1)),sqen_1,no,no
+716317,open,λ2 ≤ (sqrt(sqrt(2)) * (Randić - 1)),R_pos dia_n l2_sign lap_trace mined_1 mined_15 n_ge_2 randic_n sqen_1,no,no
+716320,open,λ2 ≤ (sqrt(sqrt(2)) + (Randić - 2)),sqen_1,no,no
+716435,open,λ2 ≤ (log(sqrt(2)) + (1 + Randić)),sqen_1,no,yes
+716441,open,λ2 ≤ (log(sqrt(2)) - (1 - Randić)),sqen_1,no,yes
+716475,open,λ2 ≤ (log(sqrt(2)) + (2 + Randić)),sqen_1,no,yes
+716530,open,λ2 ≤ (log(sqrt(2)) + (Randić - 1)),sqen_1,no,yes
+716756,open,λ2 ≤ ((1 + Randić) - (1 - 2)),sqen_1,no,no
+716759,open,λ2 ≤ ((1 + Randić) - (1 / 2)),sqen_1,no,no
+716776,open,λ2 ≤ ((1 + Randić) ^ sqrt(rank(A))),R_pos rank_range sqen_1,no,yes
+716785,open,λ2 ≤ ((1 + Randić) ^ log(Randić)),R_pos sqen_1,no,yes
+716787,open,λ2 ≤ ((1 + Randić) - sqrt(sqrt(2))),sqen_1,no,no
+716789,open,λ2 ≤ ((1 + Randić) ^ sqrt(sqrt(2))),R_pos sqen_1,no,yes
+716790,open,λ2 ≤ ((1 + Randić) - log(sqrt(2))),sqen_1,no,yes
+716791,open,λ2 ≤ ((1 + Randić) / log(sqrt(2))),R_pos sqen_1,no,yes
+716836,open,λ2 ≤ ((1 / Randić) ^ (1 - 2)),R_pos sqen_1,no,no
+717119,open,λ2 ≤ ((2 ^ rank(A)) ^ sqrt(Randić)),R_pos rank_range sqen_1,no,yes
+717122,open,λ2 ≤ ((2 ^ rank(A)) ^ log(Randić)),R_pos rank_range sqen_1,no,yes
+717130,open,λ2 ≤ ((2 + Randić) - (1 + 2)),sqen_1,no,no
+717133,open,λ2 ≤ ((2 + Randić) - (1 - 2)),sqen_1,no,no
+717136,open,λ2 ≤ ((2 + Randić) - (1 / 2)),sqen_1,no,no
+717153,open,λ2 ≤ ((2 + Randić) ^ sqrt(rank(A))),R_pos rank_range sqen_1,no,yes
+717162,open,λ2 ≤ ((2 + Randić) ^ log(Randić)),R_pos sqen_1,no,yes
+717164,open,λ2 ≤ ((2 + Randić) - sqrt(sqrt(2))),sqen_1,no,no
+717166,open,λ2 ≤ ((2 + Randić) ^ sqrt(sqrt(2))),R_pos sqen_1,no,yes
+717167,open,λ2 ≤ ((2 + Randić) - log(sqrt(2))),sqen_1,no,yes
+717168,open,λ2 ≤ ((2 + Randić) / log(sqrt(2))),R_pos sqen_1,no,yes
+717226,open,λ2 ≤ ((2 * Randić) - λ2),sqen_1,no,no
+717229,open,λ2 ≤ ((2 * Randić) - sqrt(rank(A))),R_pos mined_2 mined_9 mu2_deg n_ge_2 randic_n rank_range sqen_1,no,no
+717231,open,λ2 ≤ ((2 * Randić) ^ sqrt(rank(A))),R_pos rank_range sqen_1,no,yes
+717240,open,λ2 ≤ ((2 * Randić) ^ log(Randić)),R_pos sqen_1,no,yes
+717289,open,λ2 ≤ ((2 ^ Randić) / (1 + 2)),R_pos sqen_1,no,yes
+717304,open,λ2 ≤ ((2 ^ Randić) - λ2),R_pos sqen_1,no,yes
+717314,open,λ2 ≤ ((2 ^ Randić) / sqrt(Randić)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+717343,open,λ2 ≤ ((2 + sqrt(2)) ^ sqrt(Randić)),R_pos sqen_1,no,yes
+717650,open,λ2 ≤ ((rank(A) ^ 2) ^ sqrt(Randić)),R_pos rank_range sqen_1,no,yes
+717653,open,λ2 ≤ ((rank(A) ^ 2) ^ log(Randić)),R_pos rank_range sqen_1,no,yes
+717664,open,λ2 ≤ ((Randić - 1) - (1 - 2)),sqen_1,no,no
+717688,open,λ2 ≤ ((Randić - 1) ^ sqrt(Randić)),R_pos l1_sqrtD mined_15 mined_9 sqen_1,no,yes
+717695,open,λ2 ≤ ((Randić - 1) ^ sqrt(sqrt(2))),l1_sqrtD mined_15 mined_9 sqen_1,no,yes
+717697,open,λ2 ≤ ((Randić - 1) / log(sqrt(2))),R_sqrt8m dia_n l2_sign m_bounds mu1_deg mu1_l1sq rad1_char rad_n sqen_1 sqen_hong2,no,yes
+717702,open,λ2 ≤ ((Randić - 2) - (1 - 2)),sqen_1,no,no
+717775,open,λ2 ≤ ((Randić / 2) / log(sqrt(2))),R_pos sqen_1,no,yes
+717783,open,λ2 ≤ ((Randić ^ 2) ^ (1 / 2)),R_pos sqen_1,no,no
+717785,open,λ2 ≤ ((Randić ^ 2) / (2 + 2)),mined_9 sqen_1,no,no
+718027,open,λ2 ≤ (μ2 ^ sqrt(Randić)),R_pos l1_sqrtD mined_1 mined_15 mu2_deg sqen_1,no,yes
+718515,open,λ2 ≤ (sqrt(sqrt(Randić)) ^ (2 + 2)),R_pos sqen_1,no,no
+718748,open,λ2 ≤ ((1 + (1 / 2)) ^ Randić),R_pos sqen_1,no,yes
+719243,open,λ2 ≤ ((2 + sqrt(Randić)) ^ rank(A)),R_pos rank_range sqen_1,no,yes
+719336,open,λ2 ≤ ((2 + sqrt(sqrt(2))) ^ Randić),R_pos sqen_1,no,yes
+719427,open,λ2 ≤ ((rank(A) + Randić) - rank(A)),sqen_1,no,no
+719429,open,λ2 ≤ ((rank(A) + Randić) ^ rank(A)),R_pos l1_sqrtD mined_15 rank_range sqen_1,no,yes
+719433,open,λ2 ≤ ((rank(A) + Randić) - sqrt(2)),rank_range sqen_1,no,no
+719435,open,λ2 ≤ ((rank(A) + Randić) ^ sqrt(2)),R_pos l1_sqrtD mined_15 rank_range sqen_1,no,yes
+719446,open,λ2 ≤ ((rank(A) * Randić) / rank(A)),rank_range sqen_1,no,no
+719447,open,λ2 ≤ ((rank(A) * Randić) ^ rank(A)),R_pos rank_range sqen_1,no,yes
+719538,open,λ2 ≤ ((Randić ^ rank(A)) - Randić),R_pos l1_sqrtD mined_15 mined_2 rank_range sqen_1,no,yes
+719543,open,λ2 ≤ ((Randić ^ rank(A)) ^ sqrt(2)),R_pos rank_range sqen_1,no,yes
+719559,open,λ2 ≤ ((Randić + sqrt(2)) - sqrt(2)),sqen_1,no,no
+719561,open,λ2 ≤ ((Randić + sqrt(2)) ^ sqrt(2)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+719577,open,λ2 ≤ ((Randić * sqrt(2)) - sqrt(2)),dia_n l2_sign mined_15 randic_n sqen_1,no,no
+719578,open,λ2 ≤ ((Randić * sqrt(2)) / sqrt(2)),sqen_1,no,no
+719579,open,λ2 ≤ ((Randić * sqrt(2)) ^ sqrt(2)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+719588,open,λ2 ≤ ((Randić / sqrt(2)) ^ sqrt(2)),l1_sqrtD mined_15 sqen_1,no,yes
+719591,open,λ2 ≤ ((Randić ^ sqrt(2)) ^ rank(A)),R_pos rank_range sqen_1,no,yes
+719597,open,λ2 ≤ ((Randić ^ sqrt(2)) ^ sqrt(2)),R_pos sqen_1,no,yes
+720194,open,λ2 ≤ (sqrt((2 + Randić)) ^ rank(A)),R_pos mined_2 rank_range sqen_1,no,yes
+720242,open,λ2 ≤ (log((2 * Randić)) ^ Randić),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+720425,open,λ2 ≤ (sqrt((Randić - 1)) ^ Randić),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+720488,open,λ2 ≤ (log((Randić ^ 2)) ^ Randić),R_pos l1_sqrtD m_bounds mined_15 mined_17 rad_dia_pos rad_n sqen_1,no,yes
+720510,open,λ2 ≤ (sqrt(tr(L)) - sqrt(2)),complete_char l1_deg l1_l2_strict l2_sign m_bounds m_pos mined_1 mined_19 mu2_deg sqen_1b sqen_hong2,no,no
+720545,open,λ2 ≤ (sqrt(μ2) ^ Randić),R_pos mined_1 mu_nonneg sqen_1,no,yes
+720894,open,λ2 ≤ ((1 + (1 + Randić)) - 1),sqen_1,no,no
+720895,open,λ2 ≤ ((1 + (1 + Randić)) - 2),sqen_1,no,no
+720910,open,λ2 ≤ ((1 - (1 - Randić)) - 1),sqen_1,no,no
+720926,open,λ2 ≤ ((1 / (1 / Randić)) - 1),R_pos sqen_1,no,no
+720990,open,λ2 ≤ ((1 + (2 + Randić)) - 1),sqen_1,no,no
+720991,open,λ2 ≤ ((1 + (2 + Randić)) - 2),sqen_1,no,no
+721016,open,λ2 ≤ ((1 + (2 * Randić)) / 2),sqen_1,no,no
+721037,open,λ2 ≤ ((1 / (2 / Randić)) ^ 2),R_pos sqen_1,no,no
+721122,open,λ2 ≤ ((1 + (Randić - 1)) - 1),sqen_1,no,no
+721434,open,λ2 ≤ ((2 + (1 + Randić)) - 1),sqen_1,no,no
+721435,open,λ2 ≤ ((2 + (1 + Randić)) - 2),sqen_1,no,no
+721444,open,λ2 ≤ ((2 * (1 + Randić)) / 2),sqen_1,no,no
+721458,open,λ2 ≤ ((2 - (1 - Randić)) - 1),sqen_1,no,no
+721459,open,λ2 ≤ ((2 - (1 - Randić)) - 2),sqen_1,no,no
+721488,open,λ2 ≤ ((2 / (1 / Randić)) / 2),R_pos sqen_1,no,no
+721594,open,λ2 ≤ ((2 + (2 + Randić)) - 1),sqen_1,no,no
+721595,open,λ2 ≤ ((2 + (2 + Randić)) - 2),sqen_1,no,no
+721604,open,λ2 ≤ ((2 * (2 + Randić)) / 2),sqen_1,no,no
+721618,open,λ2 ≤ ((2 - (2 - Randić)) - 1),sqen_1,no,no
+721636,open,λ2 ≤ ((2 + (2 * Randić)) / 2),sqen_1,no,no
+721666,open,λ2 ≤ ((2 / (2 / Randić)) - 1),R_pos sqen_1,no,no
+721676,open,λ2 ≤ ((2 + (2 ^ Randić)) / 2),R_pos sqen_1,no,yes
+721681,open,λ2 ≤ ((2 - (2 ^ Randić)) ^ 2),l1_sqrtD mined_15 mined_9 sqen_1,no,yes
+721814,open,λ2 ≤ ((2 + (Randić - 1)) - 1),sqen_1,no,no
+721815,open,λ2 ≤ ((2 + (Randić - 1)) - 2),sqen_1,no,no
+721824,open,λ2 ≤ ((2 * (Randić - 1)) / 2),sqen_1,no,no
+721834,open,λ2 ≤ ((2 + (Randić - 2)) - 1),sqen_1,no,no
+721862,open,λ2 ≤ ((2 * (Randić / 2)) - 1),sqen_1,no,no
+722541,open,λ2 ≤ ((rank(A) + sqrt(Randić)) ^ 2),R_pos rank_range sqen_1,no,no
+722622,open,λ2 ≤ ((Randić + (1 + 2)) - 1),sqen_1,no,no
+722623,open,λ2 ≤ ((Randić + (1 + 2)) - 2),sqen_1,no,no
+722646,open,λ2 ≤ ((Randić - (1 - 2)) - 1),sqen_1,no,no
+722647,open,λ2 ≤ ((Randić - (1 - 2)) - 2),sqen_1,no,no
+722658,open,λ2 ≤ ((Randić + (1 / 2)) - 1),sqen_1,no,no
+722669,open,λ2 ≤ ((Randić ^ (1 / 2)) ^ 2),R_pos sqen_1,no,no
+722670,open,λ2 ≤ ((Randić + (2 + 2)) - 1),sqen_1,no,no
+722671,open,λ2 ≤ ((Randić + (2 + 2)) - 2),sqen_1,no,no
+722712,open,λ2 ≤ ((Randić + λ1) / 2),l1_l2_strict sqen_1,no,no
+722728,open,λ2 ≤ ((Randić ^ λ1) / 2),R_pos l1_deg l1_sqrtD m_bounds randic_n sqen_1,no,yes
+722732,open,λ2 ≤ ((Randić + λ2) / 2),sqen_1,no,no
+722750,open,λ2 ≤ ((Randić + sqrt(rank(A))) - 1),rank_range sqen_1,no,no
+722766,open,λ2 ≤ ((Randić ^ sqrt(rank(A))) - 1),R_pos l1_sqrtD mined_15 rank_range sqen_1,no,yes
+722770,open,λ2 ≤ ((Randić + log(rank(A))) - 1),rank_range sqen_1,no,yes
+722790,open,λ2 ≤ ((Randić + sqrt(Randić)) - 1),R_pos sqen_1,no,no
+722805,open,λ2 ≤ ((Randić / sqrt(Randić)) ^ 2),R_pos sqen_1,no,no
+722810,open,λ2 ≤ ((Randić + log(Randić)) - 1),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+722817,open,λ2 ≤ ((Randić - log(Randić)) ^ 2),R_pos sqen_1,no,yes
+722834,open,λ2 ≤ ((Randić + sqrt(sqrt(2))) - 1),sqen_1,no,no
+722835,open,λ2 ≤ ((Randić + sqrt(sqrt(2))) - 2),sqen_1,no,no
+722842,open,λ2 ≤ ((Randić * sqrt(sqrt(2))) - 1),R_pos l2_sign sqen_1,no,no
+722850,open,λ2 ≤ ((Randić ^ sqrt(sqrt(2))) - 1),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+722854,open,λ2 ≤ ((Randić + log(sqrt(2))) - 1),sqen_1,no,yes
+722866,open,λ2 ≤ ((Randić / log(sqrt(2))) - 1),R_pos l2_sign sqen_1,no,yes
+722868,open,λ2 ≤ ((Randić / log(sqrt(2))) / 2),R_pos sqen_1,no,yes
+722917,open,λ2 ≤ ((log(1) - sqrt(Randić)) ^ 2),R_pos sqen_1,no,yes
+723033,open,λ2 ≤ ((sqrt(2) + sqrt(Randić)) ^ 2),R_pos sqen_1,no,no
+723230,open,λ2 ≤ ((λ1 ^ Randić) - 1),R_pos l1_deg l1_sqrtD m_bounds randic_n sqen_1,no,yes
+723362,open,λ2 ≤ ((sqrt(Randić) ^ rank(A)) - 1),R_pos l1_sqrtD mined_15 mined_2 rank_range sqen_1,no,yes
+723405,open,λ2 ≤ ((log(Randić) - Randić) ^ 2),R_pos sqen_1,no,yes
+723522,open,λ2 ≤ (((1 + Randić) - 1) - 1),sqen_1,no,no
+723650,open,λ2 ≤ (((2 + Randić) - 1) - 1),sqen_1,no,no
+723651,open,λ2 ≤ (((2 + Randić) - 1) - 2),sqen_1,no,no
+723654,open,λ2 ≤ (((2 + Randić) - 2) - 1),sqen_1,no,no
+723684,open,λ2 ≤ (((2 * Randić) - 1) / 2),sqen_1,no,no
+723688,open,λ2 ≤ (((2 * Randić) - 2) / 2),sqen_1,no,no
+723690,open,λ2 ≤ (((2 * Randić) / 2) - 1),sqen_1,no,no
+723716,open,λ2 ≤ (((2 ^ Randić) - 1) / 2),R_pos sqen_1,no,yes
+723880,open,λ2 ≤ (((Randić ^ 2) - 2) / 2),R_pos R_sqrt8m complete_char dia_n l1_deg l1_sqrtD l2_sign m_bounds m_pos mined_13 mined_6 mined_9 mu1_deg mu1_l1sq rad1_char randic_m randic_n sqen_hong2,yes,no
+723884,open,λ2 ≤ (((Randić ^ 2) / 2) / 2),R_pos mined_9 sqen_1,no,no
+724558,open,λ2 ≤ (sqrt((Randić ^ rank(A))) - 1),R_pos l1_sqrtD mined_15 rank_range sqen_1,no,yes
+729349,open,λ2 ≤ sqrt((rank(A) + (Randić ^ 2))),R_pos mined_2 rank_range sqen_1,no,no
+729633,open,λ2 ≤ sqrt((Randić ^ (1 + rank(A)))),R_pos rank_range sqen_1,no,yes
+729681,open,λ2 ≤ sqrt((Randić / (1 / Randić))),R_pos sqen_1,no,no
+729719,open,λ2 ≤ sqrt((Randić ^ (2 + rank(A)))),R_pos rank_range sqen_1,no,yes
+729765,open,λ2 ≤ sqrt((Randić * (2 + Randić))),R_pos sqen_1,no,no
+729805,open,λ2 ≤ sqrt((Randić * (2 ^ Randić))),R_pos sqen_1,no,yes
+729819,open,λ2 ≤ sqrt((Randić ^ (2 + sqrt(2)))),R_pos sqen_1,no,yes
+729925,open,λ2 ≤ sqrt((Randić * (Randić - 1))),R_pos l1_sqrtD mined_1 mined_15 mu2_deg randic_n sqen_1,no,no
+729929,open,λ2 ≤ sqrt((Randić ^ (Randić - 1))),R_pos sqen_1,no,yes
+729951,open,λ2 ≤ sqrt((Randić + (Randić ^ 2))),R_pos powers_l2 randic_n sqen_1,no,no
+730005,open,λ2 ≤ sqrt((Randić ^ (sqrt(2) ^ 2))),R_pos sqen_1,no,yes
+730035,open,λ2 ≤ sqrt((Randić ^ μ2)),R_pos mined_1 sqen_1,no,yes
+730649,open,λ2 ≤ sqrt((sqrt(2) + (Randić ^ 2))),R_pos dia_n hong l1_deg l2_sign lap_trace m_bounds mined_13 mu1_l1sq randic_n sqen_1,no,no
+730653,open,λ2 ≤ sqrt((sqrt(2) * (Randić ^ 2))),R_pos complete_char hong l1_deg l2_sign m_bounds m_pos mined_17 randic_n sqen_1 sqen_hong2,no,no
+731603,open,λ2 ≤ sqrt((sqrt(Randić) ^ (2 + 2))),R_pos sqen_1,no,no
+731905,open,λ2 ≤ sqrt(((1 + Randić) ^ rank(A))),R_pos rank_range sqen_1,no,yes
+731912,open,λ2 ≤ log(((1 + Randić) ^ Randić)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+732085,open,λ2 ≤ sqrt(((2 + Randić) ^ rank(A))),R_pos rank_range sqen_1,no,yes
+732091,open,λ2 ≤ sqrt(((2 + Randić) ^ Randić)),R_pos dia_n l2_sign randic_n sqen_1,no,yes
+732092,open,λ2 ≤ log(((2 + Randić) ^ Randić)),R_pos sqen_1,no,yes
+732229,open,λ2 ≤ sqrt(((2 ^ sqrt(2)) ^ Randić)),R_pos sqen_1,no,yes
+732349,open,λ2 ≤ sqrt(((Randić - 1) ^ Randić)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+732399,open,λ2 ≤ sqrt(((Randić ^ 2) - Randić)),R_pos l1_sqrtD mined_15 mu2_deg powers_l2 randic_n sqen_1,no,no
+732404,open,λ2 ≤ log(((Randić ^ 2) ^ Randić)),R_pos n_ge_2 randic_n sqen_1,no,yes
+732409,open,λ2 ≤ sqrt(((Randić ^ 2) ^ sqrt(2))),R_pos randic_n sqen_1,no,yes
+732560,open,λ2 ≤ log((sqrt(rank(L)) ^ Randić)),R_pos l1_sqrtD mined_15 n_ge_2 randic_n sqen_1,no,yes
+733339,open,λ2 ≤ sqrt(((rank(A) + Randić) ^ 2)),R_pos deg_range randic_n rank_range sqen_1,no,no
+733435,open,λ2 ≤ sqrt(((Randić ^ rank(A)) ^ 2)),R_pos rank_range sqen_1,no,yes
+733437,open,λ2 ≤ sqrt(((Randić ^ Randić) - 1)),R_pos l1_sqrtD mined_15 powers_l2 randic_n sqen_1,no,yes
+733441,open,λ2 ≤ sqrt(((Randić ^ Randić) / 2)),R_pos l1_sqrtD mined_15 sqen_1,no,yes
+733451,open,λ2 ≤ sqrt(((Randić + sqrt(2)) ^ 2)),R_pos deg_range randic_n sqen_1,no,no
+733483,open,λ2 ≤ sqrt(((Randić ^ sqrt(2)) ^ 2)),R_pos sqen_1,no,yes
+733507,open,λ2 ≤ sqrt(((log(1) - Randić) ^ 2)),R_pos dia_n l2_sign randic_n sqen_1,no,yes
+736115,open,λ2 ≤ sqrt(sqrt((Randić ^ (2 + 2)))),sqen_1,no,no
+736624,open,λ2 ≤ log(sqrt((rank(L) ^ Randić))),R_pos l1_sqrtD mined_15 n_ge_2 randic_n sqen_1,no,yes
+737315,open,λ2 ≤ sqrt(sqrt(((Randić ^ 2) ^ 2))),sqen_1,no,no
+767410,open,λ2 ≤ (rad + Randić),rad_dia_pos sqen_1,no,no
+767412,open,λ2 ≤ (rad * Randić),R_sqrt8m rad1_char rad_dia_pos sqen_1,no,no
+767427,open,λ2 ≤ (diam + Randić),rad_dia_pos sqen_1,no,no
+767439,open,λ2 ≤ (Randić ^ rad),R_pos rad_dia_pos sqen_1,no,yes
+767442,open,λ2 ≤ (Randić ^ diam),R_pos l2_sign sqen_1,no,yes
+806935,open,λ2 ≤ (Randić + sqrt(rad)),rad_dia_pos sqen_1,no,no
+806937,open,λ2 ≤ (Randić * sqrt(rad)),R_pos rad_dia_pos sqen_1,no,no
+806939,open,λ2 ≤ (Randić ^ sqrt(rad)),R_pos rad_dia_pos sqen_1,no,yes
+806940,open,λ2 ≤ (Randić + log(rad)),rad_dia_pos sqen_1,no,yes
+806945,open,λ2 ≤ (Randić + sqrt(diam)),rad_dia_pos sqen_1,no,no
+806947,open,λ2 ≤ (Randić * sqrt(diam)),R_pos l2_sign rad_dia_pos sqen_1,no,no
+806949,open,λ2 ≤ (Randić ^ sqrt(diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+806950,open,λ2 ≤ (Randić + log(diam)),rad_dia_pos sqen_1,no,yes
+807078,open,λ2 ≤ (sqrt(diam) ^ Randić),l2_sign rad_dia_pos sqen_1,no,yes
+807102,open,λ2 ≤ (sqrt(Randić) ^ diam),R_pos l1_sqrtD l2_sign mined_15 sqen_1,no,yes
+807407,open,λ2 ≤ sqrt((Randić ^ diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+1051094,open,λ2 ≤ (1 + (rad + Randić)),rad_dia_pos sqen_1,no,no
+1051100,open,λ2 ≤ (1 + (rad * Randić)),R_pos rad1_char rad_dia_pos sqen_1,no,no
+1051145,open,λ2 ≤ (1 + (diam + Randić)),rad_dia_pos sqen_1,no,no
+1051181,open,λ2 ≤ (1 + (Randić ^ rad)),R_pos rad_dia_pos sqen_1,no,yes
+1051190,open,λ2 ≤ (1 + (Randić ^ diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+1051706,open,λ2 ≤ (2 + (rad + Randić)),rad_dia_pos sqen_1,no,no
+1051716,open,λ2 ≤ (2 + (rad * Randić)),R_pos rad1_char rad_dia_pos sqen_1,no,no
+1051791,open,λ2 ≤ (2 + (diam + Randić)),rad_dia_pos sqen_1,no,no
+1051851,open,λ2 ≤ (2 + (Randić ^ rad)),R_pos rad_dia_pos sqen_1,no,yes
+1051866,open,λ2 ≤ (2 + (Randić ^ diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+1052538,open,λ2 ≤ (rad + (1 + Randić)),rad_dia_pos sqen_1,no,no
+1052540,open,λ2 ≤ (rad * (1 + Randić)),R_pos rad1_char rad_dia_pos sqen_1,no,no
+1052544,open,λ2 ≤ (rad - (1 - Randić)),rad_dia_pos sqen_1,no,no
+1052551,open,λ2 ≤ (rad / (1 / Randić)),R_pos R_sqrt8m complete_char l2_sign m_bounds mined_19 rad1_char rad_dia_pos rad_n sqen_1,no,no
+1052641,open,λ2 ≤ (rad + (2 + Randić)),rad_dia_pos sqen_1,no,no
+1052643,open,λ2 ≤ (rad * (2 + Randić)),R_pos rad1_char rad_dia_pos sqen_1,no,no
+1052647,open,λ2 ≤ (rad - (2 - Randić)),rad_dia_pos sqen_1,no,no
+1052753,open,λ2 ≤ (rad + (Randić - 1)),rad_dia_pos sqen_1,no,no
+1052755,open,λ2 ≤ (rad * (Randić - 1)),R_pos l2_sign rad1_char rad_dia rad_dia_pos sqen_1,no,no
+1052758,open,λ2 ≤ (rad + (Randić - 2)),rad_dia_pos sqen_1,no,no
+1052991,open,λ2 ≤ (diam + (1 + Randić)),rad_dia_pos sqen_1,no,no
+1052997,open,λ2 ≤ (diam - (1 - Randić)),rad_dia_pos sqen_1,no,no
+1053094,open,λ2 ≤ (diam + (2 + Randić)),rad_dia_pos sqen_1,no,no
+1053100,open,λ2 ≤ (diam - (2 - Randić)),rad_dia_pos sqen_1,no,no
+1053112,open,λ2 ≤ (diam / (2 / Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,no
+1053206,open,λ2 ≤ (diam + (Randić - 1)),rad_dia_pos sqen_1,no,no
+1053208,open,λ2 ≤ (diam * (Randić - 1)),R_pos dia_n l2_sign rad_dia_pos randic_n sqen_1,no,no
+1053210,open,λ2 ≤ (diam ^ (Randić - 1)),l2_sign rad_dia_pos sqen_1,no,yes
+1053211,open,λ2 ≤ (diam + (Randić - 2)),rad_dia_pos sqen_1,no,no
+1053218,open,λ2 ≤ (diam * (Randić / 2)),l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,no
+1053220,open,λ2 ≤ (diam ^ (Randić / 2)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+1053399,open,λ2 ≤ (Randić + (1 + rad)),rad_dia_pos sqen_1,no,no
+1053403,open,λ2 ≤ (Randić ^ (1 + rad)),R_pos rad_dia_pos sqen_1,no,yes
+1053405,open,λ2 ≤ (Randić - (1 - rad)),rad_dia_pos sqen_1,no,no
+1053409,open,λ2 ≤ (Randić + (1 / rad)),rad_dia_pos sqen_1,no,no
+1053410,open,λ2 ≤ (Randić - (1 / rad)),rad_dia_pos sqen_1,no,no
+1053412,open,λ2 ≤ (Randić / (1 / rad)),R_pos complete_char dia_n l2_sign m_bounds m_pos mined_15 rad1_char rad_dia rad_dia_pos randic_n sqen_1,no,no
+1053414,open,λ2 ≤ (Randić + (1 + diam)),rad_dia_pos sqen_1,no,no
+1053418,open,λ2 ≤ (Randić ^ (1 + diam)),R_pos rad_dia_pos sqen_1,no,yes
+1053420,open,λ2 ≤ (Randić - (1 - diam)),rad_dia_pos sqen_1,no,no
+1053424,open,λ2 ≤ (Randić + (1 / diam)),rad_dia_pos sqen_1,no,no
+1053425,open,λ2 ≤ (Randić - (1 / diam)),l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,no
+1053429,open,λ2 ≤ (Randić + (2 + rad)),rad_dia_pos sqen_1,no,no
+1053435,open,λ2 ≤ (Randić - (2 - rad)),rad_dia_pos sqen_1,no,no
+1053439,open,λ2 ≤ (Randić + (2 * rad)),rad_dia_pos sqen_1,no,no
+1053443,open,λ2 ≤ (Randić ^ (2 * rad)),R_pos rad_dia_pos sqen_1,no,yes
+1053444,open,λ2 ≤ (Randić + (2 / rad)),rad_dia_pos sqen_1,no,no
+1053449,open,λ2 ≤ (Randić + (2 ^ rad)),sqen_1,no,yes
+1053451,open,λ2 ≤ (Randić * (2 ^ rad)),R_pos rad1_char rad_dia_pos sqen_1,no,yes
+1053454,open,λ2 ≤ (Randić + (2 + diam)),rad_dia_pos sqen_1,no,no
+1053460,open,λ2 ≤ (Randić - (2 - diam)),rad_dia_pos sqen_1,no,no
+1053464,open,λ2 ≤ (Randić + (2 * diam)),rad_dia_pos sqen_1,no,no
+1053468,open,λ2 ≤ (Randić ^ (2 * diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+1053469,open,λ2 ≤ (Randić + (2 / diam)),rad_dia_pos sqen_1,no,no
+1053470,open,λ2 ≤ (Randić - (2 / diam)),l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,no
+1053472,open,λ2 ≤ (Randić / (2 / diam)),R_pos l2_sign rad_dia_pos sqen_1,no,no
+1053474,open,λ2 ≤ (Randić + (2 ^ diam)),sqen_1,no,yes
+1053476,open,λ2 ≤ (Randić * (2 ^ diam)),R_pos l2_sign sqen_1,no,yes
+1053479,open,λ2 ≤ (Randić + (rad - 1)),rad_dia_pos sqen_1,no,no
+1053484,open,λ2 ≤ (Randić + (rad - 2)),rad_dia_pos sqen_1,no,no
+1053489,open,λ2 ≤ (Randić + (rad / 2)),rad_dia_pos sqen_1,no,no
+1053494,open,λ2 ≤ (Randić + (rad ^ 2)),sqen_1,no,no
+1053496,open,λ2 ≤ (Randić * (rad ^ 2)),R_sqrt8m rad1_char rad_dia_pos sqen_1,no,no
+1053499,open,λ2 ≤ (Randić + (diam - 1)),rad_dia_pos sqen_1,no,no
+1053501,open,λ2 ≤ (Randić * (diam - 1)),l2_sign rad_dia_pos sqen_1,no,no
+1053503,open,λ2 ≤ (Randić ^ (diam - 1)),R_pos l2_sign sqen_1,no,yes
+1053504,open,λ2 ≤ (Randić + (diam - 2)),rad_dia_pos sqen_1,no,no
+1053509,open,λ2 ≤ (Randić + (diam / 2)),rad_dia_pos sqen_1,no,no
+1053511,open,λ2 ≤ (Randić * (diam / 2)),R_pos l2_sign rad_dia_pos sqen_1,no,no
+1053513,open,λ2 ≤ (Randić ^ (diam / 2)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+1053514,open,λ2 ≤ (Randić + (diam ^ 2)),sqen_1,no,no
+1053519,open,λ2 ≤ (Randić + sqrt(sqrt(rad))),rad_dia_pos sqen_1,no,no
+1053521,open,λ2 ≤ (Randić * sqrt(sqrt(rad))),R_pos rad_dia_pos sqen_1,no,no
+1053523,open,λ2 ≤ (Randić ^ sqrt(sqrt(rad))),R_pos rad_dia_pos sqen_1,no,yes
+1053524,open,λ2 ≤ (Randić + log(sqrt(rad))),rad_dia_pos sqen_1,no,yes
+1053529,open,λ2 ≤ (Randić + sqrt(log(rad))),rad_dia_pos sqen_1,no,yes
+1053539,open,λ2 ≤ (Randić + sqrt(sqrt(diam))),rad_dia_pos sqen_1,no,no
+1053541,open,λ2 ≤ (Randić * sqrt(sqrt(diam))),R_pos l2_sign rad_dia_pos sqen_1,no,no
+1053544,open,λ2 ≤ (Randić + log(sqrt(diam))),rad_dia_pos sqen_1,no,yes
+1053549,open,λ2 ≤ (Randić + sqrt(log(diam))),rad_dia_pos sqen_1,no,yes
+1054349,open,λ2 ≤ ((1 + Randić) ^ rad),R_pos rad_dia_pos sqen_1,no,yes
+1054565,open,λ2 ≤ ((2 + Randić) ^ rad),R_pos rad_dia_pos sqen_1,no,yes
+1054568,open,λ2 ≤ ((2 + Randić) ^ diam),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+1054577,open,λ2 ≤ ((2 * Randić) ^ rad),R_pos rad_dia_pos sqen_1,no,yes
+1055281,open,λ2 ≤ ((rad + Randić) - 1),rad_dia_pos sqen_1,no,no
+1055282,open,λ2 ≤ ((rad + Randić) - 2),rad_dia_pos sqen_1,no,no
+1055289,open,λ2 ≤ ((rad * Randić) - 1),R_sqrt8m m_bounds rad1_char rad_dia_pos rad_n sqen_1,no,no
+1055349,open,λ2 ≤ ((diam + Randić) - 1),rad_dia_pos sqen_1,no,no
+1055350,open,λ2 ≤ ((diam + Randić) - 2),rad_dia_pos sqen_1,no,no
+1055359,open,λ2 ≤ ((diam * Randić) / 2),R_pos l2_sign rad_dia_pos sqen_1,no,no
+1055367,open,λ2 ≤ ((diam ^ Randić) / 2),l2_sign rad_dia_pos sqen_1,no,yes
+1055397,open,λ2 ≤ ((Randić ^ rad) - 1),R_pos l1_sqrtD mined_15 rad_dia_pos sqen_1,no,yes
+1055409,open,λ2 ≤ ((Randić ^ diam) - 1),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+1453485,open,rad ≤ (rank(A) + (Randić - λ2)),rad_dia rank_dia sqen_1,no,no
+1454673,open,rad ≤ (rank(A) - (λ2 - Randić)),rad_dia rank_dia sqen_1,no,no
+1464358,open,rad ≤ (rad + (Randić - λ2)),sqen_1,no,no
+1464360,open,rad ≤ (rad * (Randić - λ2)),rad_dia_pos sqen_1,no,no
+1464362,open,rad ≤ (rad ^ (Randić - λ2)),rad1_char rad_dia_pos sqen_1,no,yes
+1465319,open,rad ≤ (rad - (λ2 - Randić)),sqen_1,no,no
+1474756,open,rad ≤ (diam + (Randić - λ2)),rad_dia sqen_1,no,no
+1474758,open,rad ≤ (diam * (Randić - λ2)),R_pos l2_sign rad_dia rad_dia_pos sqen_1,no,no
+1474760,open,rad ≤ (diam ^ (Randić - λ2)),l2_sign rad_dia rad_dia_pos sqen_1,no,yes
+1475944,open,rad ≤ (diam - (λ2 - Randić)),rad_dia sqen_1,no,no
+1485635,open,rad ≤ (Randić + (rank(A) - λ2)),rad_dia rank_dia sqen_1,no,no
+1486046,open,rad ≤ (Randić + (rad - λ2)),sqen_1,no,no
+1486456,open,rad ≤ (Randić + (diam - λ2)),rad_dia sqen_1,no,no
+1488009,open,rad ≤ (Randić - (λ2 - rank(A))),rad_dia rank_dia sqen_1,no,no
+1488024,open,rad ≤ (Randić - (λ2 - rad)),sqen_1,no,no
+1488039,open,rad ≤ (Randić - (λ2 - diam)),rad_dia sqen_1,no,no
+1570841,open,rad ≤ ((rank(A) + Randić) - λ2),rad_dia rank_dia sqen_1,no,no
+1571750,open,rad ≤ ((rad + Randić) - λ2),sqen_1,no,no
+1571848,open,rad ≤ ((rad * Randić) - λ2),R_pos n_ge_2 rad_dia_pos rad_n randic_n sqen_1,no,no
+1572473,open,rad ≤ ((diam + Randić) - λ2),rad_dia sqen_1,no,no
+1901683,open,diam ≤ (rank(A) + (Randić - λ2)),rank_dia sqen_1,no,no
+1901685,open,diam ≤ (rank(A) * (Randić - λ2)),mined_2 rank_dia rank_range sqen_1,no,no
+1902871,open,diam ≤ (rank(A) - (λ2 - Randić)),rank_dia sqen_1,no,no
+1924666,open,diam ≤ (diam + (Randić - λ2)),sqen_1,no,no
+1924668,open,diam ≤ (diam * (Randić - λ2)),rad_dia_pos sqen_1,no,no
+1924670,open,diam ≤ (diam ^ (Randić - λ2)),rad_dia_pos sqen_1,no,yes
+1925627,open,diam ≤ (diam - (λ2 - Randić)),sqen_1,no,no
+1933833,open,diam ≤ (Randić + (rank(A) - λ2)),rank_dia sqen_1,no,no
+1934654,open,diam ≤ (Randić + (diam - λ2)),sqen_1,no,no
+1936207,open,diam ≤ (Randić - (λ2 - rank(A))),rank_dia sqen_1,no,no
+1936237,open,diam ≤ (Randić - (λ2 - diam)),sqen_1,no,no
+2019039,open,diam ≤ ((rank(A) + Randić) - λ2),rank_dia sqen_1,no,no
+2020781,open,diam ≤ ((diam + Randić) - λ2),sqen_1,no,no
+2386573,open,Randić ≤ ((diam * Randić) - λ2),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2387246,open,Randić ≤ ((Randić ^ diam) - λ2),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2619451,open,λ2 ≤ (1 + (Randić + sqrt(rad))),rad_dia_pos sqen_1,no,no
+2619457,open,λ2 ≤ (1 + (Randić * sqrt(rad))),R_pos rad1_char rad_dia_pos sqen_1,no,no
+2619463,open,λ2 ≤ (1 + (Randić ^ sqrt(rad))),R_pos rad_dia_pos sqen_1,no,yes
+2619466,open,λ2 ≤ (1 + (Randić + log(rad))),rad_dia_pos sqen_1,no,yes
+2619481,open,λ2 ≤ (1 + (Randić + sqrt(diam))),rad_dia_pos sqen_1,no,no
+2619493,open,λ2 ≤ (1 + (Randić ^ sqrt(diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2619496,open,λ2 ≤ (1 + (Randić + log(diam))),rad_dia_pos sqen_1,no,yes
+2619880,open,λ2 ≤ (1 + (sqrt(diam) ^ Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2619952,open,λ2 ≤ (1 + (sqrt(Randić) ^ diam)),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2620801,open,λ2 ≤ (1 + sqrt((diam ^ Randić))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2620867,open,λ2 ≤ (1 + sqrt((Randić ^ diam))),R_pos l2_sign sqen_1,no,yes
+2623083,open,λ2 ≤ (2 ^ (rad + sqrt(Randić))),R_pos rad_dia_pos sqen_1,no,yes
+2623503,open,λ2 ≤ (2 ^ (diam * sqrt(Randić))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2623528,open,λ2 ≤ (2 ^ (diam * log(Randić))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2623589,open,λ2 ≤ (2 + (Randić + sqrt(rad))),rad_dia_pos sqen_1,no,no
+2623599,open,λ2 ≤ (2 + (Randić * sqrt(rad))),R_pos rad_dia_pos sqen_1,no,no
+2623601,open,λ2 ≤ (2 * (Randić * sqrt(rad))),R_pos complete_char l1_deg m_bounds mined_17 mined_9 mu2_deg powers_l2 rad_dia_pos randic_n sqen_hong2,no,no
+2623609,open,λ2 ≤ (2 + (Randić ^ sqrt(rad))),R_pos rad_dia_pos sqen_1,no,yes
+2623614,open,λ2 ≤ (2 + (Randić + log(rad))),rad_dia_pos sqen_1,no,yes
+2623639,open,λ2 ≤ (2 + (Randić + sqrt(diam))),rad_dia_pos sqen_1,no,no
+2623643,open,λ2 ≤ (2 ^ (Randić + sqrt(diam))),R_pos rad_dia_pos sqen_1,no,yes
+2623659,open,λ2 ≤ (2 + (Randić ^ sqrt(diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2623664,open,λ2 ≤ (2 + (Randić + log(diam))),rad_dia_pos sqen_1,no,yes
+2624304,open,λ2 ≤ (2 + (sqrt(diam) ^ Randić)),l2_sign rad_dia_pos sqen_1,no,yes
+2624424,open,λ2 ≤ (2 + (sqrt(Randić) ^ diam)),R_pos l1_sqrtD l2_sign mined_15 sqen_1,no,yes
+2625841,open,λ2 ≤ (2 * sqrt((diam ^ Randić))),l2_sign rad_dia_pos sqen_1,no,yes
+2625846,open,λ2 ≤ (2 * log((diam ^ Randić))),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2625949,open,λ2 ≤ (2 + sqrt((Randić ^ diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2625958,open,λ2 ≤ (2 ^ log((Randić ^ diam))),R_pos l2_sign sqen_1,no,yes
+2627282,open,λ2 ≤ (rank(A) + (rad + Randić)),rad_dia_pos rank_range sqen_1,no,no
+2627288,open,λ2 ≤ (rank(A) - (rad - Randić)),rad_dia rank_dia sqen_1,no,no
+2627292,open,λ2 ≤ (rank(A) + (rad * Randić)),R_pos mined_2 rad_dia_pos sqen_1,no,no
+2627300,open,λ2 ≤ (rank(A) / (rad / Randić)),R_pos complete_char l1_deg l2_sign m_bounds mined_2 mined_5 rad1_char rad_dia_pos randic_n rank_l1 rank_range rk_l1_R sqen_1,no,no
+2627367,open,λ2 ≤ (rank(A) + (diam + Randić)),rad_dia_pos rank_range sqen_1,no,no
+2627373,open,λ2 ≤ (rank(A) - (diam - Randić)),rank_dia sqen_1,no,no
+2627385,open,λ2 ≤ (rank(A) / (diam / Randić)),R_pos rad_dia_pos rank_dia sqen_1,no,no
+2627417,open,λ2 ≤ (rank(A) + (Randić - rad)),rad_dia rank_dia sqen_1,no,no
+2627424,open,λ2 ≤ (rank(A) * (Randić / rad)),R_pos mined_5 rad1_char rad_dia_pos rank_range sqen_1,no,no
+2627427,open,λ2 ≤ (rank(A) + (Randić ^ rad)),R_pos rad_dia_pos rank_range sqen_1,no,yes
+2627429,open,λ2 ≤ (rank(A) * (Randić ^ rad)),R_pos rad_dia_pos rank_range sqen_1,no,yes
+2627432,open,λ2 ≤ (rank(A) + (Randić - diam)),rank_dia sqen_1,no,no
+2627439,open,λ2 ≤ (rank(A) * (Randić / diam)),R_pos rad_dia_pos rank_dia sqen_1,no,no
+2627442,open,λ2 ≤ (rank(A) + (Randić ^ diam)),R_pos l2_sign rad_dia_pos rank_range sqen_1,no,yes
+2627444,open,λ2 ≤ (rank(A) * (Randić ^ diam)),R_pos l2_sign rank_range sqen_1,no,yes
+2628475,open,λ2 ≤ (rad + (rank(A) + Randić)),rad_dia_pos rank_range sqen_1,no,no
+2628477,open,λ2 ≤ (rad * (rank(A) + Randić)),R_pos rad1_char rad_dia_pos rank_range sqen_1,no,no
+2628570,open,λ2 ≤ (rad + (rad + Randić)),rad_dia_pos sqen_1,no,no
+2628572,open,λ2 ≤ (rad * (rad + Randić)),R_pos rad1_char rad_dia_pos sqen_1,no,no
+2628576,open,λ2 ≤ (rad - (rad - Randić)),sqen_1,no,no
+2628580,open,λ2 ≤ (rad + (rad * Randić)),R_pos rad1_char rad_dia_pos sqen_1,no,no
+2628582,open,λ2 ≤ (rad * (rad * Randić)),R_pos rad1_char rad_dia_pos sqen_1,no,no
+2628588,open,λ2 ≤ (rad / (rad / Randić)),R_pos rad1_char rad_dia_pos sqen_1,no,no
+2628655,open,λ2 ≤ (rad + (diam + Randić)),rad_dia_pos sqen_1,no,no
+2628657,open,λ2 ≤ (rad * (diam + Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2628715,open,λ2 ≤ (rad + (Randić ^ rank(A))),R_pos rad_dia_pos rank_range sqen_1,no,yes
+2628717,open,λ2 ≤ (rad * (Randić ^ rank(A))),R_pos rad1_char rad_dia_pos rank_range sqen_1,no,yes
+2628720,open,λ2 ≤ (rad + (Randić - rad)),sqen_1,no,no
+2628727,open,λ2 ≤ (rad * (Randić / rad)),rad_dia_pos sqen_1,no,no
+2628730,open,λ2 ≤ (rad + (Randić ^ rad)),R_pos rad_dia_pos sqen_1,no,yes
+2628732,open,λ2 ≤ (rad * (Randić ^ rad)),R_pos rad1_char rad_dia_pos sqen_1,no,yes
+2628745,open,λ2 ≤ (rad + (Randić ^ diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2628747,open,λ2 ≤ (rad * (Randić ^ diam)),R_pos l2_sign rad1_char rad_dia_pos sqen_1,no,yes
+2628755,open,λ2 ≤ (rad + (Randić + sqrt(2))),rad_dia_pos sqen_1,no,no
+2628757,open,λ2 ≤ (rad * (Randić + sqrt(2))),R_pos rad1_char rad_dia_pos sqen_1,no,no
+2628760,open,λ2 ≤ (rad + (Randić - sqrt(2))),rad_dia_pos sqen_1,no,no
+2628765,open,λ2 ≤ (rad + (Randić * sqrt(2))),R_pos rad_dia_pos sqen_1,no,no
+2628775,open,λ2 ≤ (rad + (Randić ^ sqrt(2))),R_pos rad_dia_pos sqen_1,no,yes
+2628777,open,λ2 ≤ (rad * (Randić ^ sqrt(2))),R_pos rad1_char rad_dia_pos sqen_1,no,yes
+2628811,open,λ2 ≤ (rad - (log(1) - Randić)),rad_dia_pos sqen_1,no,yes
+2628871,open,λ2 ≤ (rad - (sqrt(2) - Randić)),rad_dia_pos sqen_1,no,no
+2628880,open,λ2 ≤ (rad + (sqrt(2) ^ Randić)),R_pos rad_dia_pos sqen_1,no,yes
+2628882,open,λ2 ≤ (rad * (sqrt(2) ^ Randić)),R_pos rad_dia_pos sqen_1,no,yes
+2629623,open,λ2 ≤ (rad + sqrt((Randić ^ 2))),R_pos m_bounds mined_17 rad_dia_pos randic_n sqen_1,no,no
+2629625,open,λ2 ≤ (rad * sqrt((Randić ^ 2))),R_pos l2_sign rad_dia rad_dia_pos sqen_1,no,no
+2630387,open,λ2 ≤ (diam ^ (2 + sqrt(Randić))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2630407,open,λ2 ≤ (diam ^ (2 ^ sqrt(Randić))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2630422,open,λ2 ≤ (diam ^ (2 * log(Randić))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2630528,open,λ2 ≤ (diam + (rank(A) + Randić)),rad_dia_pos rank_range sqen_1,no,no
+2630623,open,λ2 ≤ (diam + (rad + Randić)),rad_dia_pos sqen_1,no,no
+2630629,open,λ2 ≤ (diam - (rad - Randić)),rad_dia sqen_1,no,no
+2630633,open,λ2 ≤ (diam + (rad * Randić)),R_pos l2_sign rad1_char rad_dia_pos sqen_1,no,no
+2630641,open,λ2 ≤ (diam / (rad / Randić)),R_pos l2_sign rad1_char rad_dia rad_dia_pos sqen_1,no,no
+2630708,open,λ2 ≤ (diam + (diam + Randić)),rad_dia_pos sqen_1,no,no
+2630714,open,λ2 ≤ (diam - (diam - Randić)),sqen_1,no,no
+2630726,open,λ2 ≤ (diam / (diam / Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2630768,open,λ2 ≤ (diam + (Randić ^ rank(A))),R_pos rad_dia_pos rank_range sqen_1,no,yes
+2630773,open,λ2 ≤ (diam + (Randić - rad)),rad_dia sqen_1,no,no
+2630780,open,λ2 ≤ (diam * (Randić / rad)),R_pos complete_char l1_sqrtD l2_sign mined_15 mu2_deg rad1_char rad_dia rad_dia_pos randic_n sqen_1,no,no
+2630783,open,λ2 ≤ (diam + (Randić ^ rad)),R_pos rad_dia_pos sqen_1,no,yes
+2630785,open,λ2 ≤ (diam * (Randić ^ rad)),R_pos l2_sign rad1_char rad_dia rad_dia_pos sqen_1,no,yes
+2630788,open,λ2 ≤ (diam + (Randić - diam)),sqen_1,no,no
+2630795,open,λ2 ≤ (diam * (Randić / diam)),rad_dia_pos sqen_1,no,no
+2630798,open,λ2 ≤ (diam + (Randić ^ diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2630800,open,λ2 ≤ (diam * (Randić ^ diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2630808,open,λ2 ≤ (diam + (Randić + sqrt(2))),rad_dia_pos sqen_1,no,no
+2630813,open,λ2 ≤ (diam + (Randić - sqrt(2))),rad_dia_pos sqen_1,no,no
+2630818,open,λ2 ≤ (diam + (Randić * sqrt(2))),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2630825,open,λ2 ≤ (diam * (Randić / sqrt(2))),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2630828,open,λ2 ≤ (diam + (Randić ^ sqrt(2))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2630830,open,λ2 ≤ (diam * (Randić ^ sqrt(2))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2630864,open,λ2 ≤ (diam - (log(1) - Randić)),rad_dia_pos sqen_1,no,yes
+2630924,open,λ2 ≤ (diam - (sqrt(2) - Randić)),rad_dia_pos sqen_1,no,no
+2630931,open,λ2 ≤ (diam / (sqrt(2) / Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2630933,open,λ2 ≤ (diam + (sqrt(2) ^ Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2631475,open,λ2 ≤ (diam ^ sqrt((2 * Randić))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2631493,open,λ2 ≤ (diam * sqrt((2 ^ Randić))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2631498,open,λ2 ≤ (diam * log((2 ^ Randić))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2631676,open,λ2 ≤ (diam + sqrt((Randić ^ 2))),l2_sign m_bounds mined_17 powers_l2 rad_dia_pos sqen_1,no,no
+2631983,open,λ2 ≤ (Randić + (1 + sqrt(rad))),rad_dia_pos sqen_1,no,no
+2631985,open,λ2 ≤ (Randić * (1 + sqrt(rad))),R_pos rad_dia_pos sqen_1,no,no
+2631987,open,λ2 ≤ (Randić ^ (1 + sqrt(rad))),R_pos rad_dia_pos sqen_1,no,yes
+2631989,open,λ2 ≤ (Randić - (1 - sqrt(rad))),rad_dia_pos sqen_1,no,no
+2631993,open,λ2 ≤ (Randić + (1 / sqrt(rad))),rad_dia_pos sqen_1,no,no
+2631994,open,λ2 ≤ (Randić - (1 / sqrt(rad))),rad_dia_pos sqen_1,no,no
+2631996,open,λ2 ≤ (Randić / (1 / sqrt(rad))),R_pos l2_sign mined_15 n_ge_2 rad_dia_pos sqen_1,no,no
+2631998,open,λ2 ≤ (Randić + (1 + log(rad))),rad_dia_pos sqen_1,no,yes
+2632000,open,λ2 ≤ (Randić * (1 + log(rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632002,open,λ2 ≤ (Randić ^ (1 + log(rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632004,open,λ2 ≤ (Randić - (1 - log(rad))),rad_dia_pos sqen_1,no,yes
+2632013,open,λ2 ≤ (Randić + (1 + sqrt(diam))),rad_dia_pos sqen_1,no,no
+2632017,open,λ2 ≤ (Randić ^ (1 + sqrt(diam))),R_pos rad_dia_pos sqen_1,no,yes
+2632019,open,λ2 ≤ (Randić - (1 - sqrt(diam))),rad_dia_pos sqen_1,no,no
+2632023,open,λ2 ≤ (Randić + (1 / sqrt(diam))),rad_dia_pos sqen_1,no,no
+2632024,open,λ2 ≤ (Randić - (1 / sqrt(diam))),l2_sign mined_15 n_ge_2 rad_dia_pos sqen_1,no,no
+2632026,open,λ2 ≤ (Randić / (1 / sqrt(diam))),R_pos complete_char l2_sign m_bounds m_pos rad_dia_pos randic_n sqen_1,no,no
+2632028,open,λ2 ≤ (Randić + (1 + log(diam))),rad_dia_pos sqen_1,no,yes
+2632030,open,λ2 ≤ (Randić * (1 + log(diam))),R_pos rad_dia_pos sqen_1,no,yes
+2632032,open,λ2 ≤ (Randić ^ (1 + log(diam))),R_pos rad_dia_pos sqen_1,no,yes
+2632034,open,λ2 ≤ (Randić - (1 - log(diam))),rad_dia_pos sqen_1,no,yes
+2632043,open,λ2 ≤ (Randić + (2 + sqrt(rad))),rad_dia_pos sqen_1,no,no
+2632049,open,λ2 ≤ (Randić - (2 - sqrt(rad))),rad_dia_pos sqen_1,no,no
+2632053,open,λ2 ≤ (Randić + (2 * sqrt(rad))),rad_dia_pos sqen_1,no,no
+2632057,open,λ2 ≤ (Randić ^ (2 * sqrt(rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632058,open,λ2 ≤ (Randić + (2 / sqrt(rad))),rad_dia_pos sqen_1,no,no
+2632063,open,λ2 ≤ (Randić + (2 ^ sqrt(rad))),rad_dia_pos sqen_1,no,yes
+2632065,open,λ2 ≤ (Randić * (2 ^ sqrt(rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632067,open,λ2 ≤ (Randić ^ (2 ^ sqrt(rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632068,open,λ2 ≤ (Randić + (2 + log(rad))),rad_dia_pos sqen_1,no,yes
+2632078,open,λ2 ≤ (Randić + (2 * log(rad))),rad_dia_pos sqen_1,no,yes
+2632088,open,λ2 ≤ (Randić + (2 ^ log(rad))),rad_dia_pos sqen_1,no,yes
+2632090,open,λ2 ≤ (Randić * (2 ^ log(rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632092,open,λ2 ≤ (Randić ^ (2 ^ log(rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632093,open,λ2 ≤ (Randić + (2 + sqrt(diam))),rad_dia_pos sqen_1,no,no
+2632099,open,λ2 ≤ (Randić - (2 - sqrt(diam))),rad_dia_pos sqen_1,no,no
+2632103,open,λ2 ≤ (Randić + (2 * sqrt(diam))),rad_dia_pos sqen_1,no,no
+2632107,open,λ2 ≤ (Randić ^ (2 * sqrt(diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632108,open,λ2 ≤ (Randić + (2 / sqrt(diam))),rad_dia_pos sqen_1,no,no
+2632113,open,λ2 ≤ (Randić + (2 ^ sqrt(diam))),rad_dia_pos sqen_1,no,yes
+2632117,open,λ2 ≤ (Randić ^ (2 ^ sqrt(diam))),R_pos rad_dia_pos sqen_1,no,yes
+2632118,open,λ2 ≤ (Randić + (2 + log(diam))),rad_dia_pos sqen_1,no,yes
+2632128,open,λ2 ≤ (Randić + (2 * log(diam))),rad_dia_pos sqen_1,no,yes
+2632130,open,λ2 ≤ (Randić * (2 * log(diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632132,open,λ2 ≤ (Randić ^ (2 * log(diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632138,open,λ2 ≤ (Randić + (2 ^ log(diam))),rad_dia_pos sqen_1,no,yes
+2632140,open,λ2 ≤ (Randić * (2 ^ log(diam))),R_pos rad_dia_pos sqen_1,no,yes
+2632142,open,λ2 ≤ (Randić ^ (2 ^ log(diam))),R_pos rad_dia_pos sqen_1,no,yes
+2632143,open,λ2 ≤ (Randić + (rank(A) + rad)),rad_dia_pos rank_range sqen_1,no,no
+2632147,open,λ2 ≤ (Randić ^ (rank(A) + rad)),R_pos rad_dia_pos rank_range sqen_1,no,yes
+2632148,open,λ2 ≤ (Randić + (rank(A) - rad)),rad_dia rank_dia sqen_1,no,no
+2632153,open,λ2 ≤ (Randić + (rank(A) * rad)),rad_dia_pos rank_range sqen_1,no,no
+2632158,open,λ2 ≤ (Randić + (rank(A) / rad)),rad1_char rad_dia_pos rank_range sqen_1,no,no
+2632160,open,λ2 ≤ (Randić * (rank(A) / rad)),R_pos complete_char l2_sign m_bounds mined_17 mined_2 mined_5 rad1_char rad_dia_pos rank_range rk_m_R sqen_1,no,no
+2632163,open,λ2 ≤ (Randić + (rank(A) ^ rad)),rank_range sqen_1,no,yes
+2632165,open,λ2 ≤ (Randić * (rank(A) ^ rad)),R_pos rad_dia_pos rank_range sqen_1,no,yes
+2632168,open,λ2 ≤ (Randić + (rank(A) + diam)),rad_dia_pos rank_range sqen_1,no,no
+2632173,open,λ2 ≤ (Randić + (rank(A) - diam)),rank_dia sqen_1,no,no
+2632178,open,λ2 ≤ (Randić + (rank(A) * diam)),rad_dia_pos rank_range sqen_1,no,no
+2632183,open,λ2 ≤ (Randić + (rank(A) / diam)),rad_dia_pos rank_range sqen_1,no,no
+2632185,open,λ2 ≤ (Randić * (rank(A) / diam)),R_pos l2_sign rad_dia_pos rank_dia rank_range sqen_1,no,no
+2632187,open,λ2 ≤ (Randić ^ (rank(A) / diam)),R_pos l2_sign rad_dia_pos rank_dia sqen_1,no,yes
+2632188,open,λ2 ≤ (Randić + (rank(A) ^ diam)),rank_range sqen_1,no,yes
+2632190,open,λ2 ≤ (Randić * (rank(A) ^ diam)),R_pos rad_dia_pos rank_range sqen_1,no,yes
+2632194,open,λ2 ≤ (Randić - (rad - rank(A))),rad_dia rank_dia sqen_1,no,no
+2632198,open,λ2 ≤ (Randić + (rad / rank(A))),rad_dia_pos rank_range sqen_1,no,no
+2632199,open,λ2 ≤ (Randić - (rad / rank(A))),mined_2 rad_dia rank_dia rank_range sqen_1,no,no
+2632203,open,λ2 ≤ (Randić + (rad ^ rank(A))),rad_dia_pos sqen_1,no,yes
+2632205,open,λ2 ≤ (Randić * (rad ^ rank(A))),R_pos rad_dia_pos rank_range sqen_1,no,yes
+2632208,open,λ2 ≤ (Randić + (rad ^ rad)),rad_dia_pos sqen_1,no,yes
+2632210,open,λ2 ≤ (Randić * (rad ^ rad)),R_pos rad1_char rad_dia_pos sqen_1,no,yes
+2632213,open,λ2 ≤ (Randić + (rad + diam)),rad_dia_pos sqen_1,no,no
+2632217,open,λ2 ≤ (Randić ^ (rad + diam)),R_pos rad_dia_pos sqen_1,no,yes
+2632219,open,λ2 ≤ (Randić - (rad - diam)),rad_dia sqen_1,no,no
+2632223,open,λ2 ≤ (Randić + (rad * diam)),rad_dia_pos sqen_1,no,no
+2632228,open,λ2 ≤ (Randić + (rad / diam)),rad_dia_pos sqen_1,no,no
+2632229,open,λ2 ≤ (Randić - (rad / diam)),l1_sqrtD l2_sign mined_15 rad_dia rad_dia_pos sqen_1,no,no
+2632231,open,λ2 ≤ (Randić / (rad / diam)),R_pos dia_n l1_sqrtD l2_sign mined_15 rad1_char rad_dia rad_dia_pos randic_n sqen_1,no,no
+2632233,open,λ2 ≤ (Randić + (rad ^ diam)),rad_dia_pos sqen_1,no,yes
+2632235,open,λ2 ≤ (Randić * (rad ^ diam)),R_pos rad_dia_pos sqen_1,no,yes
+2632253,open,λ2 ≤ (Randić + (rad / Randić)),R_pos rad_dia_pos sqen_1,no,no
+2632258,open,λ2 ≤ (Randić + (rad ^ Randić)),rad_dia_pos sqen_1,no,yes
+2632260,open,λ2 ≤ (Randić * (rad ^ Randić)),R_pos rad_dia_pos sqen_1,no,yes
+2632263,open,λ2 ≤ (Randić + (rad + sqrt(2))),rad_dia_pos sqen_1,no,no
+2632268,open,λ2 ≤ (Randić + (rad - sqrt(2))),rad_dia_pos sqen_1,no,no
+2632273,open,λ2 ≤ (Randić + (rad * sqrt(2))),rad_dia_pos sqen_1,no,no
+2632278,open,λ2 ≤ (Randić + (rad / sqrt(2))),rad_dia_pos sqen_1,no,no
+2632283,open,λ2 ≤ (Randić + (rad ^ sqrt(2))),rad_dia_pos sqen_1,no,yes
+2632285,open,λ2 ≤ (Randić * (rad ^ sqrt(2))),R_pos rad1_char rad_dia_pos sqen_1,no,yes
+2632287,open,λ2 ≤ (Randić ^ (rad ^ sqrt(2))),R_pos rad1_char rad_dia_pos sqen_1,no,yes
+2632289,open,λ2 ≤ (Randić - (diam - rank(A))),rank_dia sqen_1,no,no
+2632293,open,λ2 ≤ (Randić + (diam / rank(A))),rad_dia_pos rank_range sqen_1,no,no
+2632294,open,λ2 ≤ (Randić - (diam / rank(A))),mined_2 rank_dia rank_range sqen_1,no,no
+2632296,open,λ2 ≤ (Randić / (diam / rank(A))),R_pos dia_n l2_sign mined_2 rad_dia_pos randic_n rank_dia rank_range sqen_1,no,no
+2632298,open,λ2 ≤ (Randić + (diam ^ rank(A))),rad_dia_pos sqen_1,no,yes
+2632300,open,λ2 ≤ (Randić * (diam ^ rank(A))),R_pos rad_dia_pos rank_range sqen_1,no,yes
+2632303,open,λ2 ≤ (Randić + (diam - rad)),rad_dia sqen_1,no,no
+2632308,open,λ2 ≤ (Randić + (diam / rad)),complete_char l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,no
+2632310,open,λ2 ≤ (Randić * (diam / rad)),R_pos complete_char l2_sign rad1_char rad_dia rad_dia_pos sqen_1,no,no
+2632312,open,λ2 ≤ (Randić ^ (diam / rad)),R_pos l2_sign rad_dia rad_dia_pos sqen_1,no,yes
+2632313,open,λ2 ≤ (Randić + (diam ^ rad)),rad_dia_pos sqen_1,no,yes
+2632318,open,λ2 ≤ (Randić + (diam ^ diam)),rad_dia_pos sqen_1,no,yes
+2632320,open,λ2 ≤ (Randić * (diam ^ diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632338,open,λ2 ≤ (Randić + (diam / Randić)),R_pos rad_dia_pos sqen_1,no,no
+2632348,open,λ2 ≤ (Randić + (diam + sqrt(2))),rad_dia_pos sqen_1,no,no
+2632353,open,λ2 ≤ (Randić + (diam - sqrt(2))),rad_dia_pos sqen_1,no,no
+2632358,open,λ2 ≤ (Randić + (diam * sqrt(2))),rad_dia_pos sqen_1,no,no
+2632362,open,λ2 ≤ (Randić ^ (diam * sqrt(2))),R_pos l2_sign sqen_1,no,yes
+2632363,open,λ2 ≤ (Randić + (diam / sqrt(2))),rad_dia_pos sqen_1,no,no
+2632365,open,λ2 ≤ (Randić * (diam / sqrt(2))),R_pos deg_range l2_sign mined_15 powers_l2 rad_dia_pos randic_n sqen_1,no,no
+2632367,open,λ2 ≤ (Randić ^ (diam / sqrt(2))),R_pos l2_sign sqen_1,no,yes
+2632368,open,λ2 ≤ (Randić + (diam ^ sqrt(2))),rad_dia_pos sqen_1,no,yes
+2632370,open,λ2 ≤ (Randić * (diam ^ sqrt(2))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632378,open,λ2 ≤ (Randić + (Randić / rad)),l1_sqrtD mined_15 rad_dia_pos sqen_1,no,no
+2632393,open,λ2 ≤ (Randić + (Randić / diam)),l1_sqrtD mined_15 rad_dia_pos sqen_1,no,no
+2632398,open,λ2 ≤ (Randić + (Randić ^ diam)),R_pos sqen_1,no,yes
+2632404,open,λ2 ≤ (Randić - (log(1) - rad)),rad_dia_pos sqen_1,no,yes
+2632408,open,λ2 ≤ (Randić + (log(1) ^ rad)),rad_dia_pos sqen_1,no,yes
+2632409,open,λ2 ≤ (Randić - (log(1) ^ rad)),rad_dia_pos sqen_1,no,yes
+2632414,open,λ2 ≤ (Randić - (log(1) - diam)),rad_dia_pos sqen_1,no,yes
+2632418,open,λ2 ≤ (Randić + (log(1) ^ diam)),rad_dia_pos sqen_1,no,yes
+2632419,open,λ2 ≤ (Randić - (log(1) ^ diam)),rad_dia_pos sqen_1,no,yes
+2632424,open,λ2 ≤ (Randić - (sqrt(2) - rad)),rad_dia_pos sqen_1,no,no
+2632428,open,λ2 ≤ (Randić + (sqrt(2) / rad)),rad_dia_pos sqen_1,no,no
+2632433,open,λ2 ≤ (Randić + (sqrt(2) ^ rad)),sqen_1,no,yes
+2632439,open,λ2 ≤ (Randić - (sqrt(2) - diam)),rad_dia_pos sqen_1,no,no
+2632443,open,λ2 ≤ (Randić + (sqrt(2) / diam)),rad_dia_pos sqen_1,no,no
+2632444,open,λ2 ≤ (Randić - (sqrt(2) / diam)),l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,no
+2632446,open,λ2 ≤ (Randić / (sqrt(2) / diam)),R_pos l1_deg l1_sqrtD l2_sign m_bounds mined_15 n_ge_2 rad_dia_pos randic_n sqen_1,no,no
+2632448,open,λ2 ≤ (Randić + (sqrt(2) ^ diam)),sqen_1,no,yes
+2632450,open,λ2 ≤ (Randić * (sqrt(2) ^ diam)),R_pos l2_sign sqen_1,no,yes
+2632453,open,λ2 ≤ (Randić + (sqrt(rad) - 1)),rad_dia_pos sqen_1,no,no
+2632458,open,λ2 ≤ (Randić + (sqrt(rad) - 2)),rad_dia_pos sqen_1,no,no
+2632463,open,λ2 ≤ (Randić + (sqrt(rad) / 2)),rad_dia_pos sqen_1,no,no
+2632468,open,λ2 ≤ (Randić + (log(rad) - 1)),rad_dia_pos sqen_1,no,yes
+2632478,open,λ2 ≤ (Randić + (log(rad) ^ 2)),rad_dia_pos sqen_1,no,yes
+2632483,open,λ2 ≤ (Randić + (sqrt(diam) - 1)),rad_dia_pos sqen_1,no,no
+2632488,open,λ2 ≤ (Randić + (sqrt(diam) - 2)),rad_dia_pos sqen_1,no,no
+2632493,open,λ2 ≤ (Randić + (sqrt(diam) / 2)),rad_dia_pos sqen_1,no,no
+2632498,open,λ2 ≤ (Randić + (log(diam) - 1)),rad_dia_pos sqen_1,no,yes
+2632508,open,λ2 ≤ (Randić + (log(diam) ^ 2)),rad_dia_pos sqen_1,no,yes
+2632513,open,λ2 ≤ (Randić + sqrt((1 + rad))),rad_dia_pos sqen_1,no,no
+2632515,open,λ2 ≤ (Randić * sqrt((1 + rad))),R_pos complete_char dia_n l2_sign m_bounds rad_dia_pos randic_n sqen_1,no,no
+2632517,open,λ2 ≤ (Randić ^ sqrt((1 + rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632518,open,λ2 ≤ (Randić + log((1 + rad))),rad_dia_pos sqen_1,no,yes
+2632533,open,λ2 ≤ (Randić + sqrt((1 / rad))),rad_dia_pos sqen_1,no,no
+2632534,open,λ2 ≤ (Randić - sqrt((1 / rad))),rad_dia_pos sqen_1,no,no
+2632536,open,λ2 ≤ (Randić / sqrt((1 / rad))),R_pos rad1_char rad_dia_pos sqen_1,no,no
+2632539,open,λ2 ≤ (Randić - log((1 / rad))),rad_dia_pos sqen_1,no,yes
+2632543,open,λ2 ≤ (Randić + sqrt((1 + diam))),rad_dia_pos sqen_1,no,no
+2632545,open,λ2 ≤ (Randić * sqrt((1 + diam))),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2632547,open,λ2 ≤ (Randić ^ sqrt((1 + diam))),R_pos rad_dia_pos sqen_1,no,yes
+2632548,open,λ2 ≤ (Randić + log((1 + diam))),rad_dia_pos sqen_1,no,yes
+2632550,open,λ2 ≤ (Randić * log((1 + diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632552,open,λ2 ≤ (Randić ^ log((1 + diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632563,open,λ2 ≤ (Randić + sqrt((1 / diam))),rad_dia_pos sqen_1,no,no
+2632564,open,λ2 ≤ (Randić - sqrt((1 / diam))),l2_sign mined_15 n_ge_2 rad_dia_pos sqen_1,no,no
+2632566,open,λ2 ≤ (Randić / sqrt((1 / diam))),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2632569,open,λ2 ≤ (Randić - log((1 / diam))),rad_dia_pos sqen_1,no,yes
+2632573,open,λ2 ≤ (Randić + sqrt((2 + rad))),rad_dia_pos sqen_1,no,no
+2632577,open,λ2 ≤ (Randić ^ sqrt((2 + rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632578,open,λ2 ≤ (Randić + log((2 + rad))),rad_dia_pos sqen_1,no,yes
+2632580,open,λ2 ≤ (Randić * log((2 + rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632582,open,λ2 ≤ (Randić ^ log((2 + rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632593,open,λ2 ≤ (Randić + sqrt((2 * rad))),rad_dia_pos sqen_1,no,no
+2632595,open,λ2 ≤ (Randić * sqrt((2 * rad))),R_pos mu2_deg powers_l2 rad_dia_pos randic_n sqen_1,no,no
+2632597,open,λ2 ≤ (Randić ^ sqrt((2 * rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632598,open,λ2 ≤ (Randić + log((2 * rad))),rad_dia_pos sqen_1,no,yes
+2632603,open,λ2 ≤ (Randić + sqrt((2 / rad))),rad_dia_pos sqen_1,no,no
+2632609,open,λ2 ≤ (Randić - log((2 / rad))),rad_dia_pos sqen_1,no,yes
+2632613,open,λ2 ≤ (Randić + sqrt((2 ^ rad))),sqen_1,no,yes
+2632615,open,λ2 ≤ (Randić * sqrt((2 ^ rad))),R_pos rad_dia_pos sqen_1,no,yes
+2632618,open,λ2 ≤ (Randić + log((2 ^ rad))),rad_dia_pos sqen_1,no,yes
+2632623,open,λ2 ≤ (Randić + sqrt((2 + diam))),rad_dia_pos sqen_1,no,no
+2632627,open,λ2 ≤ (Randić ^ sqrt((2 + diam))),R_pos rad_dia_pos sqen_1,no,yes
+2632628,open,λ2 ≤ (Randić + log((2 + diam))),rad_dia_pos sqen_1,no,yes
+2632630,open,λ2 ≤ (Randić * log((2 + diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632632,open,λ2 ≤ (Randić ^ log((2 + diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632643,open,λ2 ≤ (Randić + sqrt((2 * diam))),rad_dia_pos sqen_1,no,no
+2632647,open,λ2 ≤ (Randić ^ sqrt((2 * diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632648,open,λ2 ≤ (Randić + log((2 * diam))),rad_dia_pos sqen_1,no,yes
+2632650,open,λ2 ≤ (Randić * log((2 * diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632652,open,λ2 ≤ (Randić ^ log((2 * diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632653,open,λ2 ≤ (Randić + sqrt((2 / diam))),rad_dia_pos sqen_1,no,no
+2632654,open,λ2 ≤ (Randić - sqrt((2 / diam))),l2_sign mined_15 n_ge_2 rad_dia_pos sqen_1,no,no
+2632656,open,λ2 ≤ (Randić / sqrt((2 / diam))),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2632659,open,λ2 ≤ (Randić - log((2 / diam))),rad_dia_pos sqen_1,no,yes
+2632663,open,λ2 ≤ (Randić + sqrt((2 ^ diam))),sqen_1,no,yes
+2632665,open,λ2 ≤ (Randić * sqrt((2 ^ diam))),R_pos l2_sign sqen_1,no,yes
+2632668,open,λ2 ≤ (Randić + log((2 ^ diam))),rad_dia_pos sqen_1,no,yes
+2632670,open,λ2 ≤ (Randić * log((2 ^ diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632672,open,λ2 ≤ (Randić ^ log((2 ^ diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632673,open,λ2 ≤ (Randić + sqrt((rad - 1))),rad_dia_pos sqen_1,no,no
+2632693,open,λ2 ≤ (Randić + sqrt((rad / 2))),rad_dia_pos sqen_1,no,no
+2632698,open,λ2 ≤ (Randić + log((rad / 2))),rad_dia_pos sqen_1,no,yes
+2632703,open,λ2 ≤ (Randić + sqrt((rad ^ 2))),sqen_1,no,no
+2632705,open,λ2 ≤ (Randić * sqrt((rad ^ 2))),R_pos l1_deg lap_trace m_bounds mined_13 mined_15 mu1_l1sq mu2_deg powers_l2 rad_dia_pos randic_n sqen_1,no,no
+2632707,open,λ2 ≤ (Randić ^ sqrt((rad ^ 2))),R_pos rad_dia_pos sqen_1,no,yes
+2632708,open,λ2 ≤ (Randić + log((rad ^ 2))),rad_dia_pos sqen_1,no,yes
+2632713,open,λ2 ≤ (Randić + sqrt((diam - 1))),rad_dia_pos sqen_1,no,no
+2632715,open,λ2 ≤ (Randić * sqrt((diam - 1))),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2632717,open,λ2 ≤ (Randić ^ sqrt((diam - 1))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632733,open,λ2 ≤ (Randić + sqrt((diam / 2))),rad_dia_pos sqen_1,no,no
+2632735,open,λ2 ≤ (Randić * sqrt((diam / 2))),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2632737,open,λ2 ≤ (Randić ^ sqrt((diam / 2))),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2632738,open,λ2 ≤ (Randić + log((diam / 2))),l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2632743,open,λ2 ≤ (Randić + sqrt((diam ^ 2))),sqen_1,no,no
+2632747,open,λ2 ≤ (Randić ^ sqrt((diam ^ 2))),R_pos l2_sign sqen_1,no,yes
+2632748,open,λ2 ≤ (Randić + log((diam ^ 2))),rad_dia_pos sqen_1,no,yes
+2632750,open,λ2 ≤ (Randić * log((diam ^ 2))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632752,open,λ2 ≤ (Randić ^ log((diam ^ 2))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632753,open,λ2 ≤ (Randić + sqrt(sqrt(sqrt(rad)))),rad_dia_pos sqen_1,no,no
+2632755,open,λ2 ≤ (Randić * sqrt(sqrt(sqrt(rad)))),R_pos rad_dia_pos sqen_1,no,no
+2632757,open,λ2 ≤ (Randić ^ sqrt(sqrt(sqrt(rad)))),R_pos rad_dia_pos sqen_1,no,yes
+2632758,open,λ2 ≤ (Randić + log(sqrt(sqrt(rad)))),rad_dia_pos sqen_1,no,yes
+2632763,open,λ2 ≤ (Randić + sqrt(log(sqrt(rad)))),rad_dia_pos sqen_1,no,yes
+2632773,open,λ2 ≤ (Randić + sqrt(sqrt(log(rad)))),rad_dia_pos sqen_1,no,yes
+2632793,open,λ2 ≤ (Randić + sqrt(sqrt(sqrt(diam)))),rad_dia_pos sqen_1,no,no
+2632795,open,λ2 ≤ (Randić * sqrt(sqrt(sqrt(diam)))),R_pos rad_dia_pos sqen_1,no,no
+2632797,open,λ2 ≤ (Randić ^ sqrt(sqrt(sqrt(diam)))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2632798,open,λ2 ≤ (Randić + log(sqrt(sqrt(diam)))),rad_dia_pos sqen_1,no,yes
+2632803,open,λ2 ≤ (Randić + sqrt(log(sqrt(diam)))),rad_dia_pos sqen_1,no,yes
+2632813,open,λ2 ≤ (Randić + sqrt(sqrt(log(diam)))),rad_dia_pos sqen_1,no,yes
+2633428,open,λ2 ≤ (sqrt(2) + (rad + Randić)),rad_dia_pos sqen_1,no,no
+2633430,open,λ2 ≤ (sqrt(2) * (rad + Randić)),R_pos rad_dia_pos sqen_1,no,no
+2633438,open,λ2 ≤ (sqrt(2) + (rad * Randić)),R_pos rad1_char rad_dia_pos sqen_1,no,no
+2633442,open,λ2 ≤ (sqrt(2) ^ (rad * Randić)),R_pos rad_dia_pos sqen_1,no,yes
+2633513,open,λ2 ≤ (sqrt(2) + (diam + Randić)),rad_dia_pos sqen_1,no,no
+2633515,open,λ2 ≤ (sqrt(2) * (diam + Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2633573,open,λ2 ≤ (sqrt(2) + (Randić ^ rad)),R_pos rad_dia_pos sqen_1,no,yes
+2633575,open,λ2 ≤ (sqrt(2) * (Randić ^ rad)),R_pos rad1_char rad_dia_pos sqen_1,no,yes
+2635476,open,λ2 ≤ (sqrt(rad) + (1 + Randić)),rad_dia_pos sqen_1,no,no
+2635478,open,λ2 ≤ (sqrt(rad) * (1 + Randić)),R_pos rad1_char rad_dia_pos sqen_1,no,no
+2635482,open,λ2 ≤ (sqrt(rad) - (1 - Randić)),rad_dia_pos sqen_1,no,no
+2635489,open,λ2 ≤ (sqrt(rad) / (1 / Randić)),R_pos rad_dia_pos sqen_1,no,no
+2635579,open,λ2 ≤ (sqrt(rad) + (2 + Randić)),rad_dia_pos sqen_1,no,no
+2635581,open,λ2 ≤ (sqrt(rad) * (2 + Randić)),R_pos dia_n l1_deg l2_sign m_bounds mined_17 powers_l2 rad1_char rad_dia_pos sqen_1,no,no
+2635585,open,λ2 ≤ (sqrt(rad) - (2 - Randić)),rad_dia_pos sqen_1,no,no
+2635691,open,λ2 ≤ (sqrt(rad) + (Randić - 1)),rad_dia_pos sqen_1,no,no
+2635693,open,λ2 ≤ (sqrt(rad) * (Randić - 1)),R_pos complete_char dia_n l2_sign m_bounds m_pos mined_15 rad_dia rad_dia_pos randic_n sqen_1,no,no
+2635696,open,λ2 ≤ (sqrt(rad) + (Randić - 2)),rad_dia_pos sqen_1,no,no
+2635929,open,λ2 ≤ (log(rad) + (1 + Randić)),rad_dia_pos sqen_1,no,yes
+2635935,open,λ2 ≤ (log(rad) - (1 - Randić)),rad_dia_pos sqen_1,no,yes
+2636032,open,λ2 ≤ (log(rad) + (2 + Randić)),rad_dia_pos sqen_1,no,yes
+2636144,open,λ2 ≤ (log(rad) + (Randić - 1)),rad_dia_pos sqen_1,no,yes
+2636382,open,λ2 ≤ (sqrt(diam) + (1 + Randić)),rad_dia_pos sqen_1,no,no
+2636384,open,λ2 ≤ (sqrt(diam) * (1 + Randić)),R_pos rad_dia_pos sqen_1,no,no
+2636388,open,λ2 ≤ (sqrt(diam) - (1 - Randić)),rad_dia_pos sqen_1,no,no
+2636395,open,λ2 ≤ (sqrt(diam) / (1 / Randić)),R_pos rad_dia_pos sqen_1,no,no
+2636485,open,λ2 ≤ (sqrt(diam) + (2 + Randić)),rad_dia_pos sqen_1,no,no
+2636487,open,λ2 ≤ (sqrt(diam) * (2 + Randić)),R_pos l2_sign mu2_deg powers_l2 rad_dia_pos randic_n sqen_1,no,no
+2636489,open,λ2 ≤ (sqrt(diam) ^ (2 + Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2636491,open,λ2 ≤ (sqrt(diam) - (2 - Randić)),rad_dia_pos sqen_1,no,no
+2636597,open,λ2 ≤ (sqrt(diam) + (Randić - 1)),rad_dia_pos sqen_1,no,no
+2636599,open,λ2 ≤ (sqrt(diam) * (Randić - 1)),R_pos dia_n l2_sign n_ge_2 rad_dia_pos randic_n sqen_1,no,no
+2636602,open,λ2 ≤ (sqrt(diam) + (Randić - 2)),rad_dia_pos sqen_1,no,no
+2636835,open,λ2 ≤ (log(diam) + (1 + Randić)),rad_dia_pos sqen_1,no,yes
+2636841,open,λ2 ≤ (log(diam) - (1 - Randić)),rad_dia_pos sqen_1,no,yes
+2636938,open,λ2 ≤ (log(diam) + (2 + Randić)),rad_dia_pos sqen_1,no,yes
+2636950,open,λ2 ≤ (log(diam) * (2 * Randić)),R_pos complete_char l2_sign m_bounds m_pos rad_dia_pos randic_n sqen_1,no,yes
+2637050,open,λ2 ≤ (log(diam) + (Randić - 1)),rad_dia_pos sqen_1,no,yes
+2637247,open,λ2 ≤ (sqrt(Randić) ^ (1 + rad)),R_pos l1_sqrtD mined_15 rad_dia_pos sqen_1,no,yes
+2637262,open,λ2 ≤ (sqrt(Randić) ^ (1 + diam)),R_pos l1_sqrtD mined_15 rad_dia_pos sqen_1,no,yes
+2637277,open,λ2 ≤ (sqrt(Randić) ^ (2 + rad)),R_pos l1_sqrtD mined_15 rad_dia_pos sqen_1,no,yes
+2637287,open,λ2 ≤ (sqrt(Randić) ^ (2 * rad)),R_pos l1_sqrtD mined_15 rad_dia_pos sqen_1,no,yes
+2637302,open,λ2 ≤ (sqrt(Randić) ^ (2 + diam)),R_pos l1_sqrtD mined_15 rad_dia_pos sqen_1,no,yes
+2637312,open,λ2 ≤ (sqrt(Randić) ^ (2 * diam)),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2638105,open,λ2 ≤ ((1 + diam) ^ sqrt(Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2638108,open,λ2 ≤ ((1 + diam) ^ log(Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2638215,open,λ2 ≤ ((1 + Randić) ^ sqrt(rad)),R_pos rad_dia_pos sqen_1,no,yes
+2638221,open,λ2 ≤ ((1 + Randić) ^ sqrt(diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2638387,open,λ2 ≤ ((2 + rad) ^ log(Randić)),R_pos rad_dia_pos sqen_1,no,yes
+2638629,open,λ2 ≤ ((2 + diam) ^ sqrt(Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2638632,open,λ2 ≤ ((2 + diam) ^ log(Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2638727,open,λ2 ≤ ((2 * diam) ^ sqrt(Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2638825,open,λ2 ≤ ((2 ^ diam) ^ sqrt(Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2638828,open,λ2 ≤ ((2 ^ diam) ^ log(Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2638837,open,λ2 ≤ ((2 + Randić) ^ sqrt(rad)),R_pos rad_dia_pos sqen_1,no,yes
+2638843,open,λ2 ≤ ((2 + Randić) ^ sqrt(diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2638884,open,λ2 ≤ ((2 ^ Randić) / sqrt(rad)),R_pos complete_char deg_range l1_sqrtD l2_sign mined_15 rad_dia_pos rad_n randic_n sqen_1,no,yes
+2639396,open,λ2 ≤ ((diam ^ 2) ^ log(Randić)),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2639405,open,λ2 ≤ ((Randić - 1) ^ sqrt(rad)),l1_sqrtD mined_15 mined_9 rad1_char rad_dia_pos rad_n randic_n sqen_1,no,yes
+2639440,open,λ2 ≤ ((Randić ^ 2) / sqrt(rad)),R_pos complete_char dia_n l2_sign m_bounds m_pos mined_17 rad_dia_pos rad_n randic_n sqen_1,no,no
+2639446,open,λ2 ≤ ((Randić ^ 2) / sqrt(diam)),R_pos dia_n rad_dia_pos randic_n sqen_1,no,no
+2640388,open,λ2 ≤ ((1 + sqrt(diam)) ^ Randić),rad_dia_pos sqen_1,no,yes
+2640433,open,λ2 ≤ ((1 + log(diam)) ^ Randić),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2640472,open,λ2 ≤ ((1 + sqrt(Randić)) ^ diam),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2640724,open,λ2 ≤ ((2 + sqrt(rad)) ^ Randić),R_pos rad_dia_pos sqen_1,no,yes
+2641009,open,λ2 ≤ ((2 ^ log(diam)) ^ Randić),l2_sign rad_dia_pos sqen_1,no,yes
+2641018,open,λ2 ≤ ((2 + sqrt(Randić)) ^ diam),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2641030,open,λ2 ≤ ((2 * sqrt(Randić)) ^ diam),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2641042,open,λ2 ≤ ((2 ^ sqrt(Randić)) ^ diam),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2641072,open,λ2 ≤ ((2 ^ log(Randić)) ^ diam),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2641281,open,λ2 ≤ ((rank(A) + Randić) - rad),rad_dia rank_dia sqen_1,no,no
+2641283,open,λ2 ≤ ((rank(A) + Randić) ^ rad),l1_sqrtD mined_15 rad_dia_pos rank_range sqen_1,no,yes
+2641284,open,λ2 ≤ ((rank(A) + Randić) - diam),rank_dia sqen_1,no,no
+2641286,open,λ2 ≤ ((rank(A) + Randić) ^ diam),l1_sqrtD l2_sign mined_15 rad_dia_pos rank_range sqen_1,no,yes
+2641295,open,λ2 ≤ ((rank(A) * Randić) ^ rad),R_pos mined_15 rad_dia_pos rank_range rk_l1_R sqen_1,no,yes
+2641297,open,λ2 ≤ ((rank(A) * Randić) / diam),R_pos l2_sign mined_2 rad_dia_pos rank_dia rank_range sqen_1,no,no
+2641298,open,λ2 ≤ ((rank(A) * Randić) ^ diam),R_pos l1_l2_strict l2_sign mined_15 mined_2 rad_dia_pos randic_n rank_dia rank_range rk_l1_R sqen_1,no,yes
+2641478,open,λ2 ≤ ((rad + Randić) ^ rank(A)),l1_sqrtD mined_15 rad_dia_pos rank_range sqen_1,no,yes
+2641479,open,λ2 ≤ ((rad + Randić) - rad),sqen_1,no,no
+2641481,open,λ2 ≤ ((rad + Randić) ^ rad),l1_sqrtD mined_15 rad_dia_pos sqen_1,no,yes
+2641484,open,λ2 ≤ ((rad + Randić) ^ diam),l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2641488,open,λ2 ≤ ((rad + Randić) - sqrt(2)),rad_dia_pos sqen_1,no,no
+2641490,open,λ2 ≤ ((rad + Randić) ^ sqrt(2)),l1_sqrtD mined_15 rad_dia_pos sqen_1,no,yes
+2641508,open,λ2 ≤ ((rad * Randić) ^ rank(A)),R_pos rad1_char rad_dia_pos rank_range sqen_1,no,yes
+2641509,open,λ2 ≤ ((rad * Randić) - rad),R_pos complete_char l2_sign m_bounds rad1_char rad_dia rad_dia_pos randic_n sqen_1,no,no
+2641510,open,λ2 ≤ ((rad * Randić) / rad),rad_dia_pos sqen_1,no,no
+2641511,open,λ2 ≤ ((rad * Randić) ^ rad),R_pos rad1_char rad_dia_pos sqen_1,no,yes
+2641514,open,λ2 ≤ ((rad * Randić) ^ diam),R_pos l2_sign rad1_char rad_dia_pos sqen_1,no,yes
+2641520,open,λ2 ≤ ((rad * Randić) ^ sqrt(2)),R_pos rad1_char rad_dia_pos sqen_1,no,yes
+2641733,open,λ2 ≤ ((diam + Randić) ^ rank(A)),l1_sqrtD mined_15 rad_dia_pos rank_range sqen_1,no,yes
+2641734,open,λ2 ≤ ((diam + Randić) - rad),rad_dia sqen_1,no,no
+2641736,open,λ2 ≤ ((diam + Randić) ^ rad),l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2641737,open,λ2 ≤ ((diam + Randić) - diam),sqen_1,no,no
+2641739,open,λ2 ≤ ((diam + Randić) ^ diam),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2641743,open,λ2 ≤ ((diam + Randić) - sqrt(2)),rad_dia_pos sqen_1,no,no
+2641745,open,λ2 ≤ ((diam + Randić) ^ sqrt(2)),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2641763,open,λ2 ≤ ((diam * Randić) ^ rank(A)),R_pos l2_sign m_bounds mined_17 mined_2 rad_dia_pos randic_n rank_range rk_m_R sqen_1,no,yes
+2641765,open,λ2 ≤ ((diam * Randić) / rad),R_pos complete_char l1_sqrtD l2_sign mined_15 rad1_char rad_dia rad_dia_pos sqen_1,no,no
+2641766,open,λ2 ≤ ((diam * Randić) ^ rad),R_pos l2_sign rad1_char rad_dia rad_dia_pos sqen_1,no,yes
+2641767,open,λ2 ≤ ((diam * Randić) - diam),R_pos l2_sign rad_dia_pos sqen_1,no,no
+2641768,open,λ2 ≤ ((diam * Randić) / diam),rad_dia_pos sqen_1,no,no
+2641769,open,λ2 ≤ ((diam * Randić) ^ diam),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2641770,open,λ2 ≤ ((diam * Randić) - Randić),l2_sign rad_dia_pos sqen_1,no,no
+2641775,open,λ2 ≤ ((diam * Randić) ^ sqrt(2)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2641877,open,λ2 ≤ ((diam ^ sqrt(2)) ^ Randić),l2_sign rad_dia_pos sqen_1,no,yes
+2641897,open,λ2 ≤ ((Randić ^ rank(A)) / diam),R_pos l1_sqrtD l2_sign mined_15 mined_2 rad_dia_pos rank_dia rank_range sqen_1,no,yes
+2641933,open,λ2 ≤ ((Randić ^ rad) / rad),R_pos dia_n l1_sqrtD mined_15 rad1_char rad_dia rad_dia_pos randic_n sqen_1,no,yes
+2641943,open,λ2 ≤ ((Randić ^ rad) ^ sqrt(2)),R_pos rad_dia_pos sqen_1,no,yes
+2641978,open,λ2 ≤ ((Randić ^ diam) / rad),R_pos complete_char l1_sqrtD l2_sign mined_15 rad1_char rad_dia rad_dia_pos rad_n randic_n sqen_1,no,yes
+2641981,open,λ2 ≤ ((Randić ^ diam) / diam),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2641983,open,λ2 ≤ ((Randić ^ diam) - Randić),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2641988,open,λ2 ≤ ((Randić ^ diam) ^ sqrt(2)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2641990,open,λ2 ≤ ((Randić ^ Randić) / rad),R_pos l1_sqrtD m_pos mined_15 mined_17 mined_19 mined_6 rad1_char rad_dia_pos rad_n randic_m randic_n sqen_1,no,yes
+2642000,open,λ2 ≤ ((Randić + sqrt(2)) ^ diam),l1_sqrtD mined_15 rad_dia_pos sqen_1,no,yes
+2642012,open,λ2 ≤ ((Randić * sqrt(2)) ^ diam),R_pos l2_sign sqen_1,no,yes
+2642021,open,λ2 ≤ ((Randić ^ sqrt(2)) ^ rad),R_pos rad_dia_pos sqen_1,no,yes
+2642762,open,λ2 ≤ (sqrt((1 + diam)) ^ Randić),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2642846,open,λ2 ≤ (sqrt((1 + Randić)) ^ diam),R_pos l2_sign sqen_1,no,yes
+2642972,open,λ2 ≤ (sqrt((2 + rad)) ^ Randić),R_pos rad_dia_pos sqen_1,no,yes
+2643092,open,λ2 ≤ (sqrt((2 ^ rad)) ^ Randić),R_pos l1_sqrtD mined_15 rad1_char rad_dia_pos sqen_1,no,yes
+2643266,open,λ2 ≤ (sqrt((2 + Randić)) ^ diam),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2643311,open,λ2 ≤ (sqrt((2 ^ Randić)) ^ rad),l1_sqrtD mined_15 rad1_char rad_dia_pos sqen_1,no,yes
+2643677,open,λ2 ≤ (sqrt((Randić ^ 2)) ^ rad),R_pos n_ge_2 powers_l2 rad1_char rad_dia_pos randic_n sqen_1,no,yes
+2645372,open,λ2 ≤ ((rad * rank(L)) - 2),R_sqrt8m complete_char deg_range dia_n l1_deg l1_l2_strict l1_sqrtD l2_sign lap_trace mined_1 mined_13 mined_4 mu1_deg mu1_l1sq n_ge_2 rad1_char rad_dia rad_dia_pos sqen_1a,yes,no
+2645546,open,λ2 ≤ ((rad + sqrt(Randić)) ^ 2),R_pos rad_dia_pos sqen_1,no,no
+2645554,open,λ2 ≤ ((rad * sqrt(Randić)) ^ 2),R_pos rad_dia_pos sqen_1,no,no
+2645874,open,λ2 ≤ ((diam + sqrt(Randić)) ^ 2),R_pos rad_dia_pos sqen_1,no,no
+2645951,open,λ2 ≤ ((Randić + sqrt(rad)) - 1),rad_dia_pos sqen_1,no,no
+2645952,open,λ2 ≤ ((Randić + sqrt(rad)) - 2),rad_dia_pos sqen_1,no,no
+2645959,open,λ2 ≤ ((Randić * sqrt(rad)) - 1),R_pos rad_dia_pos sqen_1,no,no
+2645967,open,λ2 ≤ ((Randić ^ sqrt(rad)) - 1),R_pos l1_sqrtD mined_15 rad_dia_pos sqen_1,no,yes
+2645971,open,λ2 ≤ ((Randić + log(rad)) - 1),rad_dia_pos sqen_1,no,yes
+2645991,open,λ2 ≤ ((Randić + sqrt(diam)) - 1),rad_dia_pos sqen_1,no,no
+2645992,open,λ2 ≤ ((Randić + sqrt(diam)) - 2),rad_dia_pos sqen_1,no,no
+2645999,open,λ2 ≤ ((Randić * sqrt(diam)) - 1),R_pos rad_dia_pos sqen_1,no,no
+2646007,open,λ2 ≤ ((Randić ^ sqrt(diam)) - 1),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2646011,open,λ2 ≤ ((Randić + log(diam)) - 1),rad_dia_pos sqen_1,no,yes
+2646022,open,λ2 ≤ ((Randić * log(diam)) ^ 2),l2_sign rad_dia_pos sqen_1,no,yes
+2646610,open,λ2 ≤ ((sqrt(Randić) ^ rad) ^ 2),R_pos m_bounds mined_17 powers_l2 rad1_char rad_dia_pos sqen_1,no,yes
+2646619,open,λ2 ≤ ((sqrt(Randić) ^ diam) - 1),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2647612,open,λ2 ≤ (log((diam ^ Randić)) ^ 2),l2_sign rad_dia_pos sqen_1,no,yes
+2647673,open,λ2 ≤ (sqrt((Randić ^ diam)) - 1),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2648693,open,λ2 ≤ sqrt((1 + (Randić ^ diam))),R_pos l2_sign sqen_1,no,yes
+2649733,open,λ2 ≤ sqrt((2 ^ (rad + Randić))),R_pos rad_dia_pos sqen_1,no,yes
+2650045,open,λ2 ≤ sqrt((2 + (Randić ^ diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2650049,open,λ2 ≤ sqrt((2 * (Randić ^ diam))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2651785,open,λ2 ≤ sqrt((rad + (Randić ^ 2))),R_pos dia_n l2_sign n_ge_2 rad_dia_pos randic_n sqen_1,no,no
+2651789,open,λ2 ≤ sqrt((rad * (Randić ^ 2))),R_pos rad_dia_pos sqen_1,no,no
+2652465,open,λ2 ≤ sqrt((diam ^ (2 * Randić))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2652466,open,λ2 ≤ log((diam ^ (2 * Randić))),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2652477,open,λ2 ≤ sqrt((diam + (2 ^ Randić))),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2652481,open,λ2 ≤ sqrt((diam * (2 ^ Randić))),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2652691,open,λ2 ≤ sqrt((diam + (Randić ^ 2))),deg_range dia_n l2_sign rad_dia_pos randic_n sqen_1,no,no
+2653055,open,λ2 ≤ sqrt((Randić ^ (1 + rad))),R_pos rad_dia_pos sqen_1,no,yes
+2653085,open,λ2 ≤ sqrt((Randić ^ (1 + diam))),R_pos l2_sign sqen_1,no,yes
+2653115,open,λ2 ≤ sqrt((Randić ^ (2 + rad))),R_pos rad_dia_pos sqen_1,no,yes
+2653135,open,λ2 ≤ sqrt((Randić ^ (2 * rad))),R_pos rad_dia_pos sqen_1,no,yes
+2653185,open,λ2 ≤ sqrt((Randić ^ (2 * diam))),R_pos l2_sign sqen_1,no,yes
+2654876,open,λ2 ≤ log(((1 + diam) ^ Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2654953,open,λ2 ≤ sqrt(((1 + Randić) ^ diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2655098,open,λ2 ≤ log(((2 + rad) ^ Randić)),R_pos rad_dia_pos sqen_1,no,yes
+2655247,open,λ2 ≤ sqrt(((2 + diam) ^ Randić)),l2_sign rad_dia_pos sqen_1,no,yes
+2655308,open,λ2 ≤ log(((2 * diam) ^ Randić)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2655385,open,λ2 ≤ sqrt(((2 + Randić) ^ diam)),R_pos l2_sign rad_dia_pos sqen_1,no,yes
+2655784,open,λ2 ≤ log(((diam ^ 2) ^ Randić)),R_pos l1_sqrtD l2_sign mined_15 rad_dia_pos sqen_1,no,yes
+2655831,open,λ2 ≤ sqrt(((Randić ^ 2) ^ rad)),R_pos dia_n l2_sign rad1_char rad_dia_pos randic_n sqen_1,no,yes
+2656817,open,λ2 ≤ sqrt(((rad + Randić) ^ 2)),R_pos dia_n rad_dia_pos randic_n sqen_1,no,no
+2656833,open,λ2 ≤ sqrt(((rad * Randić) ^ 2)),R_pos rad_dia_pos sqen_1,no,no
+2656953,open,λ2 ≤ sqrt(((diam + Randić) ^ 2)),R_pos dia_n l2_sign rad_dia_pos randic_n sqen_1,no,no
+2657049,open,λ2 ≤ sqrt(((Randić ^ rad) ^ 2)),R_pos rad_dia_pos sqen_1,no,yes
